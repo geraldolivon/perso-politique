@@ -41,7 +41,7 @@ export function profileFromSearchParams(search: string): {
 } | null {
   if (!search || search === '?') return null
   const p = new URLSearchParams(search.startsWith('?') ? search.slice(1) : search)
-  if (![...p.keys()].length) return null
+  if (!p.toString()) return null
 
   const base = defaultProfile()
   const num = (key: string) => {
