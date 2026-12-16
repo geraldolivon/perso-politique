@@ -36,11 +36,10 @@
 .lede {
   margin: 0.4rem 0 0;
   width: 100%;
-  max-width: none;
+  max-width: 52rem;
   font-size: clamp(0.88rem, 1.2vw, 1rem);
   line-height: 1.45;
   color: var(--ink-soft);
-  white-space: nowrap;
 }
 
 .heroActions {

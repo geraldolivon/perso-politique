@@ -128,11 +128,13 @@ export default function App() {
       <div className="atmosphere" aria-hidden />
 
       <header className="hero">
-        <h1>On vote pour des programmes, surtout</h1>
+        <h1>On vote pour des programmes, non ?</h1>
         <p className="lede">
           Voir comment les propositions de chaque parti toucheraient votre
           quotidien, votre futur et celui de votre entourage. Ceci n’est pas
-          une consigne de vote.
+          une consigne de vote. Il faut également garder en tête qu’un parti
+          au pouvoir peut être freiné par l’opposition au Parlement, et au
+          Sénat.
         </p>
         <div className="heroActions">
           <button
