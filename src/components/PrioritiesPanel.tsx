@@ -78,12 +78,9 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
   return (
     <div className={styles.wrap}>
       <p className={styles.intro}>
-        Ordre initial ≈ préoccupations nationales des Français
-        (Eurobaromètre Standard, Commission européenne). Glissez-déposez pour
-        réordonner (ou ↑↓). Rang 1 pèse le plus. Chaque thème a une{' '}
-        <strong>orientation</strong> optionnelle — laissez « Indifférent » (par
-        défaut) si vous n’avez pas d’avis : on ne préremplit pas d’orientation
-        « moyenne ».
+        Ordre ≈ préoccupations nationales (Eurobaromètre). Glissez ou ↑↓ —
+        rang 1 pèse le plus. Orientation optionnelle : laissez « Indifférent »
+        si pas d’avis.
       </p>
       <p className={styles.meta}>
         {orientedCount} thèmes avec orientation · {priorities.length} priorités
@@ -120,10 +117,12 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
               </span>
               <span className={styles.priorityRank}>{i + 1}</span>
               <div className={styles.priorityText}>
-                <span className={styles.priorityLabel}>{priorityLabel(id)}</span>
-                {def ? (
-                  <span className={styles.priorityHint}>{def.hint}</span>
-                ) : null}
+                <span
+                  className={styles.priorityLabel}
+                  title={def?.hint}
+                >
+                  {priorityLabel(id)}
+                </span>
                 {scopeDef ? (
                   <label
                     className={styles.directionInCard}
@@ -136,6 +135,13 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
                     <select
                       value={selectedDir}
                       draggable={false}
+                      aria-label={scopeDef.label}
+                      title={
+                        selectedDir
+                          ? scopeDef.options.find((o) => o.id === selectedDir)
+                              ?.hint
+                          : scopeDef.label
+                      }
                       onClick={(e) => e.stopPropagation()}
                       onChange={(e) => {
                         const next = { ...(profile.directions ?? {}) }
@@ -152,14 +158,6 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
                         </option>
                       ))}
                     </select>
-                    {selectedDir ? (
-                      <span className={styles.priorityHint}>
-                        {
-                          scopeDef.options.find((o) => o.id === selectedDir)
-                            ?.hint
-                        }
-                      </span>
-                    ) : null}
                   </label>
                 ) : null}
               </div>

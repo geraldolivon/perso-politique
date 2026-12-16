@@ -4,7 +4,7 @@
   z-index: 80;
   display: grid;
   place-items: center;
-  padding: 1rem;
+  padding: 0.65rem;
   background: color-mix(in srgb, #0f1720 55%, transparent);
   backdrop-filter: blur(3px);
   animation: fadeIn 0.15s ease;
@@ -12,7 +12,7 @@
 
 .panel {
   width: min(640px, 100%);
-  max-height: min(88dvh, 900px);
+  max-height: min(94dvh, 960px);
   display: flex;
   flex-direction: column;
   border-radius: 14px;
@@ -24,7 +24,7 @@
 }
 
 .panelLg {
-  width: min(920px, 100%);
+  width: min(980px, 100%);
 }
 
 .header {
@@ -33,14 +33,14 @@
   align-items: flex-start;
   justify-content: space-between;
   gap: 0.75rem;
-  padding: 0.85rem 1rem 0.65rem;
+  padding: 0.65rem 0.85rem 0.5rem;
   border-bottom: 1px solid var(--border);
 }
 
 .title {
   margin: 0;
   font-family: var(--font-display);
-  font-size: clamp(1.05rem, 2vw, 1.35rem);
+  font-size: clamp(1rem, 2vw, 1.25rem);
   font-weight: 700;
   letter-spacing: -0.02em;
   color: var(--ink);
@@ -74,7 +74,7 @@
   flex: 1 1 auto;
   min-height: 0;
   overflow: auto;
-  padding: 0.85rem 1rem 1.1rem;
+  padding: 0.55rem 0.85rem 0.75rem;
   -webkit-overflow-scrolling: touch;
 }
 
