@@ -1,0 +1,336 @@
+{
+  "asOf": "2026-03",
+  "note": "Jugements qualitatifs pédagogiques (ordre de grandeur), pas un chiffrage officiel ni un avis d’expert. Coût = effort budgétaire / fiscal ; faisabilité = capacité politique + administrative + juridique ; délai = horizon réaliste avant effets visibles.",
+  "themes": [
+    {
+      "id": "logement",
+      "label": "Logement massif"
+    },
+    {
+      "id": "coherence_budgetaire",
+      "label": "Cohérence budgétaire globale"
+    },
+    {
+      "id": "defense",
+      "label": "Défense / posture stratégique"
+    },
+    {
+      "id": "institutions",
+      "label": "Institutions / Ve République"
+    },
+    {
+      "id": "immigration",
+      "label": "Immigration"
+    },
+    {
+      "id": "emploi_macro",
+      "label": "Emploi (macro)"
+    }
+  ],
+  "parties": {
+    "lfi": {
+      "logement": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "long",
+        "note": "Construction publique + encadrement : coût élevé, délais BTP longs."
+      },
+      "coherence_budgetaire": {
+        "cout": "eleve",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Recettes nouvelles vs élasticité des bases ; sensibilité marchés."
+      },
+      "defense": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Maintien dissuasion + non-alignement : arbitrage alliances."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "faible",
+        "delai": "long",
+        "note": "Constituante / VIe : barrière politique et référendaire forte."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "court",
+        "note": "Régularisation / accueil : effets rapides, capacité territoriale."
+      },
+      "emploi_macro": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "RTT + planification : hypothèse demande + offre verte."
+      }
+    },
+    "pcf": {
+      "logement": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "long",
+        "note": "HLM / réquisition : proche LFI, capacité locale variable."
+      },
+      "coherence_budgetaire": {
+        "cout": "eleve",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Fiscalité capital + dépenses sociales : même tension de financement."
+      },
+      "defense": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Souveraineté industrielle / nucléaire civil-militaire."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "faible",
+        "delai": "long",
+        "note": "Proportionnelle / démocratie sociale : réforme lourde."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "court",
+        "note": "Droits / intégration travail : coût d’accompagnement."
+      },
+      "emploi_macro": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Industrie + salaires : délais d’investissement."
+      }
+    },
+    "ps": {
+      "logement": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "long",
+        "note": "Production sociale + régulation : budget + filières BTP."
+      },
+      "coherence_budgetaire": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Équilibre recettes / dépenses dans cadre UE — marge limitée."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "haute",
+        "delai": "moyen",
+        "note": "Hausse capacités dans cadre OTAN/UE : faisable, coûteux."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Réformes parlementaires / proportionnelle partielle."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Contrôle + intégration : compromis politique fragile."
+      },
+      "emploi_macro": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Emploi via transition écologique et formation."
+      }
+    },
+    "ecologistes": {
+      "logement": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "long",
+        "note": "Rénovation massive + sobriété foncière : coût et délais élevés."
+      },
+      "coherence_budgetaire": {
+        "cout": "eleve",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Bifurcation financée : tension recettes / acceptabilité."
+      },
+      "defense": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Posture defensive / Europe : arbitrage OTAN."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Démocratie participative / proportionnelle."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "court",
+        "note": "Accueil + voies légales : capacité locale."
+      },
+      "emploi_macro": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "long",
+        "note": "Emplois verts : transition sectorielle longue."
+      }
+    },
+    "ensemble": {
+      "logement": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Offre privée + aides ciblées : moins de construction publique."
+      },
+      "coherence_budgetaire": {
+        "cout": "moyen",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Cadre budgétaire UE / dette : continuité institutionnelle."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "haute",
+        "delai": "moyen",
+        "note": "Réarmement annoncé : coût élevé, exécution en cours."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Statu quo Ve République avec ajustements mineurs."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Contrôle + intégration sélective : mise en œuvre administrative."
+      },
+      "emploi_macro": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Emploi via attractivité / réformes du marché du travail."
+      }
+    },
+    "horizons": {
+      "logement": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Proche Ensemble : offre + densification."
+      },
+      "coherence_budgetaire": {
+        "cout": "moyen",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Priorité maîtrise des comptes."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "haute",
+        "delai": "moyen",
+        "note": "Continuité réarmement / Europe de la défense."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Stabilité Ve République."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Fermeté + intégration : capacité préfectorale."
+      },
+      "emploi_macro": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Productivité / simplification."
+      }
+    },
+    "lr": {
+      "logement": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Offre + assouplissement normes ; construction privée."
+      },
+      "coherence_budgetaire": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Coupes / baisses d’impôts : faisabilité parlementaire incertaine."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "haute",
+        "delai": "moyen",
+        "note": "Priorité capacités et OTAN."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Maintien Ve, éventuel durcissement exécutif."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "court",
+        "note": "Mesures restrictives : effets juridiques / CE / UE."
+      },
+      "emploi_macro": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Emploi via coût du travail et activité."
+      }
+    },
+    "rn": {
+      "logement": {
+        "cout": "moyen",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Priorité nationale + offre : capacité et contentieux UE."
+      },
+      "coherence_budgetaire": {
+        "cout": "eleve",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Promesses sociales + baisses d’impôts : tension de cohérence."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Souveraineté + dissuasion ; arbitrage UE/OTAN."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Référendum / recentralisation : faisabilité constitutionnelle."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "faible",
+        "delai": "court",
+        "note": "Mesures très restrictives : obstacles juridiques élevés."
+      },
+      "emploi_macro": {
+        "cout": "moyen",
+        "faisabilite": "faible",
+        "delai": "moyen",
+        "note": "Préférence nationale emploi : contraintes UE / entreprises."
+      }
+    }
+  }
+}

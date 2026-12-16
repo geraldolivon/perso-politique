@@ -1,0 +1,67 @@
+@import url('https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Source+Sans+3:wght@400;550;650;700&display=swap');
+
+:root {
+  --font-display: 'Fraunces', Georgia, serif;
+  --font-body: 'Source Sans 3', 'Segoe UI', sans-serif;
+  --ink: #1c242c;
+  --ink-soft: #2f3a45;
+  --muted: #66727d;
+  --surface: #fbfaf7;
+  --input-bg: #ffffff;
+  --border: #d7dde3;
+  --border-strong: #c1cad3;
+  --accent: #b85a2f;
+  --atmosphere-bg:
+    radial-gradient(ellipse 80% 50% at 10% -10%, rgba(196, 92, 48, 0.18), transparent 55%),
+    radial-gradient(ellipse 60% 40% at 90% 0%, rgba(36, 88, 120, 0.14), transparent 50%),
+    linear-gradient(165deg, #f3efe6 0%, #e8eef2 42%, #dde5eb 100%);
+  color-scheme: light;
+  font-family: var(--font-body);
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html,
+body,
+#root {
+  margin: 0;
+  height: 100%;
+}
+
+body {
+  min-width: 320px;
+  background: #e8eef2;
+  color: var(--ink);
+  overflow: hidden;
+}
+
+@media (max-width: 960px) {
+  html,
+  body,
+  #root {
+    height: auto;
+    min-height: 100%;
+  }
+
+  body {
+    overflow: auto;
+  }
+}
+
+button,
+input,
+select {
+  font: inherit;
+}
+
+a {
+  color: inherit;
+}

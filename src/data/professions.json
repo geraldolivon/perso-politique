@@ -1,0 +1,212 @@
+[
+  {
+    "id": "aide_soignant",
+    "label": "Aide-soignant·e",
+    "category": "Santé",
+    "penibilite": "forte",
+    "tags": ["sante", "feminise", "public_possible", "nuit", "charges"]
+  },
+  {
+    "id": "infirmier",
+    "label": "Infirmier·ère",
+    "category": "Santé",
+    "penibilite": "forte",
+    "tags": ["sante", "feminise", "public_possible", "nuit", "charges"]
+  },
+  {
+    "id": "medecin",
+    "label": "Médecin",
+    "category": "Santé",
+    "penibilite": "moderee",
+    "tags": ["sante", "liberal_possible"]
+  },
+  {
+    "id": "enseignant",
+    "label": "Enseignant·e",
+    "category": "Éducation",
+    "penibilite": "moderee",
+    "tags": ["education", "feminise", "public"]
+  },
+  {
+    "id": "atsem",
+    "label": "ATSEM / AESH",
+    "category": "Éducation",
+    "penibilite": "forte",
+    "tags": ["education", "feminise", "public", "charges"]
+  },
+  {
+    "id": "ouvrier_btp",
+    "label": "Ouvrier·ère du BTP",
+    "category": "BTP",
+    "penibilite": "forte",
+    "tags": ["btp", "exterieur", "charges", "bruit"]
+  },
+  {
+    "id": "macon",
+    "label": "Maçon·ne",
+    "category": "BTP",
+    "penibilite": "forte",
+    "tags": ["btp", "exterieur", "charges"]
+  },
+  {
+    "id": "chauffeur_poids_lourd",
+    "label": "Chauffeur·e poids lourd",
+    "category": "Transport",
+    "penibilite": "forte",
+    "tags": ["transport", "postures", "horaires"]
+  },
+  {
+    "id": "conducteur_bus",
+    "label": "Conducteur·rice de bus / métro",
+    "category": "Transport",
+    "penibilite": "moderee",
+    "tags": ["transport", "public_possible", "horaires"]
+  },
+  {
+    "id": "agent_entretien",
+    "label": "Agent·e d'entretien / nettoiement",
+    "category": "Services",
+    "penibilite": "forte",
+    "tags": ["services", "feminise", "charges", "chimiques"]
+  },
+  {
+    "id": "aide_domicile",
+    "label": "Aide à domicile",
+    "category": "Services",
+    "penibilite": "forte",
+    "tags": ["services", "feminise", "charges", "deplacements"]
+  },
+  {
+    "id": "caissier",
+    "label": "Caissier·ère / vendeur·euse",
+    "category": "Commerce",
+    "penibilite": "moderee",
+    "tags": ["commerce", "feminise", "postures"]
+  },
+  {
+    "id": "cuisinier",
+    "label": "Cuisinier·ère",
+    "category": "Restauration",
+    "penibilite": "forte",
+    "tags": ["restauration", "chaleur", "horaires", "charges"]
+  },
+  {
+    "id": "serveur",
+    "label": "Serveur·euse",
+    "category": "Restauration",
+    "penibilite": "moderee",
+    "tags": ["restauration", "horaires", "postures"]
+  },
+  {
+    "id": "agriculteur",
+    "label": "Agriculteur·rice",
+    "category": "Agriculture",
+    "penibilite": "forte",
+    "tags": ["agriculture", "exterieur", "charges"]
+  },
+  {
+    "id": "ouvrier_usine",
+    "label": "Ouvrier·ère d'usine",
+    "category": "Industrie",
+    "penibilite": "forte",
+    "tags": ["industrie", "bruit", "postures", "nuit"]
+  },
+  {
+    "id": "technicien",
+    "label": "Technicien·ne",
+    "category": "Industrie",
+    "penibilite": "moderee",
+    "tags": ["industrie"]
+  },
+  {
+    "id": "informaticien",
+    "label": "Informaticien·ne / développeur·euse",
+    "category": "Numérique",
+    "penibilite": "aucune",
+    "tags": ["numerique", "bureau"]
+  },
+  {
+    "id": "cadre_admin",
+    "label": "Cadre administratif",
+    "category": "Tertiaire",
+    "penibilite": "aucune",
+    "tags": ["tertiaire", "bureau"]
+  },
+  {
+    "id": "employe_bureau",
+    "label": "Employé·e de bureau",
+    "category": "Tertiaire",
+    "penibilite": "aucune",
+    "tags": ["tertiaire", "bureau", "feminise"]
+  },
+  {
+    "id": "fonctionnaire_admin",
+    "label": "Fonctionnaire administratif·ve",
+    "category": "Fonction publique",
+    "penibilite": "aucune",
+    "tags": ["public", "bureau"]
+  },
+  {
+    "id": "police",
+    "label": "Police / gendarmerie",
+    "category": "Sécurité",
+    "penibilite": "forte",
+    "tags": ["securite", "public", "horaires", "risque"]
+  },
+  {
+    "id": "pompier",
+    "label": "Pompier·ère",
+    "category": "Sécurité",
+    "penibilite": "forte",
+    "tags": ["securite", "public", "risque", "charges"]
+  },
+  {
+    "id": "artisan",
+    "label": "Artisan·e",
+    "category": "Artisanat",
+    "penibilite": "forte",
+    "tags": ["artisanat", "charges"]
+  },
+  {
+    "id": "commercant",
+    "label": "Commerçant·e",
+    "category": "Commerce",
+    "penibilite": "moderee",
+    "tags": ["commerce", "independant"]
+  },
+  {
+    "id": "avocat",
+    "label": "Avocat·e / profession libérale",
+    "category": "Libéral",
+    "penibilite": "aucune",
+    "tags": ["liberal", "bureau"]
+  },
+  {
+    "id": "journaliste",
+    "label": "Journaliste",
+    "category": "Médias",
+    "penibilite": "moderee",
+    "tags": ["medias", "horaires"]
+  },
+  {
+    "id": "artiste",
+    "label": "Artiste / intermittent·e",
+    "category": "Culture",
+    "penibilite": "moderee",
+    "tags": ["culture", "precaire", "horaires"]
+  },
+  {
+    "id": "autre_bureau",
+    "label": "Autre métier de bureau",
+    "category": "Autre",
+    "penibilite": "aucune",
+    "tags": ["bureau"]
+  },
+  {
+    "id": "autre_physique",
+    "label": "Autre métier physique",
+    "category": "Autre",
+    "penibilite": "forte",
+    "tags": ["physique", "charges"]
+  }
+]

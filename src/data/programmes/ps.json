@@ -1,0 +1,778 @@
+{
+  "partyId": "ps",
+  "updatedAt": "2026-10-05",
+  "measures": [
+    {
+      "id": "smic",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_salary_floor",
+        "valueNet": 1600
+      },
+      "headline": "SMIC vers 1 600 € net",
+      "source": {
+        "label": "Sud Ouest — propositions pouvoir d'achat 2027",
+        "url": "https://www.sudouest.fr/elections/presidentielle/"
+      }
+    },
+    {
+      "id": "retraite-62",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 62,
+        "note": "Abrogation de la réforme 2023 et retour à 62 ans ; pénibilité renforcée."
+      },
+      "headline": "Retour à 62 ans",
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    },
+    {
+      "id": "secu-renforcee",
+      "themes": [
+        "sante"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.85
+      },
+      "headline": "Protection sociale consolidée",
+      "detail": "Pas de bascule affichée vers une privatisation des soins de base.",
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Pas d’indexation automatique tous salaires type LFI ; revalorisation via SMIC + conférence sociale / négociations.",
+      "forYou": "Au-dessus du SMIC, votre salaire ne serait pas indexé automatiquement sur les prix.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "analysis": "Sans indexation généralisée, le pouvoir d’achat hors SMIC dépend des conférences sociales et du rapport de force. Plus flexible pour l’emploi, moins protecteur en période d’inflation surprise — les salaires réels peuvent décrocher temporairement.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Maintien d’une indexation des pensions sur les prix ; opposition à la capitalisation comme pilier principal.",
+      "forYou": "Protection contre l’inflation des prix, sans bascule vers les marchés financiers.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "analysis": "Indexer sur les prix préserve le pouvoir d’achat « panier » des retraités sans lier la Sécu à la dynamique salariale. Moins généreux que l’index salaires quand les gains de productivité se diffusent aux actifs ; plus prévisible budgétairement.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Limitation de l'écart 1–20 également défendue à gauche (PS / écologistes / LFI).",
+      "tone": "favorable",
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "Sans plafond légal fort, la compression des écarts passe par la négociation et la fiscalité. Effet plus lent et inégal selon branches ; moins de risque de contournement juridique qu’un plafond unique.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Soutien aux expérimentations de semaine de 4 jours / réduction du temps de travail (référentiel européennes 2024 ; pas de nouvelle durée légale nationale chiffrée dans le programme présidentiel).",
+      "forYou": "Pas de passage automatique à 32 h, mais une orientation favorable aux expérimentations pour travailler moins.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Isoloir 2027 — Temps de travail",
+        "url": "https://isoloir2027.fr/positions/temps-travail"
+      },
+      "analysis": "Orientation social-démocrate classique : durée légale préservée, aménagements négociés. Moins disruptif pour les coûts unitaires qu’une baisse généralisée ; moins de redistribution du temps de travail vers l’emploi.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Baisse de la CSG financée par une hausse des droits de succession sur les gros héritages — ligne social-démocrate / compromis, pas un big bang type ISF–Zucman.",
+      "forYou": "Gain possible sur la CSG pour le plus grand nombre ; effort surtout sur les très gros héritages, sans bascule fiscale radicale.",
+      "tone": "favorable",
+      "exposes": [
+        "bas_revenus",
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "Arbitrages mixtes (pouvoir d’achat via CSG + successions haut de gamme). Moins redistributif qu’une révolution fiscale (tranches IR, ISF/IPF) : tag orientation « équilibre », pas « redistribuer ».",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "tous"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers : contribution liée à l’IA / rentabilité du capital technologique évoquée pour la protection sociale ; pilotage paritaire des retraites ; pas de capitalisation individuelle obligatoire ; fiscalité plus progressive.",
+      "analysis": "La « taxe IA » reste conceptuellement floue (assiette, localisation des profits, incidence sur l’innovation). Sans chiffrage robuste, le risque est un trou de financement reporté sur la dette ou sur d’autres impôts. Le refus de la capitalisation préserve la logique assurantielle collective (solidarité intergénérationnelle) mais laisse entier le choc démographique : il faudra alors productivité, immigration nette, ou hausse de cotisations/impôts. Lecture sociologique : priorité à la confiance dans le salaire différé public plutôt qu’à l’épargne individuelle.",
+      "forYou": "Moins de bascule vers les marchés ; le financement reste politique et collectif — donc dépendant de majorités durables.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "recettes_progressives"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Meilleure prise en compte de la pénibilité et des carrières hachées.",
+      "forYou": "Votre métier pénible serait un critère explicite pour reconstruire les règles de départ.",
+      "tone": "favorable",
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "Retour partiel de critères de pénibilité et âge plus bas pour certains profils. Compromis entre justice actuarielle (espérance de vie) et équilibre des régimes ; efficacité liée à la robustesse des critères médicaux/professionnels.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "Défense du service public et de la répartition ; pas de bascule affichée vers une gestion privée des droits sociaux.",
+      "forYou": "Orientation protectrice pour les ménages qui dépendent de l'école, de la santé et des prestations publiques.",
+      "tone": "favorable",
+      "exposes": [
+        "bas_revenus",
+        "familles"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "Consolidation du service public avec priorité sociale. Risque de sous-investissement si la contrainte budgétaire domine ; bénéfice d’équité si l’accès territorial s’améliore réellement.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Consolider la protection sociale plutôt que l'ouvrir au privé.",
+      "forYou": "Reste à charge sur soins de base : orientation à la baisse ou stable, pas une privatisation.",
+      "tone": "favorable",
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "Renforcement de la prise en charge sans bascule totale type 100 % Sécu. Réduit partiellement le reste à charge tout en gardant un rôle aux complémentaires — arbitrage coût public / complexité du système.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_public",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Investissement scolaire et réduction des inégalités de parcours (priorité affichée à gauche).",
+      "forYou": "Ascenseur social surtout via l'école publique et la correction des inégalités.",
+      "tone": "favorable",
+      "exposes": [
+        "jeunes",
+        "familles",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": true,
+      "analysis": "École et politiques d’égalité des chances comme levier d’ascension. Effets de long terme ; mesure du succès difficile à court mandat (scores PISA, ségrégation scolaire).",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Transition juste, Green Deal défendu/amplifié, ZFE maintenues avec accompagnement.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "tous"
+      ],
+      "source": {
+        "label": "Présidentielle 2027 — thème écologie",
+        "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
+      },
+      "analysis": "Transition écologique avec filets sociaux. Plus acceptable socialement qu’une écologie « prix seul », mais plus lente si les investissements et la fiscalité carbone restent prudents.",
+      "benefitHints": {
+        "helps": [
+          "jeunes",
+          "familles",
+          "tous"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "ambition",
+        "pragmatisme"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Hausse des droits sur les gros héritages pour financer notamment la baisse de CSG ; protection des transmissions modestes.",
+      "forYou": "Patrimoine élevé : contribution accrue. Transmission moyenne vers enfants : orientation protectrice relative.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "NokxiHub — Héritage / succession 2027",
+        "url": "https://www.nokxihub.com/presidentielle-2027/heritage-succession/"
+      },
+      "analysis": "Réforme successorale progressive plutôt que choc. Moins de rendement redistributif immédiat, moins de fuite de bases si les taux restent modérés.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Approche mixte : police de proximité, prévention éducative et sociale, moyens à la justice, lutte contre les violences (dont sexistes) — la sécurité comme droit effectif, pas seulement comme discours d’autorité.",
+      "analysis": "Cadre social-démocrate classique : combiner dissuasion crédible et réduction des facteurs de délinquance (échec scolaire, précarité). Efficace si les délais judiciaires baissent et si la présence territoriale n’est pas seulement symbolique ; faible si l’offre se limite à des annonces sans capacité opérationnelle.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "prevention"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Europe sociale-écologique, multilatéralisme, coopération climatique.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Présidentielle 2027 — thème écologie",
+        "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
+      },
+      "analysis": "Ancrage européen et multilatéral : sécurité collective au prix d’une autonomie nationale limitée. Réduit le risque de guerre isolée ; expose aux décisions d’alliance.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Accueil régulé, voies légales, intégration, coopération européenne ; ni ouverture sans règle ni fermeture totale.",
+      "analysis": "Compromis social-démocrate ; efficacité liée à la capacité Schengen et aux délais OFPRA.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "accueil"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Laïcité républicaine, école publique, lutte contre les séparatismes sans stigmatisation.",
+      "analysis": "Équilibre délicat entre fermeté et cohésion.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "Réformes parlementaires / proportionnelle partielle plutôt que rupture constituante.",
+      "analysis": "Moins disruptif ; peut ne pas résoudre la crise de représentation.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "Ancrage UE, Europe sociale et verte, fédéralisme prudent.",
+      "analysis": "Sécurité collective et marché ; marge nationale limitée.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_europe",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Construction sociale, encadrement ciblé, rénovation énergétique aidée.",
+      "analysis": "Volumes souvent insuffisants face au déficit de logements.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "construction",
+        "loyers"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "OTAN/UE, effort de défense européen.",
+      "analysis": "Dépendance aux alliances ; hausse des budgets défense.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Continuité républicaine + rattrapage social.",
+      "analysis": "Sous-investissement chronique possible.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_territoires",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Moyens à la justice, prévention, fermeté sur violences.",
+      "analysis": "Mix classique ; délais judiciaires restent le nœud.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Financement progressif, pas de big bang ; vigilance dette.",
+      "analysis": "Crédibilité = chiffrage et calendrier — souvent incomplets en campagne.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Emploi via croissance, formation, transition.",
+      "analysis": "Peu de rupture ; sensible au cycle.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    }
+  ]
+}

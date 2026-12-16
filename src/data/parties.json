@@ -1,0 +1,73 @@
+[
+  {
+    "id": "baseline",
+    "name": "Aujourd'hui",
+    "shortName": "Actuel",
+    "color": "#5c6570",
+    "enabledInV1": true
+  },
+  {
+    "id": "pcf",
+    "name": "Parti communiste",
+    "shortName": "PCF",
+    "color": "#d52b1e",
+    "enabledInV1": true,
+    "candidateHint": "Fabien Roussel"
+  },
+  {
+    "id": "lfi",
+    "name": "La France insoumise",
+    "shortName": "LFI",
+    "color": "#c8102e",
+    "enabledInV1": true,
+    "candidateHint": "Jean-Luc Mélenchon"
+  },
+  {
+    "id": "ps",
+    "name": "PS / Place publique",
+    "shortName": "PS",
+    "color": "#e4003a",
+    "enabledInV1": true,
+    "candidateHint": "Raphaël Glucksmann"
+  },
+  {
+    "id": "ecologistes",
+    "name": "Les Écologistes",
+    "shortName": "Écolo",
+    "color": "#2db84d",
+    "enabledInV1": true,
+    "candidateHint": "Marine Tondelier"
+  },
+  {
+    "id": "ensemble",
+    "name": "Ensemble / Renaissance",
+    "shortName": "Ensemble",
+    "color": "#ff7900",
+    "enabledInV1": true,
+    "candidateHint": "Gabriel Attal"
+  },
+  {
+    "id": "horizons",
+    "name": "Horizons",
+    "shortName": "Horizons",
+    "color": "#1a9b8e",
+    "enabledInV1": true,
+    "candidateHint": "Édouard Philippe"
+  },
+  {
+    "id": "lr",
+    "name": "Les Républicains",
+    "shortName": "LR",
+    "color": "#0066cc",
+    "enabledInV1": true,
+    "candidateHint": "Bruno Retailleau"
+  },
+  {
+    "id": "rn",
+    "name": "Rassemblement national",
+    "shortName": "RN",
+    "color": "#0d2b4a",
+    "enabledInV1": true,
+    "candidateHint": "Marine Le Pen"
+  }
+]

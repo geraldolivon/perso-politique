@@ -1,0 +1,120 @@
+{
+  "asOf": "2026-01-01",
+  "note": "Modèle pédagogique simplifié (IR barème + CSG indicative). Ce n’est pas un avis d’imposition.",
+  "netToGrossFactor": 1.28,
+  "csgEmployeeRate": 0.092,
+  "irBrackets": [
+    {
+      "upTo": 11294,
+      "rate": 0
+    },
+    {
+      "upTo": 28797,
+      "rate": 0.11
+    },
+    {
+      "upTo": 82341,
+      "rate": 0.3
+    },
+    {
+      "upTo": 177106,
+      "rate": 0.41
+    },
+    {
+      "upTo": null,
+      "rate": 0.45
+    }
+  ],
+  "parties": {
+    "lfi": {
+      "label": "IR plus progressif + effort hauts revenus",
+      "csgPointsDelta": 0,
+      "irMultiplierBelowSmicTimes2": 0.85,
+      "irMultiplierAbove4kNet": 1.15,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "L'Avenir en commun — Révolution fiscale",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
+      }
+    },
+    "ps": {
+      "label": "Baisse de CSG financée par les gros héritages",
+      "csgPointsDelta": -1,
+      "irMultiplierBelowSmicTimes2": 0.95,
+      "irMultiplierAbove4kNet": 1.05,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "Les Échos — Programmes déchiffrés (retraites / fiscalité)",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    },
+    "ensemble": {
+      "label": "Stabilité fiscale + capitalisation",
+      "csgPointsDelta": 0,
+      "irMultiplierBelowSmicTimes2": 1,
+      "irMultiplierAbove4kNet": 1,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      }
+    },
+    "lr": {
+      "label": "Incitation épargne / travail plus long",
+      "csgPointsDelta": 0,
+      "irMultiplierBelowSmicTimes2": 1,
+      "irMultiplierAbove4kNet": 0.97,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      }
+    },
+    "rn": {
+      "label": "Exonération IR jeunes (<30 ans, jusqu’à 4× SMIC)",
+      "csgPointsDelta": 0,
+      "irMultiplierBelowSmicTimes2": 1,
+      "irMultiplierAbove4kNet": 1,
+      "youngIrReliefUnder30": true,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "Les Échos — Retraites / programmes candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    },
+    "pcf": {
+      "label": "IR 15 tranches, CSG en extinction progressive, TVA baissée",
+      "csgPointsDelta": -1.5,
+      "irMultiplierBelowSmicTimes2": 0.8,
+      "irMultiplierAbove4kNet": 1.2,
+      "flatMonthlyBonus": 15,
+      "source": {
+        "label": "repere2027 — PCF",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    },
+    "ecologistes": {
+      "label": "IR allégé en bas / 60 % en haut, CSG +1 pt progressive",
+      "csgPointsDelta": 1,
+      "irMultiplierBelowSmicTimes2": 0.9,
+      "irMultiplierAbove4kNet": 1.25,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "Programme Écologistes",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    },
+    "horizons": {
+      "label": "Pas de nouvel impôt ; gain surtout via heures >35 h exonérées",
+      "csgPointsDelta": 0,
+      "irMultiplierBelowSmicTimes2": 1,
+      "irMultiplierAbove4kNet": 0.98,
+      "overtimeReliefMonthly": 40,
+      "flatMonthlyBonus": 0,
+      "source": {
+        "label": "repere2027 — Philippe",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    }
+  }
+}

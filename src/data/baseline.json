@@ -1,0 +1,93 @@
+{
+  "asOf": "2026-06-01",
+  "smicNet": 1477.93,
+  "weeklyHours": 35,
+  "aspa": 1043.59,
+  "povertyThreshold": 1337,
+  "minContributifMin": 756,
+  "minContributifMax": 904,
+  "fullRateAgeYears": 67,
+  "lowIncomeThreshold": 2000,
+  "ageRules": [
+    {
+      "birthYearMin": 1961,
+      "birthYearMax": 1961,
+      "legalAgeYears": 62,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1962,
+      "birthYearMax": 1962,
+      "legalAgeYears": 62,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1963,
+      "birthYearMax": 1963,
+      "legalAgeYears": 62,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1964,
+      "birthYearMax": 1964,
+      "legalAgeYears": 62,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1965,
+      "birthYearMax": 1965,
+      "legalAgeYears": 63,
+      "legalAgeMonths": 3
+    },
+    {
+      "birthYearMin": 1966,
+      "birthYearMax": 1966,
+      "legalAgeYears": 63,
+      "legalAgeMonths": 6
+    },
+    {
+      "birthYearMin": 1967,
+      "birthYearMax": 1967,
+      "legalAgeYears": 63,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1968,
+      "birthYearMax": 1968,
+      "legalAgeYears": 63,
+      "legalAgeMonths": 9
+    },
+    {
+      "birthYearMin": 1969,
+      "birthYearMax": 2100,
+      "legalAgeYears": 64,
+      "legalAgeMonths": 0
+    }
+  ],
+  "care": {
+    "basicBasketMonthly": 220,
+    "coverageShareToday": 0.78,
+    "note": "Panier illustratif de soins de base (médecin, médicaments, dentaire courant) — ordre de grandeur pour comparer les orientations, pas un devis médical.",
+    "source": {
+      "label": "Ameli — Reste à charge",
+      "url": "https://www.ameli.fr/assure/remboursements/reste-charge",
+      "note": "Hypothèse pédagogique pour visualiser l'effet d'un recul ou d'un renforcement de la Sécu."
+    }
+  },
+  "sources": [
+    {
+      "label": "SMIC — Service-public.fr",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
+      "note": "SMIC net approximatif à temps plein (réf. juin 2026)."
+    },
+    {
+      "label": "Âge légal de départ — Service-public.fr",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F21552",
+      "note": "Réforme 2023 suspendue jusqu'en 2028 ; barème selon année de naissance."
+    },
+    {
+      "label": "ASPA — Service-public.fr",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F16871"
+    }
+  ]
+}

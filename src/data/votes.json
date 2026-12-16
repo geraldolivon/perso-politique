@@ -1,0 +1,310 @@
+{
+  "asOf": "2026-12-01",
+  "note": "Sélection de scrutins publics emblématiques (Assemblée). Positions = ligne majoritaire du groupe à la date du vote. Le champ helpsProfileIf est une règle déclarative pédagogique (pas un jugement moral unique) : il dit pour quels profils un pour ou un contre est compté comme aligné dans l’indice.",
+  "scrutins": [
+    {
+      "id": "reforme-retraites-2023",
+      "title": "Réforme des retraites 2023 (âge à 64 ans)",
+      "date": "2023-03-20",
+      "themes": ["retraite"],
+      "typologies": ["actif", "penibilite", "retraites"],
+      "favorableAuTexte": "pour_le_report",
+      "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/reforme-des-retraites-plfrss-pour-2023-rejet-de-deux-motions-de-censure-et-adoption-du-texte-lecture-cmp",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": ["actif", "penibilite", "retraites", "bas_revenus"]
+      },
+      "rationale": "Report de l’âge légal : s’y opposer aide surtout actifs / pénibilité / bas revenus qui partent plus tard ; le soutenir aide plutôt qui privilégie l’équilibre comptable du système.",
+      "note": "PLFRSS 2023 adopté via 49.3 après rejet des motions de censure (20 mars 2023)."
+    },
+    {
+      "id": "motion-censure-retraites",
+      "title": "Motions de censure liées aux retraites (2023)",
+      "date": "2023-03-20",
+      "themes": ["retraite"],
+      "typologies": ["actif", "retraites"],
+      "favorableAuTexte": "contre_le_gouvernement",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "contre",
+        "lr": "contre",
+        "rn": "pour",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "contre"
+      },
+      "helpsProfileIf": {
+        "pour": ["actif", "penibilite", "retraites", "bas_revenus"]
+      },
+      "rationale": "Voter la censure visait à faire chuter le gouvernement après le 64 ans : « pour » aligné avec l’opposition au report ; « contre » = soutien au maintien du texte."
+    },
+    {
+      "id": "assurance-chomage-2022",
+      "title": "Réforme de l’assurance chômage (durcissement)",
+      "date": "2022-11-01",
+      "themes": ["emploi"],
+      "typologies": ["bas_revenus", "jeune", "actif"],
+      "favorableAuTexte": "pour_le_durcissement",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046610667",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "abstention",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": ["bas_revenus", "jeune", "jeunes", "actif"]
+      },
+      "rationale": "Durcissement des droits chômage : s’y opposer aide chômeurs / précaires / jeunes ; le soutenir aide qui privilégie l’incitation au retour à l’emploi via règles plus strictes."
+    },
+    {
+      "id": "budget-secu-franchises",
+      "title": "Budgets / franchises médicales (hausse du reste à charge)",
+      "date": "2023-12-01",
+      "themes": ["sante"],
+      "typologies": ["bas_revenus", "retraites"],
+      "favorableAuTexte": "pour_hausse_reste_a_charge",
+      "url": "https://www.ameli.fr/assure/remboursements/reste-charge",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": ["bas_revenus", "retraites", "tous"]
+      },
+      "rationale": "Hausse du reste à charge soins : s’y opposer aide les usagers Sécu ; le soutenir aide qui privilégie la maîtrise des dépenses publiques de santé."
+    },
+    {
+      "id": "pouvoir-achat-2022",
+      "title": "Mesures pouvoir d’achat 2022 (boucliers / revalo partielles)",
+      "date": "2022-08-01",
+      "themes": ["salaire", "pouvoir_achat"],
+      "typologies": ["bas_revenus", "actif"],
+      "favorableAuTexte": "pour_mesures",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/dossiers/pouvoir_achat",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "abstention",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": ["bas_revenus", "actif"]
+      },
+      "rationale": "Boucliers / revalo partielles : un « pour » aide bas revenus à court terme. Un « contre » (souvent « insuffisant ») n’est pas compté comme aide — indéterminé pour l’indice.",
+      "note": "Vote nuancé : une partie de la gauche jugeait les mesures insuffisantes."
+    },
+    {
+      "id": "isf-suppression-2017",
+      "title": "Transformation de l’ISF en IFI (2017)",
+      "date": "2017-12-01",
+      "themes": ["fiscalite"],
+      "typologies": ["bas_revenus", "heritiers"],
+      "favorableAuTexte": "pour_suppression_isf",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F21552",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": ["bas_revenus"],
+        "pour": ["heritiers", "proprietaires"]
+      },
+      "rationale": "Allègement de l’impôt sur le capital : s’y opposer aide bas revenus (recettes / redistribution) ; le soutenir aide détenteurs de patrimoine hors immobilier principal élargi."
+    },
+    {
+      "id": "taxe-zucman-2025",
+      "title": "Taxe Zucman / impôt plancher sur les très hauts patrimoines (PLF 2026)",
+      "date": "2025-10-31",
+      "themes": ["fiscalite"],
+      "typologies": ["bas_revenus", "heritiers"],
+      "favorableAuTexte": "pour_taxe_zucman",
+      "url": "https://datan.fr/votes/legislature-17/vote_3300",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "contre",
+        "lr": "contre",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "contre"
+      },
+      "helpsProfileIf": {
+        "pour": ["bas_revenus"],
+        "contre": ["heritiers", "proprietaires"]
+      },
+      "rationale": "Impôt minimum ~2 % au-delà de 100 M€ de patrimoine : un « pour » aligne la redistribution haute. PS et LFI ont voté pour (le PS a aussi porté une version « allégée ») ; la droite et le centre contre.",
+      "note": "Scrutin 3300 (31 oct. 2025) : rejet 172 pour / 228 contre. Ne différencie pas PS et LFI, mais isole le bloc de gauche du centre-droit."
+    },
+    {
+      "id": "ivg-constitution-2024",
+      "title": "Inscription de l’IVG dans la Constitution (2024)",
+      "date": "2024-03-04",
+      "themes": ["femmes", "droits"],
+      "typologies": ["femmes", "tous"],
+      "favorableAuTexte": "pour_ivg_constitution",
+      "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3289",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "abstention",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": ["femmes", "tous"]
+      },
+      "rationale": "Constitutionnalisation de l’IVG : un « pour » protège le droit ; abstention / contre = non-alignement pour l’indice."
+    },
+    {
+      "id": "egalite-salariale-controle",
+      "title": "Renforcement des obligations d’égalité salariale / index (textes 2018–2023)",
+      "date": "2023-06-01",
+      "themes": ["femmes", "salaire"],
+      "typologies": ["femmes", "actif"],
+      "favorableAuTexte": "pour_egalite_salariale",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F35211",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "abstention",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": ["femmes", "actif"]
+      },
+      "rationale": "Obligations d’égalité salariale : un « pour » aide salariées / actifs concernés ; s’y opposer = non-alignement.",
+      "note": "Synthèse de ligne de groupe sur les dispositifs d’index et de sanctions ; certains textes ont été votés avec nuances."
+    },
+    {
+      "id": "pma-2019",
+      "title": "Extension de la PMA (loi bioéthique 2019–2021)",
+      "date": "2021-06-29",
+      "themes": ["femmes", "famille"],
+      "typologies": ["femmes", "familles"],
+      "favorableAuTexte": "pour_extension_pma",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F31462",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "contre",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": ["femmes", "familles"]
+      },
+      "rationale": "Extension de la PMA : un « pour » élargit l’accès ; un « contre » restreint — alignement selon ces tags."
+    },
+    {
+      "id": "climat-energie-2019",
+      "title": "Loi énergie-climat (2019)",
+      "date": "2019-09-26",
+      "themes": ["ecologie"],
+      "typologies": ["ecologie", "familles", "jeunes"],
+      "favorableAuTexte": "pour_loi_climat_energie",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039355992",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {},
+      "rationale": "Texte jugé insuffisant par une partie de la gauche : ni « pour » ni « contre » n’est compté comme aide claire dans l’indice (indéterminé).",
+      "note": "Une partie de la gauche a voté contre ou s’est abstenue en jugeant le texte insuffisant face à l’urgence."
+    },
+    {
+      "id": "climat-resilience-2021",
+      "title": "Loi climat et résilience (2021) — dont ZFE",
+      "date": "2021-07-20",
+      "themes": ["ecologie"],
+      "typologies": ["ecologie", "bas_revenus", "familles"],
+      "favorableAuTexte": "pour_loi_climat_resilience",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043956924",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "contre",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {},
+      "rationale": "Ambition climat vs contraintes ZFE : lecture trop clivée pour une règle unique — indéterminé dans l’indice.",
+      "note": "Opposition de gauche (insuffisant) et d’une partie de la droite (trop contraignant / ZFE)."
+    },
+    {
+      "id": "zfe-assouplissement-2025",
+      "title": "Tentatives d’assouplissement / suppression des ZFE (2024–2026)",
+      "date": "2025-06-01",
+      "themes": ["ecologie"],
+      "typologies": ["ecologie", "bas_revenus", "proprietaires"],
+      "favorableAuTexte": "pour_assouplir_zfe",
+      "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "abstention",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": ["ecologie"],
+        "pour": ["bas_revenus", "proprietaires"]
+      },
+      "rationale": "Assouplir/supprimer les ZFE : « contre » aligné priorité climat ; « pour » aligné bas revenus / propriétaires contraints par la zone."
+    }
+  ]
+}

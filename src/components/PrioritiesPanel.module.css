@@ -1,0 +1,171 @@
+.wrap {
+  display: flex;
+  flex-direction: column;
+  gap: 0.65rem;
+}
+
+.intro {
+  margin: 0;
+  font-size: 0.84rem;
+  line-height: 1.45;
+  color: var(--ink-soft);
+}
+
+.intro strong {
+  color: var(--ink);
+  font-weight: 650;
+}
+
+.meta {
+  margin: 0;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.priorityList {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.45rem;
+}
+
+.priorityItem {
+  display: grid;
+  grid-template-columns: 0.9rem 1.2rem 1fr auto;
+  gap: 0.3rem;
+  align-items: start;
+  padding: 0.5rem 0.55rem;
+  border-radius: 10px;
+  border: 1px solid var(--border);
+  background: color-mix(in srgb, var(--input-bg) 90%, transparent);
+  cursor: grab;
+  touch-action: none;
+  transition: border-color 0.12s ease, box-shadow 0.12s ease, opacity 0.12s ease;
+}
+
+.priorityItem:active {
+  cursor: grabbing;
+}
+
+.priorityDragging {
+  opacity: 0.45;
+}
+
+.priorityDropTarget {
+  border-color: var(--accent);
+  box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--accent) 45%, transparent);
+}
+
+.priorityHandle {
+  font-size: 0.72rem;
+  letter-spacing: -0.08em;
+  color: var(--muted);
+  line-height: 1.4;
+  padding-top: 0.15rem;
+  user-select: none;
+}
+
+.priorityRank {
+  font-size: 0.72rem;
+  font-weight: 800;
+  color: var(--accent);
+  line-height: 1.4;
+  padding-top: 0.1rem;
+}
+
+.priorityText {
+  display: flex;
+  flex-direction: column;
+  gap: 0.1rem;
+  min-width: 0;
+}
+
+.priorityLabel {
+  font-size: 0.84rem;
+  font-weight: 650;
+  color: var(--ink);
+  line-height: 1.25;
+}
+
+.priorityHint {
+  font-size: 0.7rem;
+  color: var(--muted);
+  line-height: 1.3;
+}
+
+.priorityMoves {
+  display: flex;
+  flex-direction: column;
+  gap: 0.15rem;
+}
+
+.priorityBtn {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  border-radius: 5px;
+  background: var(--surface);
+  color: var(--ink-soft);
+  font-size: 0.7rem;
+  line-height: 1;
+  width: 1.55rem;
+  height: 1.35rem;
+  cursor: pointer;
+  padding: 0;
+}
+
+.priorityBtn:hover:not(:disabled) {
+  border-color: var(--accent);
+  color: var(--accent);
+}
+
+.priorityBtn:disabled {
+  opacity: 0.35;
+  cursor: not-allowed;
+}
+
+.priorityItemWithDir {
+  align-items: start;
+}
+
+.directionInCard {
+  display: flex;
+  flex-direction: column;
+  gap: 0.2rem;
+  margin-top: 0.4rem;
+  cursor: default;
+}
+
+.directionInCardLabel {
+  font-size: 0.65rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.directionInCard select {
+  appearance: none;
+  border: 1px solid var(--border-strong);
+  border-radius: 6px;
+  padding: 0.32rem 0.45rem;
+  font: inherit;
+  font-size: 0.78rem;
+  color: var(--ink);
+  background: var(--surface);
+  width: 100%;
+  cursor: pointer;
+}
+
+.directionInCard select:focus {
+  outline: 2px solid color-mix(in srgb, var(--accent) 55%, transparent);
+  outline-offset: 1px;
+  border-color: var(--accent);
+}
+
+@media (max-width: 720px) {
+  .priorityList {
+    grid-template-columns: 1fr;
+  }
+}

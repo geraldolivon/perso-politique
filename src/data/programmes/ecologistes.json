@@ -1,0 +1,837 @@
+{
+  "partyId": "ecologistes",
+  "updatedAt": "2026-11-04",
+  "measures": [
+    {
+      "id": "smic",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_salary_floor",
+        "valueNet": 1580
+      },
+      "headline": "SMIC à 2 000 € brut dès 2027 (~1 580 € net)",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    },
+    {
+      "id": "index-point",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "tagsAny": [
+          "public"
+        ]
+      },
+      "effect": {
+        "type": "index_salaries_on_inflation"
+      },
+      "headline": "Point d’indice indexé sur l’inflation (+10 % fonction publique)",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    },
+    {
+      "id": "heures-35",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_weekly_hours",
+        "hours": 35
+      },
+      "headline": "35 h de référence",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    },
+    {
+      "id": "heures-32",
+      "themes": [
+        "duree",
+        "penibilite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "penibiliteAtLeast": "moderee"
+      },
+      "effect": {
+        "type": "set_weekly_hours",
+        "hours": 32
+      },
+      "headline": "32 h sans perte de salaire (pénible / nuit)",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    },
+    {
+      "id": "retraite-62",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 62,
+        "note": "Abrogation réforme Borne ; objectif 60 ans pour carrières précoces / pénibles."
+      },
+      "headline": "Retour à 62 ans (objectif 60 ans pénibilité)",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    },
+    {
+      "id": "secu",
+      "themes": [
+        "sante"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.84
+      },
+      "headline": "Sécu rééquilibrée (CSG progressive +1 pt)",
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Indexation du point d’indice sur l’inflation ; revalo fonction publique. Pas d’indexation automatique tous salaires privés annoncée comme LFI.",
+      "forYou": "Surtout protecteur si vous êtes dans le public ; le privé reste surtout sur négociation / SMIC.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Index du point d’indice (public) : protège surtout la fonction publique. Le privé reste exposé à la négociation — dualité public/privé du pouvoir d’achat.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Maintien / renforcement de l’indexation des pensions dans un cadre de retraite à 62 ans et critères de pénibilité.",
+      "forYou": "Les pensions ne seraient pas la variable d’ajustement principale face au climat budgétaire.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Maintien d’une indexation protectrice dans un cadre de retraite plus précoce pour certains. Compatible avec une vision de sécurité du parcours de vie ; coût à financer via fiscalité écologique et patrimoniale.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Écart limité de 1 à 20 entre dirigeants et salaire médian dans l’entreprise.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Plafond 1–20 : même logique que LFI, avec ancrage dans l’entreprise. Effet symbolique fort ; contournements possibles hors assiette « salaire ».",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "32 h sans perte de salaire dans les métiers pénibles ou de nuit ; congé climatique de 5 jours/an.",
+      "forYou": "Si votre métier est pénible : 32 h. Sinon, pas de baisse généralisée du volume.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "35 h / 32 h pénibilité : articule santé au travail et emploi. Bien étayé sur la pénibilité ; généralisation coûteuse si non financée.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Taxe Zucman 2 % (>100 M€), ISF vert, IR allégé en bas / 60 % au-delà de 250 k€, TVA verte, CSG progressive +1 point.",
+      "forYou": "Bas/moyens revenus : allègement IR possible ; CSG un peu plus élevée mais progressive.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Hauts patrimoines, CSG progressive, fiscalité verte. Redistribution + signal prix carbone ; sans compensation, la fiscalité verte pèse sur les bas revenus périurbains.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "jeunes"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers : fiscalité des hauts patrimoines et grandes entreprises (logique type taxe Zucman) ; CSG progressive pour la Sécu ; sortie de niches fiscales ; fiscalité écologique.",
+      "analysis": "La fiscalité patrimoniale internationale est redistributive et cible une base en croissance, mais son rendement réel dépend de la coopération fiscale et de l’évasion (estimates Zucman vs critiques). La CSG progressive améliore l’équité du financement social hors salaire. La fiscalité carbone / écologique est efficace pour orienter les comportements mais régressive sans compensation : sans chèque / redistribution, elle heurte les bas revenus périurbains. Risque : empiler les impôts sans trajectoire claire d’emploi et d’investissement vert.",
+      "forYou": "Financement orienté vers les plus aisés et la transition — à condition que les compensations sociales existent.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives",
+        "deficit_investissement"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Retour des critères de pénibilité ; 32 h et départ anticipé / objectif 60 ans pour carrières précoces et pénibles.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Critères de pénibilité et départs anticipés. Aligne âge de départ et usure réelle ; complexité administrative et contentieux métier à gérer.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "Renforcement école/santé ; APL +10 % ; RSA dès 18 ans à 50 % du SMIC ; AAH +250 €.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus",
+        "familles",
+        "jeunes"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Services publics et transition. Égalité d’accès + infrastructures bas carbone ; double contrainte budgétaire.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire",
+        "plus_public"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Rééquilibrage Sécu via CSG progressive ; pas de privatisation affichée des soins de base.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Renforcement Sécu / prévention. Réduit les inégalités de santé à long terme ; résultats visibles surtout hors cycle électoral court.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_public"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Investissement scolaire et transition écologique comme leviers d’ascension ; sécurité sociale professionnelle pour les reconversions.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "jeunes",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Éducation et culture comme biens communs. Levier d’égalité ; faut éviter le « green premium » éducatif réservé aux métropoles aisées.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Priorité absolue : normes fortes, Green Deal renforcé, 32 h pénibles, agriculture bio, rénovation thermique.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "jeunes",
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Cœur de doctrine : budgets carbone, sobriété, biodiversité. Efficace climatiquement si instruments contraignants ; acceptabilité = justice de la transition.",
+      "benefitHints": {
+        "helps": [
+          "jeunes",
+          "familles",
+          "tous"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Deux tranches supplémentaires sur l’héritage ; effort sur les hauts patrimoines ; ISF vert / taxe Zucman.",
+      "forYou": "Patrimoine élevé : contribution climatique/sociale accrue à la transmission.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Fiscalité successorale / patrimoniale pour financer la transition et l’égalité. Rendement lié à la coopération anti-évasion.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Sécurité élargie : climatique, sanitaire, alimentaire, sociale — et sécurité du quotidien par prévention, justice restaurative / de proximité, plutôt que surenchère carcérale.",
+      "analysis": "Inclut la « sécurité humaine » (ONU / sciences sociales) : se sentir protégé face aux chocs climatiques et aux vulnérabilités. Pertinent sur le long terme ; peut sous-pondérer la demande immédiate de protection face aux agressions si les moyens de police de proximité et de justice ne suivent pas.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous",
+        "familles",
+        "jeunes"
+      ],
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "prevention"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Diplomatie climatique, Europe verte, sécurité humaine plutôt que surarmement.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "jeunes"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "l'Opinion — Programme économique des Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "analysis": "Climat et paix internationale. Sécurité humaine élargie ; peut sous-pondérer la dissuasion militaire classique.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Accueil, sauvetage, voies légales, Europe solidaire.",
+      "analysis": "Capacité d’accueil et opinion publique.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "accueil"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Laïcité + inclusivité, lutte discriminations.",
+      "analysis": "Tensions avec lectures plus strictes.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "ouverte",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "Proportionnelle, démocratie participative, VIe possible.",
+      "analysis": "Transition institutionnelle.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_europe",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "UE écologique et sociale renforcée.",
+      "analysis": "Intégration verte ; souverainistes opposés.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_europe"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Rénovation massive, densification douce, encadrement.",
+      "analysis": "Climat + social ; filière BTP.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles",
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "loyers",
+        "construction"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Europe de défense, sobriété stratégique, non-prolifération.",
+      "analysis": "Moins « puissance » classique.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "diplomatie"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Biodiversité, égalité, adaptation climat.",
+      "analysis": "Spécificité écologique forte.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_territoires",
+        "autonomie_locale"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Restaurative, prévention, prisons en dernier recours.",
+      "analysis": "Acceptabilité face aux faits graves.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "diplomatie"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Taxe Zucman, niches, fiscalité carbone compensée.",
+      "analysis": "Rendement et compensation sociale décisifs.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Emplois verts, bifurcation, formation.",
+      "analysis": "Transition juste = clé politique.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps",
+        "equilibre"
+      ]
+    }
+  ]
+}

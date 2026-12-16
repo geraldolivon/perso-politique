@@ -1,0 +1,747 @@
+{
+  "partyId": "lr",
+  "updatedAt": "2026-09-22",
+  "measures": [
+    {
+      "id": "age-63",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 63,
+        "note": "Âge minimal 63 ans avec décote de 7 % par année manquante ; taux plein automatique à 65 ans."
+      },
+      "headline": "Départ dès 63 ans (décote 7 %/an)",
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      }
+    },
+    {
+      "id": "secu-economies",
+      "themes": [
+        "sante",
+        "financement"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.62
+      },
+      "headline": "Économies sur la dépense sociale",
+      "detail": "Objectif ~40 Md€ d'économies / 5 ans : pression probable sur prestations et reste à charge.",
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    },
+    {
+      "id": "heures-nego",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "weekly_hours_by_negotiation",
+        "note": "Sortie du cadre unique des 35 h : durée laissée à la négociation collective (souvent plus d’heures possibles)."
+      },
+      "headline": "Sortie des 35 h — négociation",
+      "source": {
+        "label": "Isoloir 2027 — Temps de travail",
+        "url": "https://isoloir2027.fr/positions/temps-travail"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Pas d’indexation salariale automatique ; priorité à l’équilibre des comptes et au travail plus long.",
+      "forYou": "Pas de garantie que votre salaire suive les prix sans négociation.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "analysis": "Refus d’index automatique : priorité à l’équilibre et à la négociation. Protège la compétitivité-coût ; laisse le risque inflation aux salariés hors SMIC.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "baisser",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Indexation sur les prix non garantie comme intangible face aux économies budgétaires ; place croissante à l’épargne / capitalisation privée.",
+      "forYou": "Le niveau de vie à la retraite dépendrait plus de l’épargne individuelle et moins d’une indexation publique généreuse.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "analysis": "Indexation publique non garantie face aux économies + bascule épargne. Les bas pensions sans capacité d’épargne sont les plus exposés à un décrochage du niveau de vie.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "allonger"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Pas de plafond d'écart 1–20.",
+      "tone": "neutre",
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": false,
+      "analysis": "Pas de plafond : liberté de rémunération des dirigeants. Signal « attractivité » ; coût en acceptabilité sociale des écarts extrêmes.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Sortir des 35 h : la durée serait fixée par accord, avec un référentiel annuel (ex. ~1 623 h/an évoqué) — orientation vers plus de flexibilité / potentiellement plus d’heures.",
+      "forYou": "Risque de travailler plus qu’aujourd’hui si votre branche négocie au-delà de 35 h.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "penibilite",
+        "tous"
+      ],
+      "source": {
+        "label": "Isoloir 2027 — Temps de travail",
+        "url": "https://isoloir2027.fr/positions/temps-travail"
+      },
+      "analysis": "Travailler plus longtemps / plus d’heures comme levier. Hausse de l’offre de travail et des cotisations, mais fatigue, chômage des seniors et qualité de l’emploi à surveiller.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Ligne de baisse de la dépense publique et d'incitation à l'épargne retraite privée.",
+      "forYou": "Moins de redistribution via la dépense ; davantage d'incitation à constituer une épargne individuelle.",
+      "tone": "mixte",
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": false,
+      "analysis": "Baisse de la dépense et fiscalité orientée offre. Peut soutenir l’investissement ; incidence distributive souvent régressive sans compensation.",
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers : ~40 Md€ d’économies cumulées / 5 ans ; travail plus longtemps (63–65 ans) ; capitalisation pour les nouveaux entrants (25–30 % de pension à terme).",
+      "analysis": "Les économies de dépense sociale réduisent le déficit si elles sont tenues politiquement — historiquement difficile — et peuvent contracter la demande des ménages modestes. Travailler plus longtemps est le levier démographique le plus classique, mais son rendement baisse si le chômage des seniors ou l’invalidité progressent. La capitalisation transfère le risque vers les ménages : favorable aux carrières stables et hauts revenus, défavorable aux bas salaires (capacité d’épargne). Lecture : financement par effort individuel plus que par redistribution.",
+      "forYou": "Le financement passe surtout par travailler plus longtemps et par une part privée de retraite.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "penibilite",
+        "jeunes"
+      ],
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "austerite",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Âge minimal 63 ans, taux plein 65 ans (évolutif) ; carrières longues à 63 ans si complètes.",
+      "forYou": "La pénibilité n'efface pas le cadre 63–65 : partir tôt coûte cher (décote 7 %/an).",
+      "tone": "defavorable",
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "exists": false,
+      "analysis": "Cadre d’âge élevé (63–65) avec décote. Peu de compensation pour l’usure professionnelle ; cohérent budgétairement, inégal en santé.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "allonger"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "Réduction de la dépense sociale ; place croissante à la capitalisation / privé pour la retraite.",
+      "forYou": "Les ménages à faible revenu, peu capables d'épargner, sont les plus exposés si le public se contracte.",
+      "tone": "defavorable",
+      "highlight": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": false,
+      "analysis": "Réduction / recentrage de la dépense publique. Maîtrise budgétaire vs accessibilité des services pour les territoires et bas revenus.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "selection",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Logique d'économies sur la protection sociale ; pas de 100 % Sécu.",
+      "forYou": "Risque : une part plus grande de votre salaire pour des soins de base aujourd'hui mieux couverts.",
+      "tone": "defavorable",
+      "exposes": [
+        "bas_revenus",
+        "retraites"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": false,
+      "analysis": "Place croissante au privé / complémentaires. Transfère le risque financier vers les ménages ; peut rationner les soins pour les plus modestes.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "plus_prive",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Ascension sociale davantage via le travail long et l'épargne qu'via un grand plan culture/école redistributif.",
+      "forYou": "Sans capacité d'épargne, l'ascenseur social se resserre si les filets publics diminuent.",
+      "tone": "defavorable",
+      "exposes": [
+        "bas_revenus",
+        "jeunes"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "exists": false,
+      "analysis": "Ascension par le travail long et l’épargne. Sous-estime les freins structurels (école ségréguée, réseau) documentés en sociologie.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "selection"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Adaptation progressive, suppression des ZFE, remise en cause forte du Green Deal ; nucléaire.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "tous"
+      ],
+      "source": {
+        "label": "Présidentielle 2027 — thème écologie",
+        "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
+      },
+      "analysis": "Priorité compétitivité / contrainte allégée. Risque de retard climatique et de coûts futurs plus élevés (adaptation, dommages).",
+      "benefitHints": {
+        "helps": [
+          "proprietaires",
+          "bas_revenus"
+        ],
+        "hurts": [
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "assouplir",
+        "pragmatisme"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "« Choc de transmission » : dons exonérés jusqu’à 150 000 € avant 30 ans / 100 000 € avant 40 ans ; baisse des droits promise.",
+      "forYou": "Très favorable si vous voulez transmettre tôt à enfants/petits-enfants (surtout jeunes héritiers).",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles",
+        "proprietaires"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "NokxiHub — Héritage / succession 2027",
+        "url": "https://www.nokxihub.com/presidentielle-2027/heritage-succession/"
+      },
+      "analysis": "Protection de la transmission patrimoniale. Favorise la continuité familiale du capital ; amplifie les inégalités de départ entre enfants.",
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "familles",
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Sécurité pensée d’abord comme autorité de l’État : fermeté pénale, immigration–sécurité liées, soutien aux forces — la protection du citoyen via la dissuasion et le contrôle.",
+      "analysis": "Hypothèse : l’insécurité vient surtout d’un déficit d’autorité et de frontières. Cela peut rassurer une partie de l’opinion et traiter certains faits, mais néglige les déterminants sociaux documentés (ségrégation urbaine, échec scolaire). Sans justice rapide et sans politiques de cohésion, la fermeté affiche un signal plus qu’elle ne construit une sécurité vécue durable.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "fermete"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Souveraineté nationale, réalisme stratégique, moindre intégration climatique européenne.",
+      "tone": "mixte",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Présidentielle 2027 — thème écologie",
+        "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
+      },
+      "analysis": "Souveraineté et fermeté stratégique. Peut renforcer la dissuasion nationale ; tension avec l’intégration européenne selon les dossiers.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Réduction des flux, asile restreint, priorité nationale sur certaines prestations, expulsion accélérée.",
+      "analysis": "Baisse potentielle de la dépense sociale ; effets économiques et juridiques (UE) incertains.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "controle"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Laïcité + autorité, fermeté scolaire.",
+      "analysis": "Peut se conjuguer à un discours identitaire — débat sur la frontière.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "laicite_ferme"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "Autorité de l’État, pas de proportionnelle intégrale.",
+      "analysis": "Présidentialisme renforcé en pratique.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "Europe des nations, moins de normes, pas de fédéralisme.",
+      "analysis": "Marge nationale vs accès marché unique.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Libérer la construction, moins de normes, accession.",
+      "analysis": "Offre possible ; risque social si aides ciblées baissent.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "proprietaires",
+          "heritiers"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "construction",
+        "accession",
+        "assouplir"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Effort de défense, souveraineté, OTAN.",
+      "analysis": "Arbitrages budgétaires vs social.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Ordre républicain, développement économique.",
+      "analysis": "Sécurité vs investissement social.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "recentrage"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Peines effectives, places de prison, exécution des peines.",
+      "analysis": "Dissuasion affirmée ; coût carcéral et récidive sans réinsertion.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Économies, travail plus long, baisse de la dépense.",
+      "analysis": "Cohérence par compression — incidence sociale forte.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "austerite"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Emploi par offre de travail et compétitivité.",
+      "analysis": "Classique côté offre ; demande intérieure peut souffrir.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    }
+  ]
+}

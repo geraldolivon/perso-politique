@@ -1,0 +1,804 @@
+{
+  "partyId": "pcf",
+  "updatedAt": "2026-11-03",
+  "measures": [
+    {
+      "id": "smic",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_salary_floor",
+        "valueNet": 1740
+      },
+      "headline": "SMIC à 2 200 € brut (~1 740 € net)",
+      "detail": "Annonce campagne Roussel : 2 200 € brut/mois.",
+      "source": {
+        "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
+        "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
+      }
+    },
+    {
+      "id": "index-salaires",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "index_salaries_on_inflation"
+      },
+      "headline": "Indexation des salaires (sur le SMIC / inflation)",
+      "source": {
+        "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
+        "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
+      }
+    },
+    {
+      "id": "heures-32",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_weekly_hours",
+        "hours": 32
+      },
+      "headline": "Semaine de 32 h sans perte de salaire",
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    },
+    {
+      "id": "retraite-60",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 60,
+        "note": "Abrogation réforme 2023, retour à 60 ans à taux plein."
+      },
+      "headline": "Retraite à 60 ans",
+      "source": {
+        "label": "Fabien Roussel 2027 — Retraite à 60 ans",
+        "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+      }
+    },
+    {
+      "id": "secu",
+      "themes": [
+        "sante"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.9
+      },
+      "headline": "Sécu renforcée (cotisations élargies)",
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Indexation des salaires mise en avant avec la hausse du SMIC.",
+      "forYou": "Les salaires suivraient mieux les prix / le SMIC revalorisé.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
+        "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
+      },
+      "analysis": "Indexation liée à la hausse du SMIC : protège le bas de l’échelle. Effet d’entraînement possible sur les grilles ; vigilance sur l’emploi peu qualifié et les très petites structures.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Pensions revalorisées et indexées dans une logique de salaire différé ; retraite à 60 ans pour toutes et tous.",
+      "forYou": "Niveau de pension et indexation présentés comme un droit lié au travail, pas comme une variable d’ajustement budgétaire.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Retraite à 60 ans",
+        "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+      },
+      "analysis": "Pensions comme salaire différé indexé / revalorisé. Fortement protecteur pour les retraités ; exige un financement cotisations / capital productif à la hauteur.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Orientation de compression des inégalités salariales ; pas toujours le plafond 1–20 formulé comme LFI.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
+        "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
+      },
+      "analysis": "Compression des inégalités sans toujours un plafond unique. Direction claire ; efficacité dépend des instruments concrets (grilles, fiscalité, gouvernance).",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Semaine de 32 heures pour toutes et tous, sans diminution de salaire.",
+      "forYou": "Volume hebdomadaire annoncé nettement inférieur à 35 h.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "32 h / réduction du temps : partage de la productivité. Gains emploi–santé potentiels si le coût est socialisé ; sinon report sur prix ou marges.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "ISF triplé, IR à 15 tranches, suppression progressive de la CSG, TVA baissée, PFU supprimé.",
+      "forYou": "Effort fiscal recentré sur le patrimoine et les hauts revenus ; bas salaires plutôt protégés.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Taxation du capital et fin d’exonérations. Redistributif et finançant la Sécu ; fuite des bases et contentieux fiscaux sont les freins classiques.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers : plus d’emplois et de salaires → plus de cotisations ; contribution des revenus financiers des entreprises ; fin d’exonérations ; taxation du capital.",
+      "analysis": "Schéma « croissance par la demande » : hausses salariales financent la Sécu si l’emploi tient. Contre-argument classique (élasticité travail/capital) : hausse du coût du travail peut réduire l’embauche ou accélérer l’automatisation. La contribution sur revenus financiers élargit l’assiette au-delà du salaire — pertinente face à la financiarisation — mais dépend de la traçabilité et de la mobilité des bases. Lecture sociologique : travail productif comme fondement de la solidarité, contre la rente.",
+      "forYou": "Financement par l’activité et le capital, pas par la baisse de vos droits sociaux.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Retraite à 60 ans",
+        "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Retraite à 60 ans pour toutes et tous ; priorité affichée aux métiers pénibles et à l’espérance de vie en bonne santé.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "Fabien Roussel 2027 — Retraite à 60 ans",
+        "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
+      },
+      "analysis": "60 ans pour tous + priorité pénibilité. Très favorable aux carrières longues/usées ; coût démographique élevé sans hausse d’activité ou de cotisations.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "Renforcement du public et de la répartition ; pas de bascule vers le privé.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Extension du public. Égalise l’accès si la qualité suit ; contrainte de recrutement et de financement public.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire",
+        "plus_public"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Élargissement de l’assiette de cotisations (revenus financiers) au profit de la Sécu.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Logique de socialisation des soins. Réduit le reste à charge ; tension offre / demande à anticiper.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_public"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Investissement dans les services publics éducatifs et culturels, salaires et emploi comme leviers d’ascension sociale.",
+      "tone": "favorable",
+      "exists": true,
+      "exposes": [
+        "jeunes",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "École et services comme ascenseur. Cohérent avec la sociologie de la reproduction (Bourdieu) : agir sur l’institution scolaire plus que sur le mérite individuel isolé.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Urgence climatique + reconquête industrielle publique ; ZFE avec aides.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Écologie populaire / planification. Cherche à lier climat et justice sociale ; succès lié à la crédibilité industrielle de la reconversion.",
+      "benefitHints": {
+        "helps": [
+          "jeunes",
+          "familles",
+          "tous"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Progressivité forte des droits de succession, franchise (ordre de 170–200 k€ selon textes), effort sur les très hauts patrimoines.",
+      "forYou": "Transmissions modestes protégées ; gros patrimoines davantage taxés.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Droits relevés sur hauts patrimoines. Redistribution successorale ; mêmes limites d’évitement que toute fiscalité patrimoniale.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Sécurité par le progrès social : services publics, emploi, école, justice de proximité — l’insécurité lue d’abord comme symptôme de relégation et de sous-investissement public.",
+      "analysis": "Proche de la criminologie sociale : traiter les causes (précarité, ségrégation). Efficace sur le long terme si les moyens suivent ; peut être jugé insuffisant face à l’urgence des faits violents si l’offre judiciaire et policière de terrain reste faible.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "prevention",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Paix, coopération internationale, critique de la logique de blocs.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Fabien Roussel 2027 — Nos propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "analysis": "Paix et non-alignement critique. Réduit l’escalade militaire ; débat sur la capacité de dissuasion face aux conflits régionaux.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Droits, régularisation travail, égalité, opposition à la forteresse.",
+      "analysis": "Proche LFI ; capacité d’accueil et emploi déclarés.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "accueil"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Laïcité émancipatrice, école publique.",
+      "analysis": "Tradition républicaine de gauche.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "laicite_ferme"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "VIe / démocratie sociale, proportionnelle.",
+      "analysis": "Rupture institutionnelle.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "Europe sociale, non aux traités austéritaires.",
+      "analysis": "Conflit potentiel avec règles UE.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Construction publique, loyers, nationalisations ciblées possibles.",
+      "analysis": "Volumes vs financement.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "loyers",
+        "construction"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Paix, non-alignement critique, industrie.",
+      "analysis": "Comme LFI, arbitrage alliances.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "diplomatie"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Égalité réelle, développement.",
+      "analysis": "Investissement lourd.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_territoires",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Prévention, moyens, justice de classe dénoncée.",
+      "analysis": "Long terme vs urgence des faits.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Cotisations, capital, fin d’exonérations.",
+      "analysis": "Sensibilité bases fiscales.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Emploi industriel, 32 h, salaires.",
+      "analysis": "Demande + industrie ; coût du travail.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps"
+      ]
+    }
+  ]
+}

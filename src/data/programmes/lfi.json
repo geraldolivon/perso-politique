@@ -1,0 +1,911 @@
+{
+  "partyId": "lfi",
+  "updatedAt": "2026-11-06",
+  "measures": [
+    {
+      "id": "smic",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_salary_floor",
+        "valueNet": 1700
+      },
+      "headline": "SMIC à 1 700 € net",
+      "detail": "Hausse immédiate du SMIC ; les salaires au-dessous sont portés à ce plancher.",
+      "source": {
+        "label": "L'Avenir en commun — Augmenter les salaires",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
+      }
+    },
+    {
+      "id": "indexation-salaires",
+      "themes": [
+        "salaire"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "index_salaries_on_inflation"
+      },
+      "headline": "Indexation des salaires sur l'inflation",
+      "source": {
+        "label": "L'Avenir en commun — Augmenter les salaires",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
+      }
+    },
+    {
+      "id": "indexation-retraites",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "retraite"
+        ]
+      },
+      "effect": {
+        "type": "index_pensions_on_inflation"
+      },
+      "headline": "Indexation des retraites (objectif salaires)",
+      "detail": "Le programme vise une indexation sur les salaires ; le budget intermédiaire parle aussi d'inflation.",
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      }
+    },
+    {
+      "id": "retraite-60",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 60,
+        "annuities": 40,
+        "note": "Retour progressif à 60 ans à taux plein pour 40 annuités ; décote supprimée."
+      },
+      "headline": "Retraite à 60 ans / 40 annuités",
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      }
+    },
+    {
+      "id": "pension-smic",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "retraite",
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_pension_floor",
+        "valueNet": 1700,
+        "careerCompleteOnly": true
+      },
+      "headline": "Pension minimale au SMIC revalorisé",
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      }
+    },
+    {
+      "id": "aspa",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "retraite"
+        ],
+        "maxIncome": 1400
+      },
+      "effect": {
+        "type": "set_aspa",
+        "valueNet": 1337
+      },
+      "headline": "Minimum vieillesse au seuil de pauvreté",
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      }
+    },
+    {
+      "id": "secu-100",
+      "themes": [
+        "sante"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.95
+      },
+      "headline": "100 % Sécu — reste à charge réduit",
+      "source": {
+        "label": "L'Avenir en commun — Sécurité sociale intégrale",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/construire-la-securite-sociale-integrale/"
+      }
+    },
+    {
+      "id": "heures-35",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "set_weekly_hours",
+        "hours": 35
+      },
+      "headline": "35 h effectives rétablies",
+      "detail": "Majoration des heures supplémentaires ; durée légale réellement appliquée.",
+      "source": {
+        "label": "L'Avenir en commun — Réduction du temps de travail",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi/"
+      }
+    },
+    {
+      "id": "heures-32-penible",
+      "themes": [
+        "duree",
+        "penibilite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "penibiliteAtLeast": "moderee"
+      },
+      "effect": {
+        "type": "set_weekly_hours",
+        "hours": 32
+      },
+      "headline": "32 h pour métiers pénibles / de nuit",
+      "source": {
+        "label": "L'Avenir en commun — Réduction du temps de travail",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi/"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Indexation automatique des salaires (privé + public) sur l’inflation.",
+      "forYou": "Le pouvoir d’achat salarial suivrait les prix sans attendre chaque négociation.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Augmenter les salaires",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
+      },
+      "analysis": "L’indexation automatique protège le pouvoir d’achat salarial contre l’inflation sans attendre la négociation. Contrepartie macro : rigidité des coûts salariaux, risque d’effet second tour prix–salaires si les entreprises répercutent, et compression des marges des PME exposées à la concurrence. Efficace pour les bas salaires ; le SMIC indexé existe déjà partiellement, l’extension au-delà change surtout le milieu de la distribution.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Objectif d’indexation des retraites sur les salaires (plus protecteur que les seuls prix) ; le budget intermédiaire évoque aussi l’inflation.",
+      "forYou": "Les pensions suivraient mieux la dynamique des revenus d’activité que la seule inflation.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      },
+      "analysis": "Indexer les pensions sur les salaires (plutôt que les seuls prix) aligne le niveau de vie des retraités sur celui des actifs et réduit le décrochage relatif. Coût budgétaire plus élevé quand les salaires réels progressent ; soutenable seulement si l’assiette cotisations et la productivité suivent. Sinon, hausse de cotisations, impôts ou endettement.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Écart plafonné de 1 à 20 dans une même entreprise ; métiers féminisés revalorisés.",
+      "tone": "favorable",
+      "highlight": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "L'Avenir en commun — Augmenter les salaires",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
+      },
+      "exists": true,
+      "analysis": "Le plafond 1–20 est un outil symbolique et redistributif interne aux entreprises. Effets attendus : compression des rémunérations extrêmes, possible contournement via filiales / stock-options / mobilité internationale des dirigeants. Peu d’impact sur les écarts inter-entreprises ou le patrimoine.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Rétablir les 35 h effectives (heures sup majorées) et passer à 32 h dans les métiers pénibles ou de nuit, avec généralisation possible par négociation.",
+      "forYou": "Orientation : travailler moins à salaire maintenu, surtout si votre métier est pénible (32 h).",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "penibilite",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Réduction du temps de travail",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi/"
+      },
+      "analysis": "Réduire le temps de travail à salaire maintenu augmente le coût horaire du travail. Gains possibles : emploi (partage du travail) et santé si la productivité suit ; risques : heures non déclarées, intensité accrue, perte de compétitivité sectorielle. Les 32 h ciblées pénibilité sont plus ciblées et mieux justifiées épidémiologiquement que une baisse généralisée.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Impôt sur le revenu à 14 tranches, taxation renforcée des hauts revenus / patrimoines (ligne « révolution fiscale »).",
+      "forYou": "Orientation : faire porter l'effort sur les plus aisés plutôt que sur les bas salaires.",
+      "tone": "favorable",
+      "exposes": [
+        "bas_revenus",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Révolution fiscale",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
+      },
+      "exists": true,
+      "analysis": "La progressivité renforcée (tranches, hauts revenus/patrimoines) est redistributive si l’assiette tient. Elasticité de l’offre de travail et mobilité du capital limitent le rendement marginal aux très hauts niveaux — d’où l’importance du contrôle et de la coopération fiscale. Incidence réelle : une part peut être répercutée sur l’emploi ou les prix.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers effectifs annoncés : hausse du SMIC et des salaires → élargissement de l’assiette cotisations ; dividendes / revenus du capital mieux soumis à cotisation ; fiscalité progressive sur hauts revenus et patrimoines ; réduction d’exonérations jugées inefficaces.",
+      "analysis": "Sur le plan macro, le schéma suppose une faible fuite des bases (capital, hauts revenus) et une élasticité de l’emploi à la taxation du travail limitée. Les hausses de SMIC/cotisations améliorent le financement social à court terme mais peuvent freiner l’emploi peu qualifié si non compensées (productivité, demande). La taxationsuccessorale / patrimoniale est redistributive mais son rendement dépend de l’évasion et de l’assiette réelle (travaux type Zucman / IPP). Risque : sous-estimer les délais de mise en œuvre et les contraintes européennes (aides d’État, mobilité du capital).",
+      "forYou": "Les hausses sociales sont présentées comme financées surtout par l’assiette et les plus aisés, pas par une baisse de vos droits.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Révolution fiscale",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives",
+        "deficit_investissement"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Retraite anticipée via le retour à 60 ans / 40 annuités ; métiers pénibles mieux reconnus dans la logique du programme.",
+      "forYou": "Avec une pénibilité marquée, l'âge de départ annoncé est nettement plus tôt qu'aujourd'hui.",
+      "tone": "favorable",
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "L'Avenir en commun — Garantir une retraite digne",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
+      },
+      "exists": true,
+      "analysis": "Anticiper l’âge de départ pour carrières pénibles reconnaît l’inégalité d’espérance de vie en bonne santé (données Drees / Insee). Coût : plus d’années de pension pour ces cohortes. Efficacité dépend de critères objectifs (métiers, expositions) pour éviter l’arbitraire et les effets d’aubaine.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "abaisser_age"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "Renforcement du public (école, santé, crèches) plutôt que transfert vers le privé.",
+      "forYou": "Moins de pression pour payer de votre poche ce que le service public prendrait en charge.",
+      "tone": "favorable",
+      "exposes": [
+        "bas_revenus",
+        "familles"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Communauté éducative / services",
+        "url": "https://www.lavenirencommun.org/programme/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/disposer-d-une-communaute-educative-complete-et-solide/"
+      },
+      "exists": true,
+      "analysis": "Renforcer le public réduit le reste à charge privé (école, santé, crèches) et peut améliorer l’égalité des chances. Condition : capacité de recrutement, qualité de service et financement pérenne — sinon files d’attente et report vers le privé pour ceux qui peuvent payer.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire",
+        "plus_public"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "100 % Sécu : réduction du reste à charge sur les soins.",
+      "forYou": "Sur un panier de soins de base, votre reste à charge baisserait fortement.",
+      "tone": "favorable",
+      "highlight": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Sécurité sociale intégrale",
+        "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/construire-la-securite-sociale-integrale/"
+      },
+      "exists": true,
+      "analysis": "Le « 100 % Sécu » baisse le reste à charge et l’effet de la mutuelle sur les bas revenus. Coût : transfert massif vers l’assurance maladie. Risques : demande induite de soins, tension sur l’offre (déserts médicaux) si les moyens humains ne suivent pas. Gains d’équité documentés sur l’accès financier.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_public"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Investissement massif dans l'école publique, la culture et la garantie d'autonomie.",
+      "forYou": "Orientation favorable à l'ascenseur social via le service public plutôt que des frais privés.",
+      "tone": "favorable",
+      "exposes": [
+        "jeunes",
+        "bas_revenus",
+        "familles"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — École et émancipation",
+        "url": "https://www.lavenirencommun.org/programme/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/disposer-d-une-communaute-educative-complete-et-solide/"
+      },
+      "exists": true,
+      "analysis": "Investir dans l’école et la culture vise l’ascenseur social via le capital humain. La littérature (économie de l’éducation) montre des rendements élevés précoces, mais l’effet dépend de la qualité pédagogique et du ciblage, pas seulement du budget global.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_scolaire"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Planification écologique rapide, sobriété, sortie accélérée des fossiles ; ZFE maintenues avec aides.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "jeunes",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Bifurcation écologique",
+        "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/"
+      },
+      "analysis": "Planification et sortie accélérée des fossiles réduisent le risque climatique systémique. Coûts de transition inégalement répartis (emploi fossile, mobilité périurbaine) : sans compensation, acceptabilité et justice sociale chutent. Efficacité carbone liée à la crédibilité des calendriers et au prix implicite du carbone.",
+      "benefitHints": {
+        "helps": [
+          "jeunes",
+          "familles",
+          "tous"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "ambition"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Cumul vie entière des dons/héritages ; droits relevés sur les très hauts patrimoines (objectif redistributif ~20 Md€ annoncés).",
+      "forYou": "Si vous avez un patrimoine élevé à transmettre : fiscalité plus lourde. Si patrimoine faible/moyen : peu d’impact, logique de justice successorale.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "L'Avenir en commun — Révolution fiscale",
+        "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
+      },
+      "analysis": "Taxer plus les transmissions élevées réduit la reproduction successorale des inégalités (Piketty / Zucman). Contournements (démembrement, expatriation) et coût politique sont les freins principaux. Impact faible sur les transmissions modestes si les abattements tiennent.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles"
+        ],
+        "hurts": [
+          "heritiers"
+        ]
+      },
+      "orientationTags": [
+        "redistribuer"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Priorité à la prévention sociale (école, emploi, logement), police de proximité / municipalisée selon territoires, justice rapide et égalitaire, lutte contre les discriminations — plutôt qu’une logique purement quantitative d’effectifs.",
+      "analysis": "La sécurité est définie comme capacité à vivre sans crainte au quotidien : accès à des services, confiance dans la justice, réduction des inégalités qui nourrissent les tensions. La littérature montre qu’une escalade répressive mal calibrée peut accroître les conflits police–population sans baisser durablement les victimisations ; LFI mise sur les causes structurelles, au prix d’un débat sur l’efficacité à court terme face aux faits violents.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "L'Avenir en commun — Adaptation / sécurité civile",
+        "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/planifier-l-adaptation-au-changement-climatique/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "prevention"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Non-alignement critique, priorité à la paix et à la justice climatique internationale.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "jeunes"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "L'Avenir en commun — Bifurcation écologique & internationale",
+        "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/"
+      },
+      "analysis": "Non-alignement et priorité à la paix réduisent le risque d’escalade pour les générations futures, mais peuvent affaiblir la dissuasion collective (OTAN/UE) face à des acteurs révisionnistes. Arbitrage entre autonomie stratégique et sécurité des alliances.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Régularisation des travailleurs sans papiers, accueil digne, opposition aux centres fermés de masse ; priorité droits et intégration par le travail/logement.",
+      "analysis": "Augmente la population éligible aux droits et à l’emploi déclaré ; tensions politiques et capacité d’accueil territoriale à dimensionner.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "accueil"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Laïcité stricte de l’État et des services publics, liberté de conscience ; opposition aux instrumentalisation xénophobes de la laïcité.",
+      "analysis": "Cadre républicain classique ; le débat porte surtout sur l’application scolaire et l’espace public.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "ouverte"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "VIe République / assemblée constituante, proportionnelle, référendum d’initiative citoyenne.",
+      "analysis": "Réduit le présidentialisme ; coût de transition institutionnelle et incertitude constitutionnelle élevés.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "Europe des peuples, non-alignement critique, conditionnalité sociale/écologique ; remise en cause de règles budgétaires jugées austéritaires.",
+      "analysis": "Autonomie vs isolation : gains de marge nationale, risques de conflit avec règles UE et marchés.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Encadrement des loyers, construction publique massive, réquisition des logements vacants, isolation planifiée.",
+      "analysis": "Répond à la crise du logement ; capacité de production BTP et financement public sont le goulot.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "familles",
+          "jeunes"
+        ],
+        "hurts": [
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "loyers",
+        "construction"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Dissuasion maintenue, sortie progressive de commandements perçus comme trop atlantistes, priorité paix.",
+      "analysis": "Arbitrage autonomie / alliances ; coût d’une posture non alignée face aux menaces régionales.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "diplomatie"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Égalité réelle, planification écologique adaptée, fin des inégalités de prix et de services.",
+      "analysis": "Investissements lourds ; gouvernance locale et contraintes géographiques.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "egalite_territoires"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Justice de proximité, moyens aux greffes, alternatives à la prison pour non-violents, lutte contre les discriminations.",
+      "analysis": "Baisse possible de la récidive long terme si moyens suivent ; débat sur la réponse aux faits graves.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "diplomatie"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Budget 2027 chiffré avec recettes (ISF, niches, cotisations) vs dépenses ; logique de partage des richesses.",
+      "analysis": "Chiffrage partisan ; sensibilité forte à l’élasticité des bases fiscales et à la fuite de capital.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "recettes_progressives",
+        "deficit_investissement"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Emploi par hausse des salaires, RTT, planification industrielle écologique.",
+      "analysis": "Hypothèse keynésienne + offre verte ; risque d’effet coût du travail si productivité ne suit pas.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "retraites",
+          "jeunes",
+          "familles",
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "reduire_temps"
+      ]
+    }
+  ]
+}

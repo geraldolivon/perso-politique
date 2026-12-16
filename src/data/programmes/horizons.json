@@ -1,0 +1,718 @@
+{
+  "partyId": "horizons",
+  "updatedAt": "2026-11-18",
+  "measures": [
+    {
+      "id": "heures-nego",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "weekly_hours_by_negotiation",
+        "note": "Fin des 35 h comme cadre unique ; heures au-delà de 35 h exonérées d’impôt et de cotisations salariales."
+      },
+      "headline": "Fin des 35 h + heures sup exonérées",
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    },
+    {
+      "id": "retraite-65",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 65,
+        "annuities": 45,
+        "note": "Reprise réforme 2023 puis montée vers 65 ans / 45 annuités ; départs anticipés carrières longues / pénibles dans une fourchette 60–64."
+      },
+      "headline": "Âge de départ vers 65 ans / 45 annuités",
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    },
+    {
+      "id": "secu-coupes",
+      "themes": [
+        "sante",
+        "financement"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.58
+      },
+      "headline": "Économies sociales massives",
+      "detail": "Objectif ~150 Md€ d’économies dont une moitié sur la dépense sociale ; 250 000 postes de fonctionnaires en moins.",
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Pas d’indexation automatique des salaires ; priorité à l’équilibre budgétaire et aux heures supplémentaires exonérées.",
+      "forYou": "Pas d’index légal ; le pouvoir d’achat passerait surtout par le volume d’heures travaillées.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Pas d’index : le pouvoir d’achat passe par le volume d’heures et l’équilibre macro. Cohérent avec une règle d’or ; exposé les salariés à l’inflation non compensée.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Indexation des pensions soumise à la règle d’or budgétaire et aux économies ; capitalisation / épargne retraite encouragée.",
+      "forYou": "Les pensions publiques peuvent être arbitrées ; l’épargne individuelle devient un filet complémentaire.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Indexation arbitrable + épargne. Les comptes publics priment ; le risque vieillesse bascule vers l’individu.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "allonger"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Pas de plafond 1–20.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Pas de plafond. Marché des dirigeants libre ; écarts comme signal de performance — contesté empiriquement au-delà d’un seuil.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Mettre fin aux 35 h ; heures >35 h exonérées d’impôt et de cotisations salariales (incitation à travailler plus).",
+      "forYou": "Orientation claire : travailler davantage, avec allègement fiscal/social sur les heures au-delà de 35 h.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Heures supplémentaires exonérées / flexibilité. Augmente l’offre de travail déclarée ; peut allonger les durées effectives sans hausse du taux horaire.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Aucun nouvel impôt ; −50 Md€ d’impôts de production ; heures >35 h exonérées ; donations familiales doublées 3 ans.",
+      "forYou": "Peu de redistribution directe pour les bas salaires ; gain surtout si vous faites des heures supplémentaires.",
+      "tone": "mixte",
+      "exists": false,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Règle d’or et compression. Crédibilité dette vs capacité à investir et à stabiliser en récession (procyclicalité).",
+      "benefitHints": {
+        "helps": [
+          "proprietaires",
+          "heritiers",
+          "tous"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Leviers : ~150 Md€ d’économies (dont moitié sociale) ; règle d’or budgétaire par référendum ; capitalisation / épargne retraite.",
+      "analysis": "Ampleur des économies très élevée au regard des expériences passées (non-exécution, coût politique). Une règle d’or constitutionnelle contraint la politique contra-cyclique (Keynes) : utile contre le dérapage chronique, dangereuse en récession. Couper la moitié « sociale » touche les stabilisateurs automatiques et peut accroître inégalités et précarité — avec effets secondaires sur la cohésion et, in fine, sur la sécurité. La capitalisation complète le tableau d’un État plus « assureur minimum ».",
+      "forYou": "Financement par compression de la dépense et bascule vers l’épargne privée.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "retraites"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "austerite",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Départs anticipés possibles pour carrières longues / métiers pénibles dans une fourchette, mais cadre général poussé vers 65 ans.",
+      "tone": "mixte",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Départs anticipés limités dans un cadre d’âge relevé. Compromis étroit ; beaucoup d’usure non couverte.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "allonger"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "250 000 fonctionnaires en moins, fusion/privatisation d’agences, chômage limité à 12 mois (−50 ans).",
+      "forYou": "Les ménages dépendant du service public et des prestations sont les plus exposés.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "jeunes"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Économies dont sociales. Court terme budgétaire ; long terme : capital humain et cohésion.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Coupes sur la dépense sociale : pression probable sur le reste à charge et l’offre publique.",
+      "tone": "defavorable",
+      "exists": false,
+      "exposes": [
+        "bas_revenus",
+        "retraites"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Maîtrise et complémentarité privée. Reste à charge potentiellement plus élevé pour les soins hors panier.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "plus_prive"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "Priorité à l’équilibre budgétaire plutôt qu’à un grand plan redistributif école/culture ; allocation familiale unique évoquée par ailleurs (350 €).",
+      "tone": "mixte",
+      "exists": false,
+      "exposes": [
+        "familles",
+        "jeunes"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Méritocratie et responsabilité individuelle. Sous-estime les effets de lieu et d’héritage culturel/économique.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "selection",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Adaptation progressive, révision de normes, innovation ; austérité budgétaire en parallèle.",
+      "tone": "mixte",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Transition sous contrainte budgétaire. Risque d’investir trop peu trop tard ; coûts climatiques futurs.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ],
+        "hurts": [
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "pragmatisme",
+        "assouplir"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Plafonds de donation doublés pendant 3 ans (enfants et petits-enfants).",
+      "forYou": "Très favorable à la transmission rapide du vivant si vous avez descendants et patrimoine.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles",
+        "proprietaires"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Pas de choc successoral. Préserve les stratégies patrimoniales familiales.",
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "familles",
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "Sécurité pragmatique d’élus locaux : moyens, autorité, efficacité opérationnelle, avec une rhétorique de résultats plutôt que de causes sociales profondes.",
+      "analysis": "Mise sur la capacité de l’État et des maires à « faire tenir » l’ordre. Peut améliorer la réponse courte si les indicateurs et le management suivent ; sous-estime souvent les leviers sociaux et scolaires qui déterminent la sécurité sur dix ans.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "fermete",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Europe de défense / atlantisme, réalisme budgétaire ; climat secondaire face à l’équilibre des comptes.",
+      "tone": "mixte",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Repère 2027 — Fiscalité / Horizons",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "analysis": "Pragmatisme d’exécutif / élus locaux. Stabilité opérationnelle ; peu de rupture doctrinale.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Contrôle, intégration, pragmatisme exécutif.",
+      "analysis": "Continuité centre-droit.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "controle",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Fermeté républicaine.",
+      "analysis": "Peu de rupture.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "laicite_ferme"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "Stabilité, règle d’or, pas de VIe.",
+      "analysis": "Présidentialisme + discipline budgétaire.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "UE assumée, compétitivité.",
+      "analysis": "Ancrage marché.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "plus_europe",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Offre, maires, densification.",
+      "analysis": "Localisme ; volumes.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "proprietaires"
+        ]
+      },
+      "orientationTags": [
+        "construction",
+        "accession"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Effort de défense, alliances.",
+      "analysis": "Budget.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Continuité, développement.",
+      "analysis": "Peu de doctrine distinctive.",
+      "tone": "neutre",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "equilibre",
+        "recentrage"
+      ]
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Efficacité, résultats, autorités locales.",
+      "analysis": "Management plus que causes.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous",
+          "familles",
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ]
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "150 Md€ d’économies, règle d’or.",
+      "analysis": "Cohérence par austérité — exécution historique difficile.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ],
+        "hurts": []
+      },
+      "orientationTags": [
+        "austerite",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Heures, compétitivité, seniors.",
+      "analysis": "Offre de travail.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ],
+        "hurts": []
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    }
+  ]
+}

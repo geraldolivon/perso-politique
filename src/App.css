@@ -1,0 +1,231 @@
+.app {
+  position: relative;
+  color: var(--ink);
+  height: 100dvh;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+}
+
+.atmosphere {
+  position: fixed;
+  inset: 0;
+  z-index: -1;
+  background: var(--atmosphere-bg);
+}
+
+.hero {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: 0.85rem 0.85rem 0.65rem;
+}
+
+.hero h1 {
+  margin: 0;
+  width: 100%;
+  max-width: none;
+  font-family: var(--font-display);
+  font-size: clamp(1.35rem, 2.6vw, 2rem);
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
+  color: var(--ink);
+  white-space: nowrap;
+}
+
+.lede {
+  margin: 0.4rem 0 0;
+  width: 100%;
+  max-width: none;
+  font-size: clamp(0.88rem, 1.2vw, 1rem);
+  line-height: 1.45;
+  color: var(--ink-soft);
+  white-space: nowrap;
+}
+
+.heroActions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem;
+  margin-top: 0.55rem;
+}
+
+.shareBtn {
+  border: 1px solid var(--border-strong);
+  background: var(--surface);
+  color: var(--ink);
+  border-radius: 999px;
+  padding: 0.35rem 0.75rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 650;
+  cursor: pointer;
+}
+
+.shareBtn:hover {
+  border-color: var(--accent);
+  background: color-mix(in srgb, var(--accent) 10%, var(--surface));
+}
+
+.shareBtnPrimary {
+  border-color: color-mix(in srgb, var(--accent) 55%, var(--border-strong));
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--ink);
+}
+
+.shareBtnPrimary:hover {
+  background: color-mix(in srgb, var(--accent) 22%, var(--surface));
+}
+
+.footer a {
+  color: var(--accent);
+  font-weight: 650;
+  text-decoration: none;
+}
+
+.footer a:hover {
+  text-decoration: underline;
+}
+
+/* Pleine largeur : sidebar étroite + résultats max */
+.workspace {
+  flex: 1 1 auto;
+  min-height: 0;
+  width: 100%;
+  padding: 0 0.5rem 0 0.65rem;
+  display: grid;
+  grid-template-columns: minmax(200px, 230px) minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: stretch;
+}
+
+.sidebar,
+.results {
+  min-height: 0;
+  min-width: 0;
+  overscroll-behavior: contain;
+  -webkit-overflow-scrolling: touch;
+}
+
+.sidebar {
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-right: 0.15rem;
+  padding-bottom: 1rem;
+  scrollbar-gutter: stable;
+}
+
+.results {
+  overflow-x: hidden;
+  overflow-y: auto;
+  padding-right: 0.35rem;
+  padding-bottom: 1rem;
+  scrollbar-gutter: stable;
+}
+
+.footer {
+  flex: 0 0 auto;
+  width: 100%;
+  padding: 0.35rem 0.85rem 0.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  border-top: 1px solid var(--border);
+  background: color-mix(in srgb, var(--surface) 55%, transparent);
+}
+
+.footerLead {
+  margin: 0;
+  max-width: none;
+  font-size: 0.72rem;
+  line-height: 1.4;
+  color: var(--muted);
+}
+
+.footerLead strong {
+  color: var(--ink-soft);
+}
+
+.footerAnnexes {
+  display: flex;
+  flex-direction: column;
+  gap: 0.3rem;
+  max-height: min(72dvh, 42rem);
+  overflow-y: auto;
+  overscroll-behavior: contain;
+}
+
+.footerAnnexes > * {
+  margin: 0;
+}
+
+/* Écrans moyens : sidebar encore un peu plus étroite */
+@media (max-width: 1200px) {
+  .workspace {
+    grid-template-columns: minmax(180px, 210px) minmax(0, 1fr);
+    gap: 0.5rem;
+  }
+}
+
+/* Tablette / mobile : flux page unique */
+@media (max-width: 960px) {
+  .app {
+    display: block;
+    height: auto;
+    max-height: none;
+    overflow: visible;
+  }
+
+  .workspace {
+    display: flex;
+    flex-direction: column;
+    min-height: auto;
+    flex: none;
+    padding: 0 0.75rem 0.5rem;
+    gap: 1rem;
+  }
+
+  .sidebar,
+  .results {
+    overflow: visible;
+    max-height: none;
+    padding-right: 0;
+  }
+
+  .sidebar {
+    padding-bottom: 0;
+  }
+
+  .hero {
+    padding: 1rem 0.75rem 0.7rem;
+  }
+
+  .hero h1 {
+    font-size: clamp(1.15rem, 5vw, 1.7rem);
+    white-space: normal;
+  }
+
+  .lede {
+    font-size: 0.9rem;
+    white-space: normal;
+  }
+
+  .footer {
+    padding: 0.45rem 0.75rem 1.25rem;
+  }
+
+  .footerAnnexes {
+    max-height: none;
+    overflow: visible;
+  }
+}
+
+@media (max-width: 560px) {
+  .hero,
+  .workspace,
+  .footer {
+    padding-left: 0.65rem;
+    padding-right: 0.65rem;
+  }
+}

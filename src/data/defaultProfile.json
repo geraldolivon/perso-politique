@@ -1,0 +1,62 @@
+{
+  "asOf": "2026-04-01",
+  "note": "Profil de démarrage pédagogique : démographie type INSEE + ordre des priorités inspiré des préoccupations nationales des Français dans l’Eurobaromètre Standard (Commission européenne). Aucune orientation politique n’est pré-remplie (trop tendancieux).",
+  "sources": [
+    {
+      "label": "Eurobaromètre Standard 105 — printemps 2026 (QA3, France)",
+      "url": "https://europa.eu/eurobarometer",
+      "note": "Deux problèmes les plus importants pour le pays : inflation / coût de la vie 40 %, situation économique 17 %, santé 17 %, dette publique 16 %, insécurité 15 %, immigration 10 %, chômage 10 %, etc."
+    },
+    {
+      "label": "Représentation CE en France — Eurobaromètre 104 automne 2025",
+      "url": "https://france.representation.ec.europa.eu/informations-et-evenements/informations/la-derniere-enquete-eurobarometre-confirme-le-rapport-ambivalent-des-francais-legard-de-lue-2025-12-15_fr",
+      "note": "Inflation, dette et situation économique en tête des préoccupations françaises."
+    },
+    {
+      "label": "INSEE — âge médian de la population",
+      "url": "https://www.insee.fr/fr/statistiques/2381476",
+      "note": "Âge médian ≈ 42 ans (2026)."
+    },
+    {
+      "label": "INSEE — niveau de vie médian",
+      "url": "https://www.insee.fr/fr/statistiques/2416878",
+      "note": "Niveau de vie médian ensemble ≈ 26 740 €/an (2024) ; salaire net médian privé d’ordre ~2 100 €/mois pour un actif type."
+    }
+  ],
+  "priorityOrder": [
+    "pouvoir_achat",
+    "sante",
+    "budget",
+    "securite",
+    "emploi_temps",
+    "immigration",
+    "defense_justice",
+    "education",
+    "retraite",
+    "logement",
+    "ecologie",
+    "europe_institutions",
+    "laicite",
+    "outre_mer"
+  ],
+  "profile": {
+    "gender": "nsp",
+    "age": 42,
+    "education": "bac",
+    "activity": "actif",
+    "professionId": "employe_bureau",
+    "yearsWorked": 20,
+    "firstJobAge": 22,
+    "monthlyIncomeNet": 2100,
+    "penibiliteOverride": null,
+    "patrimoine": "faible",
+    "propriete": "proprio_rp",
+    "family": {
+      "parentsACharge": false,
+      "partenaire": true,
+      "enfants": 1,
+      "petitsEnfants": 0
+    },
+    "directions": {}
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "note": "Projections illustratives inspirées des ordres de grandeur IPCC / trajectoires politiques — pas une prévision scientifique fine. Elles servent à comparer l’ambition climatique annoncée des programmes.",
+  "source": {
+    "label": "Ordres de grandeur IPCC / comparatifs programmes 2027",
+    "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
+  },
+  "parties": {
+    "lfi": {
+      "ambition": "ambitieuse",
+      "warming2050C": 1.7,
+      "warming2100C": 2.0,
+      "conflictRisk": "moyen",
+      "climateLabel": "Planification écologique rapide, sobriété, sortie fossiles accélérée",
+      "geopoliticsLabel": "Non-alignement / multilatéralisme critique, priorité climat et paix sociale",
+      "summary": "Monde où la contrainte carbone est forte et précoce : moins de chocs climatiques extrêmes qu’en trajectoire lente, mais tensions possibles sur l’énergie et l’industrie pendant la transition."
+    },
+    "ps": {
+      "ambition": "progressive",
+      "warming2050C": 1.9,
+      "warming2100C": 2.3,
+      "conflictRisk": "moyen",
+      "climateLabel": "Transition juste, Green Deal défendu, rythme négocié",
+      "geopoliticsLabel": "Europe sociale-écologique, coopération multilatérale",
+      "summary": "Monde de transition progressive : réchauffement contenu par rapport au laissez-faire, avec effort de justice sociale pour limiter les conflits d’acceptabilité."
+    },
+    "ensemble": {
+      "ambition": "techno",
+      "warming2050C": 2.0,
+      "warming2100C": 2.4,
+      "conflictRisk": "moyen",
+      "climateLabel": "Écologie technologique (nucléaire, innovation), moins de contraintes ménages",
+      "geopoliticsLabel": "Europe compétitive, alliances occidentales, souveraineté énergétique via le nucléaire",
+      "summary": "Monde misant sur le progrès technique : décarbonation possible si les investissements suivent, risque de retards si l’innovation ne suffit pas à compenser la consommation."
+    },
+    "lr": {
+      "ambition": "lente",
+      "warming2050C": 2.2,
+      "warming2100C": 2.8,
+      "conflictRisk": "eleve",
+      "climateLabel": "Adaptation progressive, réduction des normes (ZFE, Green Deal remis en cause)",
+      "geopoliticsLabel": "Souveraineté nationale, réalisme stratégique, moins d’intégration climatique UE",
+      "summary": "Monde plus chaud et plus exposé aux chocs (canicules, migrations climatiques, tensions ressources) ; priorité affichée à l’adaptation et à la souveraineté plutôt qu’à la contrainte."
+    },
+    "rn": {
+      "ambition": "faible",
+      "warming2050C": 2.3,
+      "warming2100C": 3.0,
+      "conflictRisk": "tres_eleve",
+      "climateLabel": "Climat reconnu, refus d’écologie « punitive », sortie Green Deal",
+      "geopoliticsLabel": "Frontières, priorité nationale, moindre multilatéralisme climatique",
+      "summary": "Monde plus instable : réchauffement plus élevé, pressions migratoires et sécuritaires accrues ; réponses centrées sur le contrôle des frontières plutôt que sur l’atténuation mondiale."
+    },
+    "pcf": {
+      "ambition": "ambitieuse",
+      "warming2050C": 1.8,
+      "warming2100C": 2.1,
+      "conflictRisk": "moyen",
+      "climateLabel": "Urgence climatique + industrie publique, planification",
+      "geopoliticsLabel": "Paix, désarmement relatif, coopération internationale non alignée",
+      "summary": "Monde de transition industrielle planifiée : ambition climatique réelle, conflits possibles autour de l’emploi industriel et de la redistribution."
+    },
+    "ecologistes": {
+      "ambition": "tres_ambitieuse",
+      "warming2050C": 1.6,
+      "warming2100C": 1.8,
+      "conflictRisk": "bas",
+      "climateLabel": "Priorité absolue climat, normes fortes, Green Deal renforcé, bio/agriculture",
+      "geopoliticsLabel": "Diplomatie climatique, Europe verte, sécurité humaine",
+      "summary": "Monde le plus orienté « atténuation » : moindre hausse de température à long terme si appliqué, transformations fortes des modes de vie et de production dès maintenant."
+    },
+    "horizons": {
+      "ambition": "techno",
+      "warming2050C": 2.1,
+      "warming2100C": 2.5,
+      "conflictRisk": "eleve",
+      "climateLabel": "Adaptation + innovation, révision de normes, austérité budgétaire",
+      "geopoliticsLabel": "Atlantisme / Europe de défense, réalisme budgétaire",
+      "summary": "Monde d’adaptation sous contrainte budgétaire : risques climatiques plus marqués ; stabilité géopolitique recherchée via alliances classiques plutôt que leadership climat."
+    }
+  }
+}

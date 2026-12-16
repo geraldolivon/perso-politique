@@ -1,0 +1,68 @@
+{
+  "asOf": "2026-12-01",
+  "note": "Heuristique pédagogique : probabilité estimée qu’une offre politique de ce camp atteigne le second tour d’une présidentielle, d’après les intentions de vote 1er tour publiées fin 2026 (agrégats type franceinfo / instituts). Ce n’est ni une prédiction certifiée ni une consigne de vote. Les candidatures varient selon les hypothèses de sondage ; on rattache chaque parti à l’offre la plus souvent testée.",
+  "sources": [
+    {
+      "label": "franceinfo — agrégateur sondages présidentielle 2027",
+      "url": "https://www.franceinfo.fr/elections/sondages/sondages-presidentielle-2027-suivez-les-intentions-de-vote-au-premier-et-au-second-tour-jour-apres-jour_8314005.html"
+    },
+    {
+      "label": "voteren2027.fr — dépôt Commission des sondages",
+      "url": "https://voteren2027.fr/sondages/"
+    },
+    {
+      "label": "Cluster17 / Politico — 30 nov. 2026 (ex.)",
+      "url": "https://voteren2027.fr/sondages/"
+    }
+  ],
+  "parties": {
+    "rn": {
+      "probSecondRound": 0.9,
+      "label": "Très élevée",
+      "hint": "Souvent largement en tête du 1er tour dans les enquêtes récentes.",
+      "proxyCandidate": "Marine Le Pen / Jordan Bardella"
+    },
+    "lfi": {
+      "probSecondRound": 0.52,
+      "label": "Plausible",
+      "hint": "Souvent 2e ou dans le duo de tête côté gauche dans les hypothèses récentes.",
+      "proxyCandidate": "Jean-Luc Mélenchon"
+    },
+    "horizons": {
+      "probSecondRound": 0.32,
+      "label": "Possible",
+      "hint": "Édouard Philippe apparaît régulièrement dans le haut du tableau centre-droit.",
+      "proxyCandidate": "Édouard Philippe"
+    },
+    "ps": {
+      "probSecondRound": 0.18,
+      "label": "Faible",
+      "hint": "Glucksmann autour de ~10–13 % : possible selon hypothèses, souvent hors duo de tête.",
+      "proxyCandidate": "Raphaël Glucksmann"
+    },
+    "lr": {
+      "probSecondRound": 0.1,
+      "label": "Faible",
+      "hint": "Retailleau bas dans plusieurs hypothèses ; d’autres candidatures LR (ex. Lisnard) ne sont pas dans ce comparatif.",
+      "proxyCandidate": "Bruno Retailleau"
+    },
+    "ensemble": {
+      "probSecondRound": 0.08,
+      "label": "Très faible",
+      "hint": "Attal souvent bas quand d’autres candidatures du centre sont testées en parallèle.",
+      "proxyCandidate": "Gabriel Attal"
+    },
+    "ecologistes": {
+      "probSecondRound": 0.04,
+      "label": "Très faible",
+      "hint": "Intentions 1er tour généralement très bas.",
+      "proxyCandidate": "Marine Tondelier"
+    },
+    "pcf": {
+      "probSecondRound": 0.03,
+      "label": "Très faible",
+      "hint": "Intentions 1er tour généralement très bas.",
+      "proxyCandidate": "Fabien Roussel"
+    }
+  }
+}
