@@ -734,13 +734,7 @@ export function ImpactColumns({
     <section className={styles.wrap}>
       <header className={styles.header}>
         <div>
-          <p className={styles.kicker}>Comparaison</p>
           <h2>Ce que chaque parti prévoit pour vous</h2>
-          <p className={styles.sub}>
-            Titre de rubrique dans <strong>Aujourd’hui</strong>. Pastilles =
-            orientation vs impact. Vert / rouge sur les propositions = présence
-            ou absence.
-          </p>
         </div>
         <button
           type="button"

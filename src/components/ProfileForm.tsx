@@ -110,12 +110,10 @@ export function ProfileForm({
   return (
     <form className={styles.form} onSubmit={(e) => e.preventDefault()}>
       <header className={styles.header}>
-        <p className={styles.kicker}>Votre situation</p>
         <h2>Profil</h2>
         <p className={styles.hint}>
           Démarrage sur un <strong>profil type</strong> (INSEE + priorités
-          Eurobaromètre). Orientations = optionnelles dans chaque rubrique,
-          hors score. Rien n’est envoyé à un serveur.
+          Eurobaromètre). Rien n’est envoyé à un serveur.
         </p>
         {onCopyLink ? (
           <button type="button" className={styles.copyBtn} onClick={onCopyLink}>

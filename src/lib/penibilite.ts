@@ -10,7 +10,9 @@ const ORDER: Record<PenibiliteLevel, number> = {
 }
 
 export function listProfessions(): Profession[] {
-  return professions
+  return [...professions].sort((a, b) =>
+    a.label.localeCompare(b.label, 'fr', { sensitivity: 'base' }),
+  )
 }
 
 export function getProfession(id: string | null): Profession | null {

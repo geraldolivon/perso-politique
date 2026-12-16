@@ -139,9 +139,7 @@ export default function App() {
         <p className="lede">
           Voir comment les propositions de chaque parti toucheraient votre
           quotidien, votre futur et celui de votre entourage. Ceci n’est pas
-          une consigne de vote. Il faut également garder en tête qu’un parti
-          au pouvoir peut être freiné par l’opposition au Parlement, et au
-          Sénat.
+          une consigne de vote.
         </p>
         <div className="heroActions">
           <button
@@ -223,7 +221,8 @@ export default function App() {
         <p className="footerLead">
           <strong>Disclaimer.</strong> Outil citoyen indépendant. Estimations
           simplifiées à partir de programmes — pas un avis d’imposition ni une
-          projection officielle. Voir{' '}
+          projection officielle. Un parti au pouvoir peut aussi être freiné par
+          l’opposition au Parlement et au Sénat. Voir{' '}
           <a
             href="/methode"
             onClick={(e) => {

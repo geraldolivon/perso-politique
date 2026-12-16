@@ -152,9 +152,6 @@ export function FeasibilityAnnex() {
             mettre en œuvre, et délai avant effets visibles. Ordre de grandeur
             pédagogique — pas un chiffrage officiel.
           </p>
-          <p className={styles.meta}>
-            Référence {data.asOf}. {data.note}
-          </p>
           <div className={styles.legend}>
             <span>
               <strong>Coût</strong> : effort budgétaire / fiscal

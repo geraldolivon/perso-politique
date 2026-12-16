@@ -23,6 +23,14 @@
   font-weight: 600;
 }
 
+.hintInline {
+  font-family: var(--font-body);
+  font-size: 0.72em;
+  font-weight: 550;
+  color: var(--muted);
+  letter-spacing: 0;
+}
+
 .sub {
   margin: 0 0 0.75rem;
   font-size: 0.86rem;

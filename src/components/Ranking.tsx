@@ -165,13 +165,10 @@ export function Ranking({ ranked }: Props) {
       className={styles.wrap}
       aria-label="Indice d’alignement pour votre profil"
     >
-      <p className={styles.kicker}>Pour votre profil</p>
-      <h2>Qui colle le plus à votre profil ?</h2>
-      <p className={styles.sub}>
-        Score relatif dans le peloton : 100 = le programme qui vous arrange le
-        plus selon salaire, fiscalité, cartes « pour vous », votes… pas selon
-        ce que vous cochez comme orientation.
-      </p>
+      <h2>
+        Qui colle le plus à votre profil ?{' '}
+        <span className={styles.hintInline}>(complétez-le d’abord !)</span>
+      </h2>
 
       <RankRow parties={top3} startRank={1} bars={bars} />
 

@@ -16,7 +16,9 @@ export function Methodo({ showPageLinks = true }: Props) {
           politiques à votre situation. Ce n’est ni un conseil de vote, ni une
           simulation officielle. Les chiffres sont simplifiés et toujours les
           mêmes pour un même profil : ils servent à comprendre des ordres de
-          grandeur, pas à remplir votre déclaration d’impôts.
+          grandeur, pas à remplir votre déclaration d’impôts. Un parti au
+          pouvoir peut aussi être freiné par l’opposition au Parlement et au
+          Sénat.
         </p>
         <p>
           Au premier chargement, le profil proposé s’appuie sur des repères
