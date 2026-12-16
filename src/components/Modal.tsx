@@ -6,11 +6,19 @@ interface Props {
   title: string
   onClose: () => void
   children: ReactNode
-  /** large = priorités pleine largeur */
+  /** large = priorités pleine largeur ; fill = occupe la hauteur utile (tableaux) */
   size?: 'md' | 'lg'
+  fillHeight?: boolean
 }
 
-export function Modal({ open, title, onClose, children, size = 'md' }: Props) {
+export function Modal({
+  open,
+  title,
+  onClose,
+  children,
+  size = 'md',
+  fillHeight = false,
+}: Props) {
   const titleId = useId()
   const panelRef = useRef<HTMLDivElement>(null)
 
@@ -41,7 +49,7 @@ export function Modal({ open, title, onClose, children, size = 'md' }: Props) {
     >
       <div
         ref={panelRef}
-        className={`${styles.panel} ${size === 'lg' ? styles.panelLg : ''}`}
+        className={`${styles.panel} ${size === 'lg' ? styles.panelLg : ''} ${fillHeight ? styles.panelFill : ''}`}
         role="dialog"
         aria-modal="true"
         aria-labelledby={titleId}
@@ -60,7 +68,9 @@ export function Modal({ open, title, onClose, children, size = 'md' }: Props) {
             ×
           </button>
         </header>
-        <div className={styles.body}>{children}</div>
+        <div className={`${styles.body} ${fillHeight ? styles.bodyFill : ''}`}>
+          {children}
+        </div>
       </div>
     </div>
   )

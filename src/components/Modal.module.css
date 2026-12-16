@@ -27,6 +27,22 @@
   width: min(980px, 100%);
 }
 
+.panelFill {
+  height: min(94dvh, 960px);
+}
+
+.bodyFill {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  padding-bottom: 0.55rem;
+}
+
+.bodyFill > * {
+  flex: 1 1 auto;
+  min-height: 0;
+}
+
 .header {
   flex: 0 0 auto;
   display: flex;

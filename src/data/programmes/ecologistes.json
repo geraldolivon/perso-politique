@@ -130,7 +130,7 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Indexation du point d’indice sur l’inflation ; revalo fonction publique. Pas d’indexation automatique tous salaires privés annoncée comme LFI.",
+      "position": "Les Écologistes veulent indexer le point d’indice de la fonction publique sur l’inflation. Ils n’annoncent pas d’indexation automatique des salaires du privé.",
       "forYou": "Surtout protecteur si vous êtes dans le public ; le privé reste surtout sur négociation / SMIC.",
       "tone": "mixte",
       "exists": true,
@@ -142,7 +142,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Index du point d’indice (public) : protège surtout la fonction publique. Le privé reste exposé à la négociation — dualité public/privé du pouvoir d’achat.",
+      "analysis": "Le gel du point d’indice entre 2010 et 2016, puis des hausses inférieures à l’inflation, ont réduit le pouvoir d’achat des agents publics. Chaque point d’indice coûte environ 2 milliards d’euros par an à l’ensemble des employeurs publics (État, collectivités, hôpitaux). Dans le privé, les salaires restent déterminés par la négociation et le SMIC, ce qui creuse une dualité de protection entre public et privé, avec un possible effet d’entraînement des hausses publiques sur les rémunérations proches du minimum.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -161,7 +161,7 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Maintien / renforcement de l’indexation des pensions dans un cadre de retraite à 62 ans et critères de pénibilité.",
+      "position": "Les Écologistes veulent maintenir, voire renforcer, l’indexation des pensions. Ils la combinent avec un âge de départ à 62 ans et des critères de pénibilité.",
       "forYou": "Les pensions ne seraient pas la variable d’ajustement principale face au climat budgétaire.",
       "tone": "favorable",
       "exists": true,
@@ -174,7 +174,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Maintien d’une indexation protectrice dans un cadre de retraite plus précoce pour certains. Compatible avec une vision de sécurité du parcours de vie ; coût à financer via fiscalité écologique et patrimoniale.",
+      "analysis": "La réforme de 2023 devait rapporter environ 17 milliards d’euros par an en 2030 selon le gouvernement, si bien que revenir sur ses effets exige des recettes de remplacement, que le parti cherche dans la fiscalité patrimoniale et la CSG. Le COR montre que le niveau de vie moyen des retraités est aujourd’hui proche de celui des actifs, ce qui nourrit le débat sur la place des pensions dans l’effort de redressement. Le rendement des recettes proposées reste incertain.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -194,7 +194,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Écart limité de 1 à 20 entre dirigeants et salaire médian dans l’entreprise.",
+      "position": "Les Écologistes veulent limiter à 1 pour 20 l’écart entre la rémunération des dirigeants et le salaire médian de l’entreprise.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -212,7 +212,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Plafond 1–20 : même logique que LFI, avec ancrage dans l’entreprise. Effet symbolique fort ; contournements possibles hors assiette « salaire ».",
+      "analysis": "Se référer au salaire médian est plus exigeant qu’un ratio à la moyenne, et les ratios publiés par les grandes sociétés cotées dépassent souvent nettement ce seuil. Les mécanismes de contournement possibles sont l’externalisation des postes les moins bien payés, le recours à des formes de rémunération différée et la localisation des dirigeants dans d’autres entités du groupe. Un plafond légal soulève aussi des questions de constitutionnalité et son effet sur les bas salaires n’est pas démontré.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -231,7 +231,7 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "32 h sans perte de salaire dans les métiers pénibles ou de nuit ; congé climatique de 5 jours/an.",
+      "position": "Les Écologistes proposent 32 heures hebdomadaires sans perte de salaire dans les métiers pénibles ou de nuit. Ils ajoutent un congé climatique de cinq jours par an.",
       "forYou": "Si votre métier est pénible : 32 h. Sinon, pas de baisse généralisée du volume.",
       "tone": "favorable",
       "exists": true,
@@ -240,7 +240,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "35 h / 32 h pénibilité : articule santé au travail et emploi. Bien étayé sur la pénibilité ; généralisation coûteuse si non financée.",
+      "analysis": "Le travail de nuit est classé probablement cancérogène par le CIRC depuis 2019, ce qui fonde une réduction ciblée du temps de travail, mais les embauches compensatoires sont difficiles dans les secteurs en tension comme l’hôpital. La définition d’un métier pénible créerait des effets de seuil et des contentieux entre branches. Le congé climatique n’a pas d’équivalent établi à l’étranger, et son coût pour les employeurs, en particulier les petites entreprises, dépendrait de son financement.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -259,7 +259,7 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Taxe Zucman 2 % (>100 M€), ISF vert, IR allégé en bas / 60 % au-delà de 250 k€, TVA verte, CSG progressive +1 point.",
+      "position": "Les Écologistes veulent une fiscalité plus progressive et plus verte : une taxe annuelle sur les très grands patrimoines, un ISF réorienté vers la transition, un impôt sur le revenu allégé en bas de l’échelle et plus élevé en haut, ainsi qu’une TVA différenciée selon l’impact écologique.",
       "forYou": "Bas/moyens revenus : allègement IR possible ; CSG un peu plus élevée mais progressive.",
       "tone": "favorable",
       "exists": true,
@@ -270,7 +270,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Hauts patrimoines, CSG progressive, fiscalité verte. Redistribution + signal prix carbone ; sans compensation, la fiscalité verte pèse sur les bas revenus périurbains.",
+      "analysis": "Les promoteurs de la taxe Zucman estiment son rendement entre 15 et 25 milliards d’euros par an, mais ses critiques pointent l’évaluation des actifs non cotés, le risque d’exil fiscal et sa solidité constitutionnelle. Une CSG progressive suppose de l’asseoir sur le revenu individuel ou sur le foyer, ce qui complexifie sa gestion. Sans compensation, une fiscalité verte pèse plus lourd sur les ménages modestes et périurbains, comme l’ont montré les travaux de l’IPP et de l’OFCE sur la taxe carbone.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -288,8 +288,8 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers : fiscalité des hauts patrimoines et grandes entreprises (logique type taxe Zucman) ; CSG progressive pour la Sécu ; sortie de niches fiscales ; fiscalité écologique.",
-      "analysis": "La fiscalité patrimoniale internationale est redistributive et cible une base en croissance, mais son rendement réel dépend de la coopération fiscale et de l’évasion (estimates Zucman vs critiques). La CSG progressive améliore l’équité du financement social hors salaire. La fiscalité carbone / écologique est efficace pour orienter les comportements mais régressive sans compensation : sans chèque / redistribution, elle heurte les bas revenus périurbains. Risque : empiler les impôts sans trajectoire claire d’emploi et d’investissement vert.",
+      "position": "Les Écologistes veulent financer leur programme par une taxation des très hauts patrimoines et des grandes entreprises, une CSG progressive, la réduction des niches fiscales et une fiscalité écologique.",
+      "analysis": "Le rendement d’une taxation des très hauts patrimoines dépend de la mobilité du capital et de la coopération internationale (EU Tax Observatory, travaux Zucman). Les niches fiscales offrent des recettes plus immédiates, mais chaque suppression crée des perdants sectoriels. Une fiscalité écologique ne redistribue que si les recettes sont clairement recyclées vers les ménages contraints : sinon le signal-prix pèse d’abord sur eux.",
       "forYou": "Financement orienté vers les plus aisés et la transition — à condition que les compensations sociales existent.",
       "tone": "favorable",
       "exists": true,
@@ -320,7 +320,7 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Retour des critères de pénibilité ; 32 h et départ anticipé / objectif 60 ans pour carrières précoces et pénibles.",
+      "position": "Les Écologistes veulent rétablir les critères de pénibilité et permettre un départ anticipé, avec un objectif de 60 ans pour les carrières précoces et pénibles.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -334,7 +334,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Critères de pénibilité et départs anticipés. Aligne âge de départ et usure réelle ; complexité administrative et contentieux métier à gérer.",
+      "analysis": "L’enquête Sumer de la Dares montre une exposition aux contraintes physiques très concentrée chez les ouvriers, mais le retrait de quatre critères en 2017 illustre la difficulté de mesurer l’exposition. Avec un taux d’emploi des 60-64 ans encore inférieur à 40 %, un départ anticipé élargi réduirait l’activité des seniors, ce qui pèserait sur le financement des régimes. La question de l’équité entre professions dépendra de la fiabilité des critères médicaux et professionnels retenus.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -353,7 +353,7 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Renforcement école/santé ; APL +10 % ; RSA dès 18 ans à 50 % du SMIC ; AAH +250 €.",
+      "position": "Les Écologistes veulent renforcer l’école et la santé, relever les APL de 10 %, ouvrir le RSA dès 18 ans à 50 % du SMIC et augmenter l’AAH de 250 euros.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -365,7 +365,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Services publics et transition. Égalité d’accès + infrastructures bas carbone ; double contrainte budgétaire.",
+      "analysis": "Les travaux sur les aides au logement montrent qu’une part des APL est captée par les loyers, ce qui limite l’effet d’une revalorisation en l’absence d’encadrement. Étendre le RSA aux moins de 25 ans réduirait la pauvreté des jeunes, que les minima sociaux ne couvrent pas aujourd’hui, mais soulève la question du risque de désincitation à l’emploi, que les évaluations de la Drees et de la Dares ne tranchent pas. Ces transferts améliorent vite les revenus, sans remplacer l’investissement dans les services eux-mêmes, et ils s’ajoutent aux dépenses déjà élevées.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -385,7 +385,7 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Rééquilibrage Sécu via CSG progressive ; pas de privatisation affichée des soins de base.",
+      "position": "Les Écologistes veulent rééquilibrer le financement de la Sécurité sociale par une CSG progressive. Ils ne prévoient pas de privatisation des soins de base.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -395,7 +395,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Renforcement Sécu / prévention. Réduit les inégalités de santé à long terme ; résultats visibles surtout hors cycle électoral court.",
+      "analysis": "Une CSG progressive rendrait le financement plus redistributif, mais l’enjeu de la dépense de santé dépasse son mode de financement: les déserts médicaux et les délais d’accès touchent d’abord les territoires fragiles. La prévention, cœur de la doctrine écologiste, représente une part faible de la dépense courante de santé (Drees), et ses bénéfices, liés à la pollution, à l’alimentation et aux conditions de travail, ne se mesurent que sur de longues périodes. Le gain sanitaire est donc réel mais peu visible dans un horizon de mandat.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -414,7 +414,7 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Investissement scolaire et transition écologique comme leviers d’ascension ; sécurité sociale professionnelle pour les reconversions.",
+      "position": "Les Écologistes veulent faire de l’école et de la transition écologique des leviers de promotion sociale, avec une sécurité sociale professionnelle pour faciliter les reconversions.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -425,7 +425,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Éducation et culture comme biens communs. Levier d’égalité ; faut éviter le « green premium » éducatif réservé aux métropoles aisées.",
+      "analysis": "Une sécurité sociale professionnelle maintiendrait des droits (revenu, formation) entre deux emplois, dans une logique proche de la flexisécurité, mais elle suppose un financement important en complément du compte personnel de formation et de l’assurance chômage. Les évaluations de la Dares indiquent que la formation des demandeurs d’emploi améliore le retour à l’emploi surtout à moyen terme. Côté école, les inégalités sociales de résultats mesurées par la DEPP et PISA demandent des moyens ciblés sur les territoires défavorisés plutôt que sur les métropoles aisées.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -444,7 +444,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Priorité absolue : normes fortes, Green Deal renforcé, 32 h pénibles, agriculture bio, rénovation thermique.",
+      "position": "Les Écologistes font de l’écologie la priorité, avec des normes plus strictes, un Green Deal renforcé, la rénovation thermique et le développement de l’agriculture biologique.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -457,7 +457,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Cœur de doctrine : budgets carbone, sobriété, biodiversité. Efficace climatiquement si instruments contraignants ; acceptabilité = justice de la transition.",
+      "analysis": "Selon le Haut conseil pour le climat, la baisse des émissions doit encore s’accélérer pour atteindre les objectifs de 2030, et les normes contraignantes donnent plus de visibilité aux acteurs économiques que le seul prix du carbone. Les rénovations d’ampleur restent très en deçà du rythme nécessaire, et la filière biologique connaît des difficultés de débouchés depuis 2022 malgré l’objectif de hausse des surfaces. La contestation agricole de 2024 montre que l’acceptabilité des normes dépend de leur accompagnement financier.",
       "benefitHints": {
         "helps": [
           "jeunes",
@@ -476,7 +476,7 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Deux tranches supplémentaires sur l’héritage ; effort sur les hauts patrimoines ; ISF vert / taxe Zucman.",
+      "position": "Les Écologistes veulent ajouter deux tranches au barème des droits de succession et faire davantage contribuer les hauts patrimoines, via un ISF vert et la taxe Zucman.",
       "forYou": "Patrimoine élevé : contribution climatique/sociale accrue à la transmission.",
       "tone": "mixte",
       "exists": true,
@@ -492,7 +492,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Fiscalité successorale / patrimoniale pour financer la transition et l’égalité. Rendement lié à la coopération anti-évasion.",
+      "analysis": "L’héritage joue un rôle croissant dans la concentration du patrimoine en France, ce qui fonde l’argument d’équité, mais il pèse sur une minorité de successions. L’efficacité des nouvelles tranches dépend du traitement des dispositifs qui réduisent la base taxable (assurance-vie, pactes Dutreil, donations). La transmission d’entreprises familiales pose un dilemme entre redistribution et maintien de l’emploi local, tandis que l’exil fiscal limite le rendement à défaut de coopération internationale.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -510,8 +510,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Sécurité élargie : climatique, sanitaire, alimentaire, sociale — et sécurité du quotidien par prévention, justice restaurative / de proximité, plutôt que surenchère carcérale.",
-      "analysis": "Inclut la « sécurité humaine » (ONU / sciences sociales) : se sentir protégé face aux chocs climatiques et aux vulnérabilités. Pertinent sur le long terme ; peut sous-pondérer la demande immédiate de protection face aux agressions si les moyens de police de proximité et de justice ne suivent pas.",
+      "position": "Les Écologistes élargissent la notion de sécurité au climat, à la santé et à l’alimentation, tout en mettant l’accent sur la prévention et la justice de proximité pour le quotidien.",
+      "analysis": "Cette approche s’inspire du concept de sécurité humaine formulé par le PNUD en 1994 et permet de traiter les causes de long terme de la vulnérabilité. En revanche, les enquêtes de victimation de l’Insee et du SSMSI montrent une demande persistante de protection face aux cambriolages, aux violences et aux trafics, auxquels une politique de prévention répond lentement. Les évaluations de la justice restaurative en France sont encore limitées, avec des effets positifs sur la satisfaction des victimes mais peu de preuves sur la récidive.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -526,7 +526,6 @@
       },
       "benefitHints": {
         "helps": [
-          "tous",
           "familles",
           "bas_revenus"
         ]
@@ -539,7 +538,7 @@
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Diplomatie climatique, Europe verte, sécurité humaine plutôt que surarmement.",
+      "position": "Les Écologistes défendent une diplomatie du climat, une Europe verte et une sécurité humaine plutôt que le surarmement.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -554,7 +553,7 @@
         "label": "l'Opinion — Programme économique des Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "analysis": "Climat et paix internationale. Sécurité humaine élargie ; peut sous-pondérer la dissuasion militaire classique.",
+      "analysis": "Le lien entre dérèglement climatique et conflits, par les ressources et les migrations, est documenté par le GIEC, mais le retour de la guerre conventionnelle en Europe renforce le poids de la dissuasion dans les politiques de sécurité. Les accords des COP restent non contraignants, et l’influence diplomatique dépend de leviers concrets comme le mécanisme d’ajustement carbone aux frontières. Une posture de moindre armement se heurte aux attentes des alliés, notamment à l’Est de l’Europe.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -565,8 +564,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Accueil, sauvetage, voies légales, Europe solidaire.",
-      "analysis": "Capacité d’accueil et opinion publique.",
+      "position": "Les Écologistes défendent l’accueil, le sauvetage en mer, des voies légales d’immigration et une politique européenne solidaire.",
+      "analysis": "La capacité d’accueil est contrainte par la saturation des hébergements pour demandeurs d’asile et par les délais d’instruction. L’expérience des quotas de répartition européens de 2015 montre que la solidarité entre États reste difficile à obtenir, malgré le pacte asile-migration de 2024. Les études sur l’impact budgétaire net de l’immigration (OCDE, France Stratégie) concluent à un effet globalement modeste, qui varie selon l’âge et l’emploi des arrivants, tandis que celles sur un éventuel effet d’appel d’air du sauvetage en mer donnent des résultats contestés.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -592,8 +591,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Laïcité + inclusivité, lutte discriminations.",
-      "analysis": "Tensions avec lectures plus strictes.",
+      "position": "Les Écologistes défendent une laïcité inclusive, associée à la lutte contre les discriminations.",
+      "analysis": "Cette lecture s’appuie sur la liberté de conscience de la loi de 1905 et sur les analyses de la CNCDH, mais elle remet en cause l’extension des restrictions, comme celles de 2004, de 2010 et de 2021. Ses partisans soutiennent que certaines interdictions touchent surtout les femmes musulmanes, tandis que ses critiques y voient un affaiblissement de la neutralité de l’espace public. L’enquête Trajectoires et origines de l’Ined et de l’Insee documente des expériences de discrimination liées à la religion, mais l’arbitrage reste politique.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -604,11 +603,6 @@
         "label": "l'Opinion — Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "ouverte",
         "equilibre"
@@ -618,8 +612,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "Proportionnelle, démocratie participative, VIe possible.",
-      "analysis": "Transition institutionnelle.",
+      "position": "Les Écologistes proposent la proportionnelle, plus de démocratie participative et, le cas échéant, une VIe République.",
+      "analysis": "La proportionnelle rendrait l’Assemblée plus représentative, mais elle suppose une culture de coalition et peut compliquer la formation d’un gouvernement stable, comme on l’observe dans d’autres pays européens. L’exemple de la Convention citoyenne pour le climat de 2019, dont une partie des propositions n’a pas été reprise, montre que la participation citoyenne ne produit pas d’effet sans lien contraignant avec la décision. Un changement de République exige un processus constituant long et une majorité solide, au risque d’une période d’instabilité.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -630,11 +624,6 @@
         "label": "l'Opinion — Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "plus_europe",
         "equilibre"
@@ -644,8 +633,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "UE écologique et sociale renforcée.",
-      "analysis": "Intégration verte ; souverainistes opposés.",
+      "position": "Les Écologistes veulent une Union européenne plus intégrée, plus écologique et plus sociale.",
+      "analysis": "L’unanimité requise en matière fiscale et sociale limite les avancées, et le budget de l’Union, de l’ordre de 1 % du revenu national brut, reste modeste face aux besoins d’investissement. Le Green Deal a connu un reflux avec l’assouplissement de plusieurs textes en 2024 et les débats sur le calendrier d’interdiction des moteurs thermiques. L’extension du marché carbone aux transports et au chauffage, prévue avec un fonds social pour le climat, illustre l’arbitrage entre ambition climatique et acceptabilité.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -669,8 +658,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Rénovation massive, densification douce, encadrement.",
-      "analysis": "Climat + social ; filière BTP.",
+      "position": "Les Écologistes proposent une rénovation thermique massive, une densification douce et un encadrement des loyers.",
+      "analysis": "Une rénovation globale coûte souvent plusieurs dizaines de milliers d’euros par logement, avec un reste à charge élevé pour les propriétaires modestes si les aides sont mal calibrées (ADEME, Cour des comptes sur MaPrimeRénov’). L’encadrement des loyers peut freiner les hausses immédiates en zone tendue, au risque de réduire l’offre locative privée si les plafonds sont trop bas. La densification « douce » n’augmente le parc que si le foncier et les permis suivent réellement.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -697,8 +686,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Europe de défense, sobriété stratégique, non-prolifération.",
-      "analysis": "Moins « puissance » classique.",
+      "position": "Les Écologistes veulent une Europe de la défense, une sobriété stratégique et la non-prolifération nucléaire.",
+      "analysis": "Une défense européenne plus intégrée pourrait réduire les duplications industrielles, mais elle implique des choix de souveraineté nationale et des budgets durables. La « sobriété stratégique » n’a d’effet que si l’on précise quelles missions sont abandonnées. Sans cela, le discours reste compatible avec une remontée des crédits déjà engagée par la loi de programmation militaire.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -722,13 +711,13 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Biodiversité, égalité, adaptation climat.",
-      "analysis": "Spécificité écologique forte.",
+      "position": "Les Écologistes veulent protéger la biodiversité ultramarine, garantir l’égalité réelle et adapter les territoires au changement climatique.",
+      "analysis": "Les outre-mer abritent l’essentiel de la biodiversité française selon l’Office français de la biodiversité, et ils sont exposés aux cyclones, à la montée des eaux et à des pollutions durables comme le chlordécone. L’égalité réelle, déjà inscrite dans une loi de 2017, se heurte à des écarts persistants de prix, d’emploi et d’accès à l’eau. La protection des milieux peut entrer en tension avec le développement économique, comme le montre le cas du nickel en Nouvelle-Calédonie.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "l'Opinion — Écologistes",
@@ -736,20 +725,21 @@
       },
       "benefitHints": {
         "helps": [
-          "tous"
+          "ultramarins"
         ]
       },
       "orientationTags": [
         "egalite_territoires",
         "autonomie_locale"
-      ]
+      ],
+      "forYou": "Si vous vivez en outre-mer : biodiversité, égalité et adaptation climat ciblées — effet potentiel pour vous. Dans l’hexagone, pas d’effet matériel direct."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Restaurative, prévention, prisons en dernier recours.",
-      "analysis": "Acceptabilité face aux faits graves.",
+      "position": "Les Écologistes veulent une justice restaurative, de la prévention et la prison en dernier recours.",
+      "analysis": "La surpopulation carcérale, avec une densité d’occupation supérieure à 120 % dans plusieurs établissements, justifie le recours à des alternatives, et les sorties aménagées sont associées à moins de récidive que les sorties sans accompagnement. Ces peines alternatives demandent toutefois des juges d’application des peines et des conseillers d’insertion et de probation en nombre suffisant, ce qui n’est pas le cas aujourd’hui. L’acceptabilité face aux faits les plus graves, qui touchent aux attentes des victimes, constitue la principale limite politique de cette approche.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -760,23 +750,46 @@
         "label": "l'Opinion — Écologistes",
         "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "diplomatie"
-      ]
+      ],
+      "forYou": "Impact personnalisé non calculé : sans connaître vos liens concrets avec la justice (victime, mis en cause, proche détenu, litige…), un « positif / négatif pour vous » serait arbitraire. L’orientation politique reste comparable ; l’effet matériel, non."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Les Écologistes veulent lutter contre les discriminations liées au genre, à l’origine, à l’orientation sexuelle et au handicap, en lien avec la justice sociale et écologique.",
+      "analysis": "Les tests de discrimination, les baromètres du Défenseur des droits et l’enquête Trajectoires et origines de l’Ined et de l’Insee documentent des inégalités persistantes à l’embauche et dans le logement. Le droit existe déjà, mais la preuve est difficile à apporter et dépend des moyens du Défenseur des droits et de l’inspection du travail. L’interdiction des statistiques ethniques limite la mesure, et cette approche, plus attentive aux discriminations systémiques, s’oppose à une lecture républicaine universaliste.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "l'Opinion — Écologistes",
+        "url": "https://www.lopinion.fr/economie/smic-a-2-000-euros-taxe-zucman-retraite-a-60-ans-tout-savoir-du-programme-economique-des-ecologistes"
+      },
+      "orientationTags": [
+        "anti_discrimination",
+        "ouverte"
+      ],
+      "benefitHints": {
+        "helps": [
+          "discrimine_apparence",
+          "femmes"
+        ]
+      }
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Taxe Zucman, niches, fiscalité carbone compensée.",
-      "analysis": "Rendement et compensation sociale décisifs.",
+      "position": "Les Écologistes comptent sur la taxe Zucman, la réduction des niches fiscales et une fiscalité carbone compensée pour financer leur programme.",
+      "analysis": "Avec une dette supérieure à 110 % du PIB et un déficit supérieur à 5 %, la crédibilité repose sur le rendement de la taxe Zucman, dont les estimations sont contestées, et sur la capacité à supprimer des niches utiles à de nombreux ménages. Les dépenses annoncées (APL, RSA jeune, AAH, 32 heures dans les métiers pénibles, rénovation) s’ajoutent à un besoin d’investissement climatique élevé, tandis que la compensation de la fiscalité carbone réduit ses recettes nettes. Seul un chiffrage indépendant complet (IPP, OFCE, Cour des comptes) permettrait de trancher.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -806,8 +819,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emplois verts, bifurcation, formation.",
-      "analysis": "Transition juste = clé politique.",
+      "position": "Les Écologistes misent sur les emplois verts, la bifurcation écologique et la formation pour soutenir l’emploi.",
+      "analysis": "Les études disponibles, comme celles de France Stratégie ou de l’Ademe, prévoient des créations d’emplois nettes plutôt modestes dans la transition, avec des destructions concentrées dans certains secteurs comme l’automobile thermique ou les énergies fossiles. La réussite dépend de reconversions localisées et de formations aux métiers de la rénovation et de l’énergie, déjà en pénurie de main-d’œuvre. L’effet global sur l’emploi dépendra aussi de la conjoncture et du financement des investissements, car la productivité du travail progresse peu.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,

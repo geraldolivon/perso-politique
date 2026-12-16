@@ -6,6 +6,9 @@ import type {
   PenibiliteLevel,
   Profile,
   ProprieteStatus,
+  DiscriminationExperience,
+  Religion,
+  ResidenceTerritory,
 } from '../types'
 import { listProfessions, penibiliteLabel, resolvePenibilite } from '../lib/penibilite'
 import styles from './ProfileForm.module.css'
@@ -60,6 +63,30 @@ const proprietes: { value: ProprieteStatus; label: string }[] = [
   { value: 'proprio_plus', label: 'Propriétaire + autres biens' },
 ]
 
+const residences: { value: ResidenceTerritory; label: string }[] = [
+  { value: 'hexagone', label: 'Hexagone' },
+  { value: 'outre_mer', label: 'Outre-mer' },
+]
+
+const religions: { value: Religion; label: string }[] = [
+  { value: 'nsp', label: 'Préfère ne pas dire' },
+  { value: 'aucune', label: 'Sans religion' },
+  { value: 'catholique', label: 'Catholique' },
+  { value: 'protestant', label: 'Protestant·e' },
+  { value: 'musulman', label: 'Musulman·e' },
+  { value: 'juif', label: 'Juif·ve' },
+  { value: 'autre', label: 'Autre' },
+]
+
+const discriminationExperiences: {
+  value: DiscriminationExperience
+  label: string
+}[] = [
+  { value: 'nsp', label: 'Préfère ne pas dire' },
+  { value: 'oui', label: 'Oui' },
+  { value: 'non', label: 'Non' },
+]
+
 export function ProfileForm({
   profile,
   onChange,
@@ -87,8 +114,8 @@ export function ProfileForm({
         <h2>Profil</h2>
         <p className={styles.hint}>
           Démarrage sur un <strong>profil type</strong> (INSEE + priorités
-          Eurobaromètre Commission européenne). Aucune orientation politique
-          n’est pré-cochée. Rien n’est envoyé à un serveur.
+          Eurobaromètre). Orientations = optionnelles dans chaque rubrique,
+          hors score. Rien n’est envoyé à un serveur.
         </p>
         {onCopyLink ? (
           <button type="button" className={styles.copyBtn} onClick={onCopyLink}>
@@ -133,6 +160,53 @@ export function ProfileForm({
             {educations.map((ed) => (
               <option key={ed.value} value={ed.value}>
                 {ed.label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Lieu de résidence
+          <select
+            value={profile.residence ?? 'hexagone'}
+            onChange={(e) =>
+              patch({ residence: e.target.value as ResidenceTerritory })
+            }
+          >
+            {residences.map((r) => (
+              <option key={r.value} value={r.value}>
+                {r.label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Religion / conviction
+          <select
+            value={profile.religion ?? 'nsp'}
+            onChange={(e) => patch({ religion: e.target.value as Religion })}
+          >
+            {religions.map((r) => (
+              <option key={r.value} value={r.value}>
+                {r.label}
+              </option>
+            ))}
+          </select>
+        </label>
+        <label>
+          Vous êtes-vous déjà senti·e discriminé·e en raison de votre origine
+          ou apparence&nbsp;?
+          <select
+            value={profile.discriminationExperience ?? 'nsp'}
+            onChange={(e) =>
+              patch({
+                discriminationExperience: e.target
+                  .value as DiscriminationExperience,
+              })
+            }
+          >
+            {discriminationExperiences.map((o) => (
+              <option key={o.value} value={o.value}>
+                {o.label}
               </option>
             ))}
           </select>

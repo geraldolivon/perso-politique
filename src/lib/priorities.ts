@@ -112,6 +112,13 @@ export const PRIORITY_DEFS: PriorityDef[] = [
     axes: ['coherence_budgetaire', 'financement'],
     metrics: [],
   },
+  {
+    id: 'egalite_discriminations',
+    label: 'Discriminations & égalités',
+    hint: 'Genre, origine / apparence, LGBTQ, handicap',
+    axes: ['discriminations'],
+    metrics: [],
+  },
 ]
 
 /**
@@ -135,6 +142,7 @@ export const DEFAULT_PRIORITY_ORDER: PriorityId[] = [
   'europe_institutions',
   'laicite',
   'outre_mer',
+  'egalite_discriminations',
 ]
 
 /** Ancien id fusionné → deux priorités distinctes (URL / profils sauvegardés). */
@@ -206,6 +214,7 @@ export const SECTION_PRIORITY_LINKS: Record<string, PriorityId[]> = {
   justice_penale: ['defense_justice'],
   coherence_budgetaire: ['budget'],
   financement: ['budget'],
+  discriminations: ['egalite_discriminations'],
   heritage: [],
   autres: [],
 }

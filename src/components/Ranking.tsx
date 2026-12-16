@@ -1,11 +1,10 @@
-import type { CSSProperties } from 'react'
+import { useMemo, type CSSProperties } from 'react'
 import type { PartyImpact, ScoreBreakdown } from '../types'
 import {
   bandFromRelative,
-  relativeIndex,
-  scoreRange,
   type ScoreBand,
 } from '../lib/scoreDisplay'
+import { pelotonBars } from '../lib/rankingViews'
 import styles from './Ranking.module.css'
 
 interface Props {
@@ -25,14 +24,17 @@ function fmtPart(n: number): string {
   return `${sign}${n.toFixed(1)}`
 }
 
-function breakdownTitle(b: ScoreBreakdown | undefined, raw: string, rel: number): string {
+function breakdownTitle(
+  b: ScoreBreakdown | undefined,
+  raw: string,
+  rel: number,
+): string {
   if (!b) return `Points bruts : ${raw} · Indice relatif : ${rel}/100`
   return [
     `Points bruts ${raw} → ${rel}/100`,
     `Métriques ${fmtPart(b.metrics)}`,
     `Fiscal ${fmtPart(b.fiscal)}`,
     `Pour vous (cartes) ${fmtPart(b.stances)}`,
-    `Orientations ${fmtPart(b.directions ?? 0)}`,
     `Votes ${fmtPart(b.votes)}`,
     `Viabilité 2e tour ${fmtPart(b.viabilite ?? 0)}`,
     `Exécutabilité ${fmtPart(b.faisabilite)}`,
@@ -45,7 +47,6 @@ function BreakdownLine({ b }: { b: ScoreBreakdown }) {
       <span>métr. {fmtPart(b.metrics)}</span>
       <span>fisc. {fmtPart(b.fiscal)}</span>
       <span>p.vous {fmtPart(b.stances)}</span>
-      <span>orient. {fmtPart(b.directions ?? 0)}</span>
       <span>votes {fmtPart(b.votes)}</span>
       <span>2e tour {fmtPart(b.viabilite ?? 0)}</span>
       <span>exéc. {fmtPart(b.faisabilite)}</span>
@@ -64,14 +65,14 @@ function RankCard({
   party,
   rank,
   rel,
-  band,
 }: {
   party: PartyImpact
   rank: number
   rel: number
-  band: ScoreBand
 }) {
+  const band: ScoreBand = bandFromRelative(rel)
   const raw = (party.score > 0 ? '+' : '') + party.score.toFixed(1)
+
   return (
     <li
       className={`${styles.card} ${styles[`card_${band}`]}`}
@@ -81,19 +82,34 @@ function RankCard({
       <div className={styles.cardTop}>
         <span className={styles.rank}>{rank}</span>
         <span className={styles.name}>{party.partyName}</span>
-        <span className={styles.scoreBlock}>
+        <div className={styles.scoreBlock}>
           <span className={`${styles.score} ${styles[`score_${band}`]}`}>
             {rel}
             <span className={styles.scoreUnit}>/100</span>
           </span>
+          <div
+            className={styles.barTrack}
+            aria-hidden
+            title={`Indice relatif ${rel}/100 dans le peloton`}
+          >
+            <span
+              className={`${styles.barFill} ${styles[`bar_${band}`]}`}
+              style={{ width: `${Math.max(6, rel)}%` }}
+            />
+          </div>
           <span className={styles.rawScore}>{raw} pts</span>
-        </span>
+        </div>
       </div>
+
       {formatRound2(party) ? (
-        <p className={styles.round2} title="Heuristique sondages — pas une prédiction ni une consigne de vote">
+        <p
+          className={styles.round2}
+          title="Heuristique sondages — pas une prédiction ni une consigne de vote"
+        >
           {formatRound2(party)}
         </p>
       ) : null}
+
       {party.scoreBreakdown ? (
         <BreakdownLine b={party.scoreBreakdown} />
       ) : null}
@@ -104,36 +120,31 @@ function RankCard({
 function RankRow({
   parties,
   startRank,
-  min,
-  max,
+  bars,
 }: {
   parties: PartyImpact[]
   startRank: number
-  min: number
-  max: number
+  bars: Map<string, number>
 }) {
   return (
     <ol className={styles.row} start={startRank}>
-      {parties.map((p, i) => {
-        const rel = relativeIndex(p.score, min, max)
-        return (
-          <RankCard
-            key={p.partyId}
-            party={p}
-            rank={startRank + i}
-            rel={rel}
-            band={bandFromRelative(rel)}
-          />
-        )
-      })}
+      {parties.map((p, i) => (
+        <RankCard
+          key={p.partyId}
+          party={p}
+          rank={startRank + i}
+          rel={bars.get(p.partyId) ?? 0}
+        />
+      ))}
     </ol>
   )
 }
 
 export function Ranking({ ranked }: Props) {
+  const bars = useMemo(() => pelotonBars(ranked), [ranked])
+
   if (ranked.length === 0) return null
 
-  const { min, max } = scoreRange(ranked.map((p) => p.score))
   const top3 = ranked.slice(0, 3)
   const restRows = chunkRows(ranked.slice(3), 3)
 
@@ -145,13 +156,12 @@ export function Ranking({ ranked }: Props) {
       <p className={styles.kicker}>Pour votre profil</p>
       <h2>Qui colle le plus à votre profil ?</h2>
       <p className={styles.sub}>
-        Classement par <strong>indice relatif 0–100</strong> (points bruts sous
-        chaque score). L’indice mêle « mieux pour vous » et une estimation de{' '}
-        <strong>chance d’accéder au 2ᵉ tour</strong> — uniquement si l’offre
-        vous correspond déjà.
+        Score relatif dans le peloton : 100 = le programme qui vous arrange le
+        plus selon salaire, fiscalité, cartes « pour vous », votes… pas selon
+        ce que vous cochez comme orientation.
       </p>
 
-      <RankRow parties={top3} startRank={1} min={min} max={max} />
+      <RankRow parties={top3} startRank={1} bars={bars} />
 
       {restRows.length > 0 ? (
         <details className={styles.allScores}>
@@ -164,8 +174,7 @@ export function Ranking({ ranked }: Props) {
                 key={`row-${rowIndex}`}
                 parties={row}
                 startRank={4 + rowIndex * 3}
-                min={min}
-                max={max}
+                bars={bars}
               />
             ))}
           </div>

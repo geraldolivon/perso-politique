@@ -69,8 +69,8 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Pas d’indexation automatique des salaires sur l’inflation dans le programme affiché.",
-      "forYou": "Votre salaire dépendrait surtout des négociations / productivité, pas d’un index légal.",
+      "position": "Le programme ne prévoit pas d’indexation automatique des salaires sur l’inflation. Les salaires continueraient d’être fixés par la négociation et la productivité.",
+      "forYou": "Votre salaire dépendrait surtout de la négociation et de la productivité, pas d’un index légal.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -81,7 +81,7 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "analysis": "Pas d’index légal : les salaires suivent productivité, marchés et négociations. Favorable à la flexibilité et à la désinflation relative ; défavorable aux salariés peu syndiqués en choc inflationniste.",
+      "analysis": "Seul le SMIC est aujourd’hui revalorisé automatiquement avec les prix, et ce mécanisme resterait le seul filet légal. Cette souplesse limite le risque de boucle prix-salaires, mais l’Insee a montré en 2022-2023 que les salaires hors SMIC ont suivi l’inflation avec retard, surtout dans les petites entreprises et les branches peu syndiquées. Le résultat dépend donc de la vigueur des négociations de branche.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -95,8 +95,8 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Indexation sur les prix maintenue en principe, avec arbitrages budgétaires possibles ; introduction d’un pilier capitalisation qui fait dépendre une part du niveau de vie des marchés.",
-      "forYou": "Une part croissante de la retraite future pourrait ne plus être uniquement indexée comme la répartition.",
+      "position": "Les pensions resteraient en principe indexées sur les prix, avec des arbitrages budgétaires possibles. Un pilier de capitalisation viendrait compléter la répartition.",
+      "forYou": "Une part croissante de votre future retraite pourrait ne plus suivre les règles de la répartition.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -109,7 +109,7 @@
         "label": "election.fr — Attal vs Retailleau",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "analysis": "Index prix + pilier capitalisation : une part du niveau de vie retraité dépend des marchés. Diversifie le risque démographique mais introduit volatilité et frais ; inégalités d’épargne se reproduisent à la retraite.",
+      "analysis": "Une indexation sur les prix protège le pouvoir d’achat des retraités mais le fait décrocher de la croissance des salaires, un écart que le COR met en avant dans ses projections de niveau de vie relatif. La capitalisation diversifie le risque démographique, mais elle expose à la volatilité des marchés et aux frais de gestion, et elle reproduit à la retraite les inégalités d’épargne. Son effet sur les comptes publics n’apparaîtrait qu’après plusieurs décennies.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -125,7 +125,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Pas de plafond 1–20 annoncé.",
+      "position": "Aucun plafond n’est annoncé sur l’écart entre la rémunération la plus haute et la plus basse d’une entreprise.",
       "tone": "neutre",
       "highlight": true,
       "appliesIf": {
@@ -143,7 +143,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Absence de plafond 1–20 : les écarts restent un résultat de marché et de gouvernance d’entreprise. Efficacité allocative possible, coût social en légitimité et cohésion.",
+      "analysis": "Sans encadrement, les écarts restent fixés par le marché et la gouvernance des entreprises. Les travaux de l’OCDE sur la rémunération des dirigeants jugent le lien avec la performance réelle discutable au-delà d’un certain niveau, et les écarts élevés pèsent sur la perception d’équité au travail. À l’inverse, un plafond légal est difficile à appliquer avec des entreprises mobiles et des formes de rémunération variées.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -157,8 +157,8 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Pas de réduction du volume horaire : 35 h conservées, plafond d’heures supplémentaires à supprimer, semaine en 4 jours à heures mensuelles constantes.",
-      "forYou": "Vous ne travaillez pas moins en volume : éventuellement plus d’heures sup possibles, ou le même volume concentré sur 4 jours.",
+      "position": "La durée légale de 35 heures est conservée, mais le plafond d’heures supplémentaires serait supprimé. Une semaine en quatre jours serait possible à volume horaire constant.",
+      "forYou": "Vous ne travaillez pas moins au total : plus d’heures supplémentaires ou le même volume sur quatre jours.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -169,7 +169,7 @@
         "label": "Isoloir 2027 — Temps de travail",
         "url": "https://isoloir2027.fr/positions/temps-travail"
       },
-      "analysis": "Logique d’heures et d’accords : allongement possible du temps effectif. Soutient l’offre de travail et les comptes, au prix de la santé / conciliation pour les métiers déjà tendus.",
+      "analysis": "Libérer les heures supplémentaires augmente la marge de manœuvre des entreprises et peut accroître le temps travaillé effectif. Les évaluations de la défiscalisation de 2007 (Insee, OFCE) ont toutefois relevé des effets d’aubaine et un impact limité sur l’emploi total. Concentrer les heures sur quatre jours améliore la conciliation vie professionnelle et personnelle, mais allonge les journées dans des métiers déjà éprouvants.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -184,8 +184,8 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Ligne de stabilité fiscale relative + outils d'épargne (capitalisation à la naissance).",
-      "forYou": "Peu de redistribution directe affichée via l'IR pour les bas salaires ; accent sur l'épargne individuelle.",
+      "position": "La ligne est celle d’une relative stabilité fiscale, complétée par des outils d’épargne comme la capitalisation dès la naissance.",
+      "forYou": "Peu de redistribution nouvelle par l’impôt sur le revenu, avec l’accent mis sur l’épargne individuelle.",
       "tone": "mixte",
       "exposes": [
         "bas_revenus",
@@ -196,7 +196,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Stabilité relative et ciblage plutôt que big bang redistributif. Prévisible pour l’investissement ; redistribution plus faible via l’impôt progressif.",
+      "analysis": "La stabilité apporte de la visibilité aux investisseurs et aux ménages, mais elle limite la redistribution par l’impôt progressif, alors que l’Insee montre que les prélèvements et prestations réduisent déjà fortement les inégalités. L’épargne dès la naissance profite d’abord aux familles qui peuvent l’abonder, sauf si l’État finance un socle universel. Avec un déficit proche de 6 % du PIB, la marge pour baisser les impôts reste étroite selon la Cour des comptes.",
       "benefitHints": {
         "helps": [
           "tous",
@@ -212,9 +212,9 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers : durée de cotisation / travail plus long ; pilier de capitalisation (ex. 1 000 € à la naissance) ; maîtrise de la dépense ; pas de « 100 % Sécu ».",
-      "analysis": "Macro : allonger la durée cotisée augmente l’offre de travail et soulage le ratio démographique, mais frappe surtout les carrières discontinues et pénibles (inégalités d’espérance de vie). La capitalisation diversifie le risque démographique mais introduit un risque de marché et des frais ; elle réduit la solidarité intergénérationnelle au profit d’une logique d’épargne individuelle. Les évaluations (COR, OFCE) insistent : sans gains de productivité, ni le travail plus long ni la capitalisation ne « paient » seuls un niveau de vie élevé à la retraite.",
-      "forYou": "Une part de votre retraite future reposerait davantage sur des comptes individuels / marchés.",
+      "position": "Le financement reposerait sur des carrières plus longues, un pilier de capitalisation (par exemple 1 000 € à la naissance) et la maîtrise des dépenses. Le programme écarte une Sécurité sociale remboursant tout à 100 %.",
+      "analysis": "Allonger la durée de cotisation augmente l’offre de travail et améliore le ratio entre cotisants et retraités. Mais l’effort pèse surtout sur les carrières longues, discontinues ou pénibles, où l’espérance de vie en bonne santé est plus courte. La capitalisation diversifie les risques tout en introduisant les aléas de marché et des frais, et elle ne finance rien à court terme puisque les retraites actuelles restent payées par les cotisations. Le COR et l’OFCE rappellent que sans gains de productivité, aucun de ces leviers ne suffit seul.",
+      "forYou": "Une partie de votre retraite future reposerait davantage sur des comptes individuels et les marchés.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -239,8 +239,8 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Sans âge légal, la pénibilité n'est plus un âge unique : tout passe par cotisations, décote et surcote.",
-      "forYou": "Un métier pénible n'ouvre pas automatiquement un âge plus bas — le risque est une pension plus faible si vous partez tôt.",
+      "position": "Sans âge légal unique, la pénibilité serait prise en compte par les règles de cotisation, de décote et de surcote plutôt que par un âge de départ spécifique.",
+      "forYou": "Un métier pénible n’ouvrirait pas automatiquement un départ plus précoce, avec le risque d’une pension réduite.",
       "tone": "defavorable",
       "highlight": true,
       "exposes": [
@@ -254,7 +254,7 @@
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
       "exists": false,
-      "analysis": "Sans âge unique généreux, la pénibilité se traduit surtout en décote / carrière. Risque d’inégalités d’espérance de vie non compensées si les dispositifs médicaux restent étroits.",
+      "analysis": "Cette approche est cohérente avec une retraite à la carte, mais elle suppose que les travailleurs usés aient suffisamment de trimestres pour partir sans décote. Or les ouvriers vivent en moyenne plusieurs années de moins que les cadres et passent moins d’années en bonne santé après 60 ans (Insee, Drees). Sans dispositif de reconnaissance de l’usure ou d’invalidité élargi, une décote s’applique à ceux qui ont le plus besoin de partir tôt.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -268,8 +268,8 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Modernisation / efficacité ; ouverture à des mécanismes privés complémentaires (capitalisation).",
-      "forYou": "Davantage de recours possible à des outils privés pour sécuriser retraite et couverture.",
+      "position": "Le programme met l’accent sur la modernisation et l’efficacité des services publics, avec une place pour des dispositifs privés complémentaires comme la capitalisation.",
+      "forYou": "Vous pourriez recourir davantage à des outils privés pour compléter votre retraite et votre couverture.",
       "tone": "mixte",
       "exposes": [
         "bas_revenus"
@@ -279,7 +279,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Mix public–privé et maîtrise de la dépense. Peut moderniser l’offre ; risque de dualisation (qualité selon capacité à payer).",
+      "analysis": "La numérisation et la réorganisation peuvent améliorer la qualité du service rendu à moyens constants, mais la Cour des comptes note que les gains d’efficacité restent difficiles à chiffrer. Le recours à des outils privés complémentaires élargit les choix pour ceux qui ont les moyens d’épargner, et fait peser un risque de service à deux vitesses sur les autres. Les territoires ruraux et les quartiers prioritaires sont les plus sensibles à ce type de bascule.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -293,8 +293,8 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Maintien du socle Sécu, sans promesse de 100 % prise en charge.",
-      "forYou": "Reste à charge sur soins de base : proche du niveau actuel, voire un peu plus si franchises / complémentaire pèsent.",
+      "position": "Le socle de la Sécurité sociale est maintenu, sans promesse d’un remboursement à 100 % de tous les soins.",
+      "forYou": "Le reste à charge sur les soins courants resterait proche du niveau actuel, avec une hausse possible si franchises ou complémentaires augmentent.",
       "tone": "neutre",
       "exposes": [
         "bas_revenus"
@@ -304,7 +304,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Pas de 100 % Sécu : reste à charge et complémentaires structurants. Maîtrise des comptes vs accessibilité financière pour les bas revenus.",
+      "analysis": "En France, l’assurance maladie obligatoire couvre la majeure partie des soins, et les complémentaires le reste. Sans extension du panier remboursé, le reste à charge continue de peser surtout sur les bas revenus et les affections chroniques (Drees, Irdes). Moderniser l’offre (déserts médicaux, délais) change davantage le vécu des patients qu’un simple maintien déclaratif du socle.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -319,8 +319,8 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Accent sur le mérite, l'épargne de long terme et la capitalisation dès la naissance.",
-      "forYou": "L'ascension sociale est davantage pensée via le capital individuel que via un grand plan culture/école redistributif.",
+      "position": "L’ascension sociale est pensée par le mérite, l’épargne de long terme et la capitalisation dès la naissance, plutôt que par un grand plan éducatif ou culturel redistributif.",
+      "forYou": "L’ascension sociale passerait davantage par un capital individuel que par un nouveau plan école ou culture.",
       "tone": "mixte",
       "exposes": [
         "jeunes",
@@ -331,7 +331,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Ascension via capital humain et parfois capital financier (épargne, formation). Efficace pour les déjà dotés ; filets pour les autres déterminent l’équité réelle.",
+      "analysis": "L’OCDE estime qu’il faut en France environ six générations pour qu’une famille modeste atteigne le revenu moyen, un rythme plus lent que dans les pays nordiques. Un capital de départ peut aider à financer des études ou un projet, mais son impact reste limité s’il ne s’accompagne pas d’un investissement dans l’école, notamment dans les premières années et les établissements défavorisés. Les enquêtes PISA montrent que le poids de l’origine sociale sur les résultats scolaires est en France supérieur à la moyenne de l’OCDE.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -346,7 +346,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Écologie technologique : nucléaire (nouveaux réacteurs), innovation, adapter les normes UE jugées trop rigides.",
+      "position": "L’écologie est fondée sur la technologie : relance du nucléaire avec de nouveaux réacteurs, innovation industrielle et adaptation de certaines normes européennes jugées trop rigides.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -357,7 +357,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Transition dans un cadre de compétitivité et d’objectifs UE. Crédible si les instruments (ETS, normes) tiennent ; risque de sous-ambition face aux budgets carbone.",
+      "analysis": "Les scénarios de RTE montrent que décarboner l’économie suppose à la fois plus d’électricité bas carbone et une forte baisse de la consommation d’énergies fossiles, ce que le nucléaire seul ne garantit pas. Les nouveaux réacteurs n’arriveraient pas avant la seconde moitié des années 2030, et les budgets carbone de la stratégie nationale bas-carbone exigent des réductions bien plus rapides dans les transports et le bâtiment. Alléger les normes peut accélérer certains projets, mais peut aussi affaiblir des objectifs que l’Union européenne a fixés pour 2030.",
       "benefitHints": {
         "helps": [
           "tous",
@@ -372,8 +372,8 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Pas de hausse des droits de succession ; faciliter les donations aux petits-enfants (alignement sur le régime enfants).",
-      "forYou": "Favorable à la transmission du vivant, surtout si vous avez enfants ou petits-enfants et un patrimoine à donner.",
+      "position": "Les droits de succession ne seraient pas augmentés, et les donations aux petits-enfants seraient facilitées par un alignement sur le régime applicable aux enfants.",
+      "forYou": "Favorable à la transmission du vivant si vous avez enfants ou petits-enfants et un patrimoine à donner.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -389,7 +389,7 @@
         "label": "NokxiHub — Héritage / succession 2027",
         "url": "https://www.nokxihub.com/presidentielle-2027/heritage-succession/"
       },
-      "analysis": "Pas de durcissement majeur affiché : la transmission patrimoniale reste un canal fort d’inégalités. Favorable aux héritiers, neutre pour les non-propriétaires.",
+      "analysis": "Les abattements en ligne directe sont déjà élevés et renouvelables périodiquement, ce qui concentre l’impôt sur une minorité de transmissions importantes (rapports IPP / France Stratégie). Aligner davantage les donations aux petits-enfants accélère la transmission anticipée du patrimoine sans toucher beaucoup le haut du spectre. L’effet redistributif est donc limité : le principal enjeu reste la concentration des très hauts héritages.",
       "benefitHints": {
         "helps": [
           "heritiers",
@@ -405,8 +405,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Continuité d’une sécurité « d’État » : moyens aux forces, lutte antiterroriste / radicalisation, vidéo-protection, sanctions — avec une place secondaire pour la prévention sociale structurelle.",
-      "analysis": "La doctrine cherche la crédibilité de la sanction et le contrôle des flux à risque. Efficace sur certains faits (terrorisme, trafic) si le renseignement et la justice suivent ; limitée sur l’insécurité du quotidien liée au logement, à l’école et à l’emploi. Risque sociologique : sentiment d’abandon des quartiers si la réponse reste surtout répressive.",
+      "position": "La sécurité reste une politique d’État : moyens pour les forces de l’ordre, lutte antiterroriste et contre la radicalisation, vidéoprotection et sanctions. La prévention sociale joue un rôle plus secondaire.",
+      "analysis": "Ce choix renforce l’efficacité sur le terrorisme et les trafics, à condition que le renseignement, la police judiciaire et la justice suivent le rythme. Il agit moins sur la petite délinquance du quotidien, qui dépend aussi de l’emploi, de l’école et du logement. Les enquêtes de victimation de l’Insee et du ministère de l’Intérieur montrent que le sentiment d’insécurité varie fortement selon les territoires, et une réponse surtout répressive peut accentuer la défiance dans certains quartiers.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -417,13 +417,6 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete",
         "equilibre"
@@ -433,7 +426,7 @@
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Europe compétitive, alliances occidentales, souveraineté énergétique via le nucléaire.",
+      "position": "La ligne est celle d’une Europe compétitive, de la poursuite des alliances occidentales et d’une souveraineté énergétique fondée sur le nucléaire.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -447,7 +440,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Continuité atlantiste / européenne. Sécurité des alliances ; dépendance aux choix américains et à la cohésion UE.",
+      "analysis": "Cette continuité offre de la lisibilité à nos partenaires et protège dans un contexte de guerre en Ukraine, mais elle laisse la France dépendante des choix américains et de la cohésion des Vingt-Sept. Le nucléaire réduit la dépendance au gaz importé, tandis que l’uranium et certaines technologies restent soumis à des approvisionnements étrangers. La marge d’autonomie stratégique européenne reste faible tant que les budgets de défense sont mal coordonnés.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -458,8 +451,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Contrôle des frontières UE, intégration conditionnée, expulsion des déboutés, immigration de travail ciblée.",
-      "analysis": "Doctrine « en même temps » ; résultats dépendent de l’exécution administrative.",
+      "position": "Le programme prévoit de renforcer le contrôle aux frontières de l’Union, de conditionner l’intégration, d’expulser les déboutés du droit d’asile et de cibler l’immigration de travail.",
+      "analysis": "La Cour des comptes relève que le taux d’exécution des obligations de quitter le territoire reste faible, en raison de la procédure, des délais et du refus de certains pays d’origine de délivrer des laissez-passer consulaires. Le durcissement des conditions d’intégration vise la cohésion, mais les travaux de l’OCDE montrent que l’emploi et l’apprentissage de la langue sont les facteurs les plus déterminants. Les besoins de certains secteurs, comme le bâtiment et la restauration, sont au cœur de l’immigration de travail ciblée.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -484,8 +477,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Loi séparatisme / fermeté sur l’école et les cultes, continuité 1905.",
-      "analysis": "Efficacité contestée ; risque de stigmatisation perçu.",
+      "position": "La ligne est celle de la loi de 1905, avec la fermeté prévue par la loi de 2021 sur le séparatisme, en particulier à l’école et dans l’organisation des cultes.",
+      "analysis": "Le cadre juridique de la loi de 2021 a élargi le contrôle des associations et des financements cultuels, mais son application dépend des moyens des préfectures et de l’Éducation nationale. Les enquêtes sociologiques, notamment celles de l’Ined et de l’Insee, montrent que les discriminations religieuses sont perçues différemment selon les groupes, ce qui alimente un débat sur le risque de stigmatisation. La laïcité reste largement soutenue dans les sondages, mais son contenu précis divise.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -496,11 +489,6 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "laicite_ferme",
         "equilibre"
@@ -510,8 +498,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "Présidentialisme aménagé, pas de VIe République.",
-      "analysis": "Stabilité ; crise de confiance non traitée par rupture.",
+      "position": "Le régime présidentiel de la Ve République est conservé avec des aménagements, et le programme écarte l’idée d’une VIe République.",
+      "analysis": "Cette stabilité garantit des institutions éprouvées, mais elle laisse intacts les facteurs de défiance : faible participation, rôle du 49.3, absence de majorité claire à l’Assemblée. Les enquêtes du Cevipof montrent que la confiance dans les institutions politiques reste basse, et les ajustements institutionnels limités répondent peu à ce constat. Le débat porte sur la proportionnelle, les référendums et le non-cumul.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -522,11 +510,6 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "equilibre"
       ]
@@ -535,8 +518,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "Cœur européen, souveraineté européenne, règles budgétaires adaptées.",
-      "analysis": "Intégration = contrainte et bouclier.",
+      "position": "Le programme défend une Europe au cœur du projet français, avec davantage de souveraineté européenne et des règles budgétaires adaptées.",
+      "analysis": "L’appartenance à l’Union protège par le marché commun, l’euro et les outils de relance comme NextGenerationEU, mais elle impose aussi des contraintes : le pacte de stabilité réformé en 2024 fixe des trajectoires de déficit et de dette. Une souveraineté européenne renforcée suppose de s’accorder à vingt-sept sur la défense, l’énergie et le budget commun, ce qui reste difficile. Les États membres divergent sur ces sujets, notamment sur la dette commune.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -560,8 +543,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Offre (construction), densification, aides ciblées plutôt que contrôle généralisé.",
-      "analysis": "Peut soutenir l’offre ; insuffisant si taux/foncier bloquent.",
+      "position": "La priorité est de construire davantage et de densifier, avec des aides ciblées plutôt qu’un encadrement généralisé des loyers.",
+      "analysis": "Les mises en chantier ont nettement reculé depuis 2022 (SDES), sous l’effet de la hausse des taux d’intérêt, du coût de la construction et de la rareté du foncier. Soutenir l’offre peut détendre les marchés, mais seulement avec des effets différés, alors que les besoins se concentrent dans les zones tendues. Les aides ciblées protègent les ménages modestes, mais l’OCDE et la Cour des comptes soulignent que les aides personnelles peuvent nourrir la hausse des loyers quand l’offre est rare.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -588,8 +571,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Hausse des budgets, OTAN, industrie de défense.",
-      "analysis": "Coût budgétaire élevé ; crédibilité dissuasive.",
+      "position": "Le programme prévoit une hausse des budgets de défense, le maintien de l’appartenance à l’OTAN et le soutien à l’industrie de défense.",
+      "analysis": "La loi de programmation militaire en vigueur prévoit déjà une remontée nette des crédits sur plusieurs années. Accélérer encore l’effort suppose des arbitrages avec d’autres dépenses, ainsi qu’une capacité industrielle réelle (munitions, maintenance, recrutement). L’appartenance à l’OTAN mutualise une partie de la dissuasion, au prix d’une dépendance politique et capacitaire dont le degré varie selon les domaines.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -614,33 +597,29 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Continuité + différenciation limitée.",
-      "analysis": "Peu de rupture structurelle.",
+      "position": "Le programme privilégie la continuité, avec une différenciation limitée des politiques selon les territoires.",
+      "analysis": "Les outre-mer cumulent un taux de pauvreté et un chômage nettement plus élevés qu’en métropole, ainsi que des prix alimentaires supérieurs (Insee). Face à ces écarts, une politique de continuité limite les ruptures mais laisse en suspens la vie chère, les infrastructures et la situation de Mayotte ou de la Guyane. Le programme ne précise pas comment ces écarts seraient réduits.",
       "tone": "neutre",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "equilibre"
-      ]
+      ],
+      "forYou": "Peu de mesures concrètes pour l’outre-mer, donc un effet matériel neutre pour vous."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Fermeté, moyens police/justice, récidive.",
-      "analysis": "Signal politique fort ; prisons et greffes saturés.",
+      "position": "La politique pénale mise sur la fermeté, des moyens renforcés pour la police et la justice, et une réponse plus ferme à la récidive.",
+      "analysis": "Un signal de fermeté se heurte surtout aux limites matérielles : surpopulation carcérale et greffes saturées (administration pénitentiaire, CEPEJ). Sans places, sans suivi et sans délais raisonnables, les peines annoncées peinent à être exécutées. Les travaux sur la récidive insistent autant sur l’accompagnement à la sortie que sur la durée de détention.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -651,23 +630,45 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete_militaire"
-      ]
+      ],
+      "forYou": "Votre situation personnelle avec la justice détermine l’effet réel de ces mesures."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Le programme défend l’égalité formelle et la lutte contre les discriminations dans le cadre républicain, avec un accent sur l’intégration et l’ordre public.",
+      "analysis": "Les tests de discrimination à l’embauche (Dares, France Stratégie) et les baromètres du Défenseur des droits montrent que l’origine, le lieu de résidence et l’apparence continuent de peser sur l’accès à l’emploi et au logement. Les outils existants sont utiles mais peu mobilisés, car les victimes saisissent rarement la justice. Les écarts de salaires entre femmes et hommes, de l’ordre de 14 % en équivalent temps plein selon l’Insee, ne sont pas traités par une mesure nouvelle.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "orientationTags": [
+        "equilibre"
+      ],
+      "benefitHints": {
+        "helps": [
+          "femmes"
+        ]
+      },
+      "forYou": "Peu de mesures nouvelles ciblées, donc un effet estimé neutre pour la plupart des profils."
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Maîtrise de la dépense, réformes structurelles, pas de « magot ».",
-      "analysis": "Cohérence affichée ; sous-estimation fréquente des chocs.",
+      "position": "Le programme prévoit de maîtriser la dépense et de conduire des réformes structurelles, sans compter sur une cagnotte cachée.",
+      "analysis": "Avec un déficit proche de 6 % du PIB et une dette supérieure à 110 %, la Cour des comptes et le Haut Conseil des finances publiques jugent le redressement nécessaire mais exigeant. Les trajectoires s’appuient sur des hypothèses de croissance qui se révèlent souvent trop optimistes, et chaque réforme structurelle a un coût politique à court terme. La mise en œuvre sera décisive, comme l’ont montré les écarts entre prévisions et résultats ces dernières années.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -693,8 +694,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emploi via flexisécurité, formation, attractivité.",
-      "analysis": "Marché du travail ; inégalités territoriales persistent.",
+      "position": "Pour l’emploi, le programme mise sur la flexisécurité, la formation et l’attractivité des territoires.",
+      "analysis": "La France reste en deçà de plusieurs voisins sur le taux d’emploi des jeunes et des seniors, et sur le nombre d’heures travaillées par habitant (OCDE, Insee). La flexisécurité fonctionne dans les pays nordiques parce qu’elle associe des allocations généreuses à un accompagnement actif et à des formations de qualité, ce qui suppose des moyens importants. Les écarts de chômage entre territoires et l’inadéquation entre compétences et besoins des entreprises restent les principaux freins.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,

@@ -15,6 +15,7 @@ import type {
   ScoreBreakdown,
   SourceRef,
   Stance,
+  StanceAxis,
   VoteRow,
 } from '../types'
 import baselineData from '../data/baseline.json'
@@ -29,7 +30,7 @@ import ecologistes from '../data/programmes/ecologistes.json'
 import horizons from '../data/programmes/horizons.json'
 import { birthYearFromAge, formatAge, formatEuros } from './format'
 import { hasDescendants, worldForKids } from './climat'
-import { computeFiscalImpact, redistributiveFiscalSignal } from './fiscal'
+import { computeFiscalImpact } from './fiscal'
 import { getProfession, penibiliteAtLeast, resolvePenibilite } from './penibilite'
 import {
   benefitStanceWeight,
@@ -37,11 +38,6 @@ import {
   resolveBenefitForYou,
 } from './benefitForYou'
 import { partyFeasibilityAggregate } from './feasibility'
-import {
-  directionAlignmentPoints,
-  normalizeDirections,
-  type PriorityDirections,
-} from './priorityDirections'
 import {
   secondRoundForParty,
   viabilityScorePoints,
@@ -102,6 +98,9 @@ function profileExposures(profile: Profile): Set<ExposureGroup> {
   if (profile.age <= 30) set.add('jeunes')
   if (profile.activity === 'retraite') set.add('retraites')
   if (profile.propriete !== 'locataire') set.add('proprietaires')
+  if (profile.residence === 'outre_mer') set.add('ultramarins')
+  if (profile.gender === 'femme' || profile.gender === 'autre') set.add('femmes')
+  if (profile.discriminationExperience === 'oui') set.add('discrimine_apparence')
   if (
     hasDescendants(profile) &&
     PATRIMOINE_ORDER.indexOf(profile.patrimoine) >= PATRIMOINE_ORDER.indexOf('moyen')
@@ -213,15 +212,62 @@ function careFromCoverage(
   }
 }
 
-function resolveStances(stances: Stance[], profile: Profile): ResolvedStance[] {
+/** Axes « vie active » : pas un impact personnel pour un retraité. */
+const LABOUR_AXES = new Set<StanceAxis>([
+  'indexation_salaires',
+  'ecart_salaires',
+  'duree_travail',
+  'emploi_macro',
+])
+
+const HEXAGONE_OUTRE_MER_FORYOU =
+  'Vous résidez dans l’hexagone : ces mesures ultramarines n’ont pas d’effet matériel direct pour vous. L’orientation politique reste comparable.'
+
+function rnLaiciteForYou(religion: Profile['religion']): {
+  benefit: -1 | 0 | 1
+  forYou?: string
+} {
+  if (religion === 'musulman') {
+    return {
+      benefit: -1,
+      forYou:
+        'Ligne RN : laïcité instrumentalisée contre l’islam — effet défavorable pour vous en tant que musulman·e (stigmatisation, restrictions ciblées).',
+    }
+  }
+  if (religion === 'catholique') {
+    return {
+      benefit: 1,
+      forYou:
+        'Ligne RN : lecture identitaire de la laïcité qui préserve / valorise le référentiel catholique — effet favorable pour vous en tant que catholique.',
+    }
+  }
+  if (religion === 'nsp') {
+    return { benefit: 0 }
+  }
+  return {
+    benefit: 0,
+    forYou:
+      'Ligne RN : lecture identitaire de la laïcité surtout polarisante vis-à-vis de l’islam — effet matériel non différencié pour votre profil religieux (neutre).',
+  }
+}
+
+function resolveStances(
+  stances: Stance[],
+  profile: Profile,
+  partyId?: string,
+): ResolvedStance[] {
   const exposures = profileExposures(profile)
   const benefitGroups = profileBenefitGroups(profile)
+  const isRetired = profile.activity === 'retraite'
+  const inOutreMer = profile.residence === 'outre_mer'
   return stances
     .filter((s) => matchesAppliesIf(profile, s.appliesIf))
     .map((s) => {
       const exists = s.exists ?? s.tone === 'favorable'
-      const relevantToYou = (s.exposes ?? ['tous']).some((e) => exposures.has(e))
-      const benefitForYou = resolveBenefitForYou(
+      let relevantToYou = (s.exposes ?? ['tous']).some((e) => exposures.has(e))
+      // Affiché pour comparer, mais hors « pour vous » si retraité.
+      if (isRetired && LABOUR_AXES.has(s.axis)) relevantToYou = false
+      let benefitForYou = resolveBenefitForYou(
         {
           axis: s.axis,
           exists,
@@ -233,12 +279,25 @@ function resolveStances(stances: Stance[], profile: Profile): ResolvedStance[] {
         benefitGroups,
         profile.directions,
       )
+      let forYou = s.forYou
+      // Outre-mer : pas d’impact « poche » depuis l’hexagone.
+      if (s.axis === 'outre_mer' && !inOutreMer) {
+        benefitForYou = 0
+        forYou = HEXAGONE_OUTRE_MER_FORYOU
+      }
+      // RN × laïcité : dépend de la religion déclarée.
+      if (partyId === 'rn' && s.axis === 'laicite') {
+        const rn = rnLaiciteForYou(profile.religion ?? 'nsp')
+        benefitForYou = rn.benefit
+        forYou = rn.forYou
+        relevantToYou = true
+      }
       return {
         axis: s.axis,
         axisLabel: s.axisLabel,
         position: s.position,
         analysis: s.analysis,
-        forYou: s.forYou,
+        forYou,
         tone: s.tone,
         exists,
         highlight: Boolean(s.highlight),
@@ -700,7 +759,7 @@ function programmeToImpact(
     }
   }
 
-  const stances = resolveStances(programme.stances ?? [], profile)
+  const stances = resolveStances(programme.stances ?? [], profile, party.id)
   const todayRest = baselineImpact.care?.restACharge ?? null
 
   let salary: MetricValue
@@ -886,7 +945,7 @@ function programmeToImpact(
     stances,
     votes,
     priorities: normalizePriorities(profile.priorities),
-    directions: normalizeDirections(profile.directions),
+    isRetired,
   })
 
   const round2 = secondRoundForParty(party.id)
@@ -929,46 +988,41 @@ function scoreParty(input: {
   stances: ResolvedStance[]
   votes: VoteRow[]
   priorities: ReturnType<typeof normalizePriorities>
-  directions: PriorityDirections
+  isRetired: boolean
 }): { total: number; breakdown: ScoreBreakdown } {
   const w = input.priorities
 
   // Métriques chiffrées = cœur du « mieux pour vous » (poids relevé)
   let metrics = 0
-  const ws = weightForMetric(w, 'salary')
-  if (input.salary.deltaTone === 'up') metrics += 2.75 * ws
-  if (input.salary.deltaTone === 'down') metrics -= 2.75 * ws
+  if (!input.isRetired) {
+    const ws = weightForMetric(w, 'salary')
+    if (input.salary.deltaTone === 'up') metrics += 2.75 * ws
+    if (input.salary.deltaTone === 'down') metrics -= 2.75 * ws
+    const wh = weightForMetric(w, 'weeklyHours')
+    if (input.weeklyHours.deltaTone === 'up') metrics += 2.5 * wh
+    if (input.weeklyHours.deltaTone === 'down') metrics -= 2.5 * wh
+  }
   const wp = weightForMetric(w, 'pension')
   if (input.pension.deltaTone === 'up') metrics += 2.75 * wp
   if (input.pension.deltaTone === 'down') metrics -= 1.5 * wp
-  const wh = weightForMetric(w, 'weeklyHours')
-  if (input.weeklyHours.deltaTone === 'up') metrics += 2.5 * wh
-  if (input.weeklyHours.deltaTone === 'down') metrics -= 2.5 * wh
-  const wa = weightForMetric(w, 'retirementAge')
-  if (input.retirementAge.deltaTone === 'up') metrics += 3.5 * wa
-  if (input.retirementAge.deltaTone === 'down') metrics -= 3.5 * wa
+  if (!input.isRetired) {
+    const wa = weightForMetric(w, 'retirementAge')
+    if (input.retirementAge.deltaTone === 'up') metrics += 3.5 * wa
+    if (input.retirementAge.deltaTone === 'down') metrics -= 3.5 * wa
+  }
   const wc = weightForMetric(w, 'care')
   if (input.care?.deltaRestVsToday != null) {
     if (input.care.deltaRestVsToday < 0) metrics += 2.75 * wc
     if (input.care.deltaRestVsToday > 0) metrics -= 2.75 * wc
   }
 
+  // Fiscal = effet estimé sur *votre* poche (pas l’orientation déclarée).
   const wf = weightForMetric(w, 'fiscal')
-  // Gain mensuel (CSG/IR) — granularité plus fine pour ne pas écraser ~10 €/mois
-  const pocket =
+  const fiscal =
     Math.max(-5, Math.min(5, Math.round(input.fiscalDelta / 18))) * wf
-  // Si l’utilisateur veut « redistribuer / taxer le haut », on ne laisse pas
-  // une baisse de CSG pour tous battre une fiscalité progressive.
-  let fiscal = pocket
-  if (input.directions.fiscalite === 'redistribuer') {
-    fiscal = round1(
-      0.2 * pocket + redistributiveFiscalSignal(input.partyId) * wf,
-    )
-  } else if (input.directions.fiscalite === 'baisser') {
-    fiscal = pocket
-  }
 
-  // Cartes : signe benefitForYou (−1/0/+1), pas « exists »
+  // Cartes : signe benefitForYou (−1/0/+1) via hints profil, pas « exists »
+  // ni orientations déclarées.
   let stanceRaw = 0
   for (const s of input.stances) {
     if (!s.relevantToYou) continue
@@ -977,17 +1031,6 @@ function scoreParty(input: {
     stanceRaw += s.benefitForYou * ww
   }
   const stances = Math.max(-9, Math.min(9, stanceRaw))
-
-  // Orientations explicites (fort différenciateur entre partis)
-  const directions = directionAlignmentPoints(
-    input.stances.map((s) => ({
-      axis: s.axis,
-      tags: s.orientationTags ?? [],
-      exists: s.exists,
-    })),
-    input.directions,
-    w,
-  )
 
   // Votes signés (helpsYou)
   let voteRaw = 0
@@ -1007,11 +1050,11 @@ function scoreParty(input: {
 
   // Viabilité 2e tour : utile seulement si l’offre vous correspond déjà
   // (évite de « pousser » vers le favori des sondages quand il vous dessert).
-  const alignCore = metrics + fiscal + stances + directions + votes
+  const alignCore = metrics + fiscal + stances + votes
   const viabilite = viabilityScorePoints(input.partyId, alignCore)
 
   const total = round1(
-    metrics + fiscal + stances + directions + votes + viabilite + faisabilite,
+    metrics + fiscal + stances + votes + viabilite + faisabilite,
   )
   return {
     total,
@@ -1019,7 +1062,8 @@ function scoreParty(input: {
       metrics: round1(metrics),
       fiscal: round1(fiscal),
       stances: round1(stances),
-      directions: round1(directions),
+      // Orientations = lecture UI seulement (hors indice).
+      directions: 0,
       votes: round1(votes),
       viabilite: round1(viabilite),
       faisabilite: round1(faisabilite),
@@ -1094,6 +1138,11 @@ export function defaultProfile(): Profile {
     penibiliteOverride: seed.penibiliteOverride as Profile['penibiliteOverride'],
     patrimoine: seed.patrimoine as Profile['patrimoine'],
     propriete: seed.propriete as Profile['propriete'],
+    residence: (seed.residence as Profile['residence']) ?? 'hexagone',
+    religion: (seed.religion as Profile['religion']) ?? 'nsp',
+    discriminationExperience:
+      (seed.discriminationExperience as Profile['discriminationExperience']) ??
+      'nsp',
     family: { ...seed.family },
     priorities: normalizePriorities([
       ...(defaultProfileData.priorityOrder as Profile['priorities']),

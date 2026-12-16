@@ -79,8 +79,9 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
     <div className={styles.wrap}>
       <p className={styles.intro}>
         Ordre ≈ préoccupations nationales (Eurobaromètre). Glissez ou ↑↓ —
-        rang 1 pèse le plus. Orientation optionnelle : laissez « Indifférent »
-        si pas d’avis.
+        rang 1 pèse le plus sur l’indice. Orientations optionnelles,{' '}
+        <strong>hors score</strong> — aussi visibles dans chaque rubrique.
+        Laissez « Indifférent » si pas d’avis.
       </p>
       <p className={styles.meta}>
         {orientedCount} thèmes avec orientation · {priorities.length} priorités
@@ -117,10 +118,7 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
               </span>
               <span className={styles.priorityRank}>{i + 1}</span>
               <div className={styles.priorityText}>
-                <span
-                  className={styles.priorityLabel}
-                  title={def?.hint}
-                >
+                <span className={styles.priorityLabel} title={def?.hint}>
                   {priorityLabel(id)}
                 </span>
                 {scopeDef ? (

@@ -37,7 +37,8 @@
     "ecologie",
     "europe_institutions",
     "laicite",
-    "outre_mer"
+    "outre_mer",
+    "egalite_discriminations"
   ],
   "profile": {
     "gender": "nsp",
@@ -51,6 +52,9 @@
     "penibiliteOverride": null,
     "patrimoine": "faible",
     "propriete": "proprio_rp",
+    "residence": "hexagone",
+    "religion": "nsp",
+    "discriminationExperience": "nsp",
     "family": {
       "parentsACharge": false,
       "partenaire": true,

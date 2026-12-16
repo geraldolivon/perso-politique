@@ -1,0 +1,872 @@
+{
+  "lfi": {
+    "indexation_salaires": {
+      "position": "LFI veut que les salaires du privé comme du public augmentent automatiquement avec l’inflation.",
+      "analysis": "Le SMIC est déjà revalorisé par la loi quand les prix montent, donc la mesure change surtout la situation des salariés situés au-dessus du salaire minimum. La France a connu une « échelle mobile » jusqu’en 1982-1983, abandonnée notamment par crainte de la boucle prix-salaires : les entreprises relèvent leurs prix, ce qui déclenche de nouvelles hausses de salaires. Les petites entreprises exposées à la concurrence internationale auraient le plus de mal à absorber ce surcoût, et l’indexation des salaires publics pèserait directement sur le budget de l’État."
+    },
+    "indexation_pensions": {
+      "position": "LFI vise une indexation des retraites sur l’évolution des salaires, plus favorable qu’une indexation sur les seuls prix, tout en évoquant l’inflation dans son budget intermédiaire.",
+      "analysis": "Quand les pensions suivent les prix, leur niveau relatif par rapport aux salaires baisse peu à peu, un décrochage que le Conseil d’orientation des retraites (COR) documente dans ses projections. Suivre les salaires évite ce glissement, mais coûte d’autant plus cher que les salaires réels progressent, ce qui exige davantage de cotisations, d’impôts ou de dette. Cette hausse de dépense s’ajoute au coût du retour de l’âge de départ à 60 ans, ce qui pose la question du financement d’ensemble du système."
+    },
+    "ecart_salaires": {
+      "position": "LFI propose de limiter à 1 pour 20 l’écart entre la plus haute et la plus basse rémunération d’une même entreprise, et de revaloriser les métiers majoritairement féminins.",
+      "analysis": "Dans de nombreuses grandes entreprises cotées, l’écart entre le dirigeant et le salaire moyen dépasse très largement 20, donc la règle changerait réellement les pratiques. Elle pourrait toutefois être contournée par la sous-traitance des emplois les moins payés ou par des rémunérations versées en dehors du salaire, comme les actions gratuites. Elle ne réduit ni les écarts entre entreprises ni ceux de patrimoine, et l’écart de rémunération entre femmes et hommes, de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, dépend surtout de la revalorisation effective des métiers féminisés."
+    },
+    "duree_travail": {
+      "position": "LFI veut faire respecter réellement les 35 heures, avec des heures supplémentaires mieux majorées, et passer à 32 heures dans les métiers pénibles ou de nuit, avec une extension possible par la négociation.",
+      "analysis": "Les évaluations de la Dares et de l’Insee attribuent plusieurs centaines de milliers d’emplois aux lois sur les 35 heures de 1998-2002, mais dans un contexte de modération salariale et d’allègements de cotisations. Une réduction à salaire maintenu augmente le coût de chaque heure travaillée, et les gains sont incertains là où les entreprises ne parviennent déjà pas à recruter ou où le travail est simplement plus intense. Cibler les métiers pénibles ou de nuit s’appuie sur des écarts d’espérance de vie et de santé bien établis, et limite le coût global par rapport à une baisse générale."
+    },
+    "fiscalite": {
+      "position": "LFI propose un impôt sur le revenu à 14 tranches et une taxation renforcée des hauts revenus et des gros patrimoines, dans le cadre d’une « révolution fiscale ».",
+      "analysis": "Moins d’un foyer fiscal sur deux paie aujourd’hui l’impôt sur le revenu, et les revenus du capital sont très concentrés en haut de la distribution, ce qui explique le choix de viser ces catégories. Les rendements dépendent de la réaction des contribuables : expatriation, optimisation, baisse de l’activité déclarée, que les travaux de l’Institut des politiques publiques (IPP) mesurent de façon variable selon les impôts. Une partie de la charge peut aussi être répercutée sur les salaires ou les prix, si bien que le bénéfice réel pour les bas revenus est moins direct que ne le laisse penser le taux affiché."
+    },
+    "financement": {
+      "position": "LFI finance ses mesures sociales par la hausse des salaires, qui élargit les cotisations, par une meilleure contribution des dividendes et des revenus du capital, par une fiscalité plus progressive et par la réduction d’exonérations jugées inefficaces.",
+      "analysis": "Le schéma suppose que les bases taxées restent en France et que l’emploi supporte la hausse du coût du travail, deux hypothèses qui ont fait l’objet de nombreuses évaluations contradictoires. Supprimer des exonérations de cotisations, qui représentent de l’ordre de 70 milliards d’euros par an selon la Cour des comptes, rapporterait beaucoup mais renchérirait le travail près du SMIC, où ces allègements ont été conçus pour soutenir l’emploi. Le rendement des taxes sur les patrimoines dépend de l’évasion et de la capacité de contrôle, et les règles européennes sur la concurrence et les mouvements de capitaux limitent la marge d’action nationale."
+    },
+    "penibilite": {
+      "position": "LFI veut rétablir la retraite à 60 ans avec 40 annuités et mieux reconnaître la pénibilité de certains métiers.",
+      "analysis": "L’écart d’espérance de vie entre cadres et ouvriers dépasse six ans pour les hommes à 35 ans selon l’Insee, et l’écart est plus grand encore pour l’espérance de vie sans incapacité, ce qui fonde l’argument d’équité. Mais un retour à 60 ans bénéficie à tous les assurés et pas seulement aux métiers pénibles, et il coûte cher : le gouvernement chiffrait l’économie de la réforme de 2023 à environ 18 milliards d’euros par an à l’horizon 2030. Le dispositif actuel de prévention de la pénibilité a été restreint en 2017, et tout système ciblé exige des critères d’exposition vérifiables pour éviter les contestations et les effets d’aubaine."
+    },
+    "services_publics": {
+      "position": "LFI veut renforcer les services publics, notamment l’école, la santé et les crèches, plutôt que de transférer leurs missions au secteur privé.",
+      "analysis": "Un service public plus étendu réduit ce que les ménages paient de leur poche et peut améliorer l’égalité des chances, à condition que la qualité suive. Le principal obstacle est la difficulté à recruter : les concours d’enseignants, les postes hospitaliers et les places en crèche souffrent déjà de pénuries de personnel, qui ne se règlent pas seulement par des budgets. Quand l’offre publique reste saturée, les ménages qui en ont les moyens se tournent vers le privé, ce qui peut accroître les inégalités que la mesure cherche à réduire."
+    },
+    "sante": {
+      "position": "LFI propose un « 100 % Sécu » où l’assurance maladie rembourse l’intégralité des soins, afin de supprimer le reste à charge.",
+      "analysis": "Selon la Drees, la Sécurité sociale finance près de 80 % des dépenses de santé, les complémentaires environ 12 % et les ménages environ 7 % directement. Le gain serait important pour les ménages modestes et pour ceux qui ne sont pas couverts par une mutuelle, mais il suppose de transférer à l’assurance maladie des dépenses aujourd’hui payées par les cotisations des mutuelles, soit un besoin de financement public élevé. Les dépassements d’honoraires, les délais d’attente et les déserts médicaux ne disparaîtraient pas par le seul remboursement, et la demande de soins pourrait augmenter plus vite que l’offre."
+    },
+    "mobilite": {
+      "position": "LFI veut investir massivement dans l’école publique et la culture, et instaurer une garantie d’autonomie pour les jeunes.",
+      "analysis": "L’enquête PISA de l’OCDE place la France parmi les pays où l’origine sociale pèse le plus sur les résultats scolaires, ce qui justifie une action précoce et ciblée. Les évaluations de la Depp sur le dédoublement des classes en éducation prioritaire montrent que les effets dépendent des méthodes pédagogiques et de la formation des enseignants, pas seulement du nombre d’élèves par classe. Pour la culture, la gratuité ou l’offre accrue ne suffisent pas toujours à élargir les publics, comme le montrent les enquêtes du ministère de la Culture sur les pratiques culturelles."
+    },
+    "ecologie": {
+      "position": "LFI veut une planification écologique rapide, une sobriété des consommations et une sortie accélérée des énergies fossiles, avec des zones à faibles émissions maintenues et accompagnées d’aides.",
+      "analysis": "Le Haut conseil pour le climat juge régulièrement que le rythme actuel de baisse des émissions reste insuffisant pour atteindre les objectifs de 2030, ce qui donne du poids à l’idée d’accélérer. Les coûts de la transition pèsent d’abord sur les ménages modestes des zones périurbaines, dépendants de la voiture, et sur les salariés des secteurs fossiles : sans compensation, l’acceptation sociale s’effondre, comme l’ont montré les « gilets jaunes ». Quant aux zones à faibles émissions, elles répondent à un enjeu sanitaire majeur (de l’ordre de 40 000 décès par an liés aux particules fines selon Santé publique France), mais leur efficacité dépend du montant et de l’accessibilité des aides."
+    },
+    "heritage": {
+      "position": "LFI veut taxer sur la totalité de la vie ce que chacun reçoit en dons et héritages, et relever les droits sur les très gros patrimoines, pour un rendement annoncé d’environ 20 milliards d’euros.",
+      "analysis": "Le patrimoine est très concentré, les 10 % les plus aisés en détenant près de la moitié selon l’Insee, et l’héritage entretient une part de cette inégalité. Le taux effectif des gros patrimoines est aujourd’hui allégé par l’assurance-vie, les pactes Dutreil sur les entreprises familiales et les démembrements de propriété, que le nouveau barème devrait aussi viser pour rapporter ce qui est annoncé. Cumuler dons et héritages sur la vie entière suppose un suivi administratif fiable, et le risque de départ à l’étranger des patrimoines les plus mobiles réduirait le produit attendu.",
+      "forYou": "Si vous avez un gros patrimoine à transmettre, la fiscalité serait plus lourde, sinon l’effet resterait limité."
+    },
+    "securite": {
+      "position": "LFI donne la priorité à la prévention sociale par l’école, l’emploi et le logement, à une police de proximité et à une justice rapide et égalitaire, plutôt qu’à la seule augmentation des effectifs.",
+      "analysis": "Les enquêtes de victimation du service statistique du ministère de l’Intérieur montrent que les atteintes aux personnes se concentrent dans certains quartiers et touchent surtout les ménages modestes, ce qui justifie une approche territoriale. La police de proximité créée en 1998 a été supprimée en 2003 avant qu’on puisse l’évaluer sur la durée, de sorte que les preuves françaises sont minces, et l’effet de la prévention sociale n’apparaît qu’à moyen terme. Face à des faits violents ou au trafic de stupéfiants, la question reste de savoir si ces moyens suffisent à court terme sans réponse policière et judiciaire plus ferme."
+    },
+    "geopolitique": {
+      "position": "LFI prône un non-alignement critique de la France sur les grandes puissances, en donnant la priorité à la paix et à la justice climatique internationale.",
+      "analysis": "Une politique non alignée donne plus de marge de manœuvre diplomatique et réduit le risque d’être entraîné dans une escalade, notamment avec la Russie ou en Asie. Elle peut en contrepartie affaiblir la cohésion avec les partenaires européens et américains, dont dépend la dissuasion collective, surtout depuis l’invasion de l’Ukraine en 2022. Les effets concrets dépendent des dossiers : un même principe peut conduire à des choix très différents selon qu’il s’applique à l’Ukraine, au Proche-Orient ou aux relations avec l’Afrique."
+    },
+    "immigration": {
+      "position": "LFI propose de régulariser les travailleurs sans papiers, d’assurer un accueil digne et de s’opposer aux centres de rétention de grande ampleur, en misant sur l’intégration par le travail et le logement.",
+      "analysis": "Les personnes en situation irrégulière, estimées à plusieurs centaines de milliers, pourraient déclarer leur emploi et cotiser, mais l’effet sur les finances publiques dépend de leur insertion réelle. Les études internationales sur les régularisations passées, en Espagne ou en Italie par exemple, sont partagées sur le risque d’« appel d’air » pour de nouvelles arrivées. La capacité d’accueil en logement et les délais des préfectures sont déjà critiqués par le Défenseur des droits, et le Pacte européen sur la migration et l’asile limite la marge de manœuvre nationale."
+    },
+    "laicite": {
+      "position": "LFI défend une laïcité stricte de l’État et des services publics, la liberté de conscience, et refuse que la laïcité serve à stigmatiser certaines populations.",
+      "analysis": "Le cadre juridique repose sur la loi de 1905, complétée notamment par la loi de 2004 sur les signes religieux à l’école et celle de 2021 sur le respect des principes de la République. Les désaccords portent moins sur le principe que sur son application : tenues à l’école, accompagnatrices de sorties scolaires, usages dans l’espace public. La Commission nationale consultative des droits de l’homme (CNCDH) alerte régulièrement sur le risque de discrimination perçue, tandis que d’autres acteurs jugent que l’État n’est pas assez ferme, et la définition de ce qui est une « instrumentalisation » est elle-même contestée."
+    },
+    "institutions": {
+      "position": "LFI veut passer à une VIe République par une assemblée constituante, introduire la proportionnelle et créer un référendum d’initiative citoyenne.",
+      "analysis": "La proportionnelle représenterait plus fidèlement les courants politiques mais rend les coalitions plus nécessaires, avec un risque de négociations longues. Le référendum d’initiative citoyenne existe sous diverses formes en Suisse, où il bloque parfois les réformes, et son encadrement (seuils de signatures, domaines exclus) est décisif. Le processus constituant est lui-même risqué : au Chili, deux projets successifs de constitution ont été rejetés par référendum en 2022 et 2023."
+    },
+    "europe": {
+      "position": "LFI défend une « Europe des peuples », avec des conditions sociales et écologiques aux politiques européennes et une remise en cause des règles budgétaires jugées austéritaires.",
+      "analysis": "Le pacte de stabilité réformé en 2024 limite toujours le déficit à 3 % du PIB et la dette à 60 %, et la France est déjà sous procédure pour déficit excessif. Modifier les traités exige l’unanimité des 27 États, ce qui rend la voie négociée longue et incertaine. Ne pas appliquer les règles unilatéralement exposerait à des sanctions et à des taux d’emprunt plus élevés sur les marchés, mais élargirait la marge budgétaire nationale."
+    },
+    "logement": {
+      "position": "LFI propose d’encadrer les loyers, de lancer un grand programme de construction publique, de réquisitionner les logements vacants et de planifier l’isolation des bâtiments.",
+      "analysis": "Les études internationales sur l’encadrement des loyers montrent en général une baisse des loyers pour les logements concernés, mais parfois aussi une baisse de l’offre locative ou de l’entretien. Les 3 millions de logements vacants recensés par l’Insee sont en grande partie inutilisables rapidement (travaux, zones peu tendues, blocages de succession), si bien que la réquisition ne résoudrait qu’une part limitée de la pénurie dans les grandes villes. Le goulot principal reste la capacité de construction, le coût du foncier et le financement du logement social, tandis que la rénovation touche environ cinq millions de logements classés F ou G."
+    },
+    "defense": {
+      "position": "LFI maintient la dissuasion nucléaire, veut sortir progressivement des commandements militaires jugés trop alignés sur l’OTAN et fait de la paix une priorité.",
+      "analysis": "Rester hors de certaines structures de l’OTAN renforcerait l’autonomie de décision, mais compliquerait les opérations conjointes avec les alliés, qui reposent sur une forte interopérabilité des moyens. Les pays de l’OTAN se sont engagés en 2025 à porter leur effort de défense vers 3,5 % du PIB pour les dépenses militaires de base, et un non-alignement ne dispense pas d’un effort budgétaire important pour rester crédible. L’arbitrage est donc entre autonomie stratégique et sécurité collective, avec un coût qui dépend des menaces régionales."
+    },
+    "outre_mer": {
+      "position": "LFI veut une égalité réelle entre les outre-mer et l’Hexagone, avec une planification écologique adaptée à chaque territoire et la fin des écarts de prix et de services.",
+      "analysis": "Selon l’Insee, les prix alimentaires dépassent souvent de 30 à 40 % ceux de l’Hexagone dans les départements d’outre-mer, et les taux de pauvreté y sont très supérieurs, avec des situations extrêmes en Guyane et à Mayotte. Les causes sont structurelles : éloignement, petite taille des marchés, importations concentrées entre quelques opérateurs que surveille l’Autorité de la concurrence. Les chantiers sanitaires et environnementaux (eau en Guadeloupe, pollution au chlordécone) nécessitent des investissements lourds et une gouvernance locale efficace, que la seule hausse des crédits ne garantit pas.",
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
+    },
+    "justice_penale": {
+      "position": "LFI veut une justice de proximité dotée de plus de moyens, des alternatives à la prison pour les auteurs non violents et une lutte contre les discriminations.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne et bien plus dans les maisons d’arrêt, et les études du ministère de la Justice montrent que les sorties sans aménagement de peine s’accompagnent d’une récidive plus fréquente. La Commission européenne pour l’efficacité de la justice (CEPEJ) place la France sous la médiane européenne pour le nombre de magistrats par habitant, ce qui nourrit les délais de jugement. L’effet sur la récidive dépend de la mise en œuvre réelle des alternatives, et la réponse aux faits les plus graves reste un point de débat.",
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    "discriminations": {
+      "position": "LFI propose un plan d’égalité réelle contre le racisme, le sexisme, les LGBTIphobies et le validisme, avec un Défenseur des droits renforcé et des sanctions accrues.",
+      "analysis": "Les opérations de testing menées par la Dares et le Défenseur des droits montrent des écarts de réponse à l’embauche selon l’origine supposée du candidat, tandis que l’enquête Trajectoires et Origines de l’Insee et de l’Ined documente des discriminations dans le logement et l’emploi. La principale difficulté est de prouver la discrimination et d’inciter les victimes à saisir la justice, car peu de cas aboutissent aujourd’hui à une sanction. Renforcer les sanctions n’a de portée que si les moyens de contrôle suivent, et l’adhésion dépend de la clarté des outils retenus (testing, statistiques, quotas ou non)."
+    },
+    "coherence_budgetaire": {
+      "position": "LFI présente un budget 2027 chiffré qui finance ses dépenses par des recettes nouvelles, comme l’impôt sur la fortune, la réduction des niches fiscales et des cotisations.",
+      "analysis": "Les chiffrages indépendants de l’OFCE, de l’IPP ou de la Cour des comptes divergent souvent des chiffrages partisans, surtout sur le rendement des nouvelles taxes et sur l’effet des mesures sur l’activité. Le contexte est contraignant : la dette dépasse 110 % du PIB et la charge d’intérêts, de l’ordre de 50 milliards d’euros par an, limite la marge de manœuvre. Le programme accepte une part de déficit d’investissement, ce qui est cohérent s’il est productif mais expose à une hausse des taux si les marchés doutent de la trajectoire."
+    },
+    "emploi_macro": {
+      "position": "LFI veut créer des emplois par la hausse des salaires, la réduction du temps de travail et la planification industrielle écologique.",
+      "analysis": "Soutenir les salaires soutient la demande, mais en économie très ouverte une partie de cette demande se reporte sur des produits importés, ce qui limite l’effet sur l’emploi national. Plusieurs secteurs ont déjà du mal à recruter (Dares), ce qui suggère que le manque de main-d’œuvre qualifiée pèse autant que la demande. Les emplois de la transition écologique, par exemple dans la rénovation des bâtiments et les énergies renouvelables, sont réels, mais ils exigent des formations et ne se situent pas toujours là où disparaissent les emplois fossiles."
+    }
+  },
+  "pcf": {
+    "indexation_salaires": {
+      "position": "Le PCF propose une forte hausse du SMIC, à 2 200 € brut par mois, et l’indexation des salaires.",
+      "analysis": "Ce montant représente environ un cinquième de plus que le SMIC actuel, et la France a déjà l’un des salaires minimums les plus élevés de l’OCDE par rapport au salaire médian. Une telle hausse tirerait vers le haut les grilles de salaires de nombreuses branches, mais augmenterait fortement le coût du travail dans les petites entreprises et les secteurs à faible marge. L’effet sur l’emploi peu qualifié est le principal point d’incertitude et dépend d’éventuelles compensations."
+    },
+    "indexation_pensions": {
+      "position": "Le PCF propose de revaloriser et d’indexer les pensions, considérées comme un salaire différé, et de rétablir la retraite à 60 ans pour toutes et tous.",
+      "analysis": "Considérer la pension comme un salaire différé conduit à la faire suivre l’évolution des revenus d’activité plutôt que de la traiter comme une variable d’ajustement, ce qui protège le niveau de vie des retraités. Le Conseil d’orientation des retraites (COR) rappelle toutefois qu’un départ plus précoce et des pensions plus élevées augmentent à la fois les dépenses et la durée de versement. Le financement repose alors sur la hausse des cotisations et sur la création d’emplois, ce qui rend la trajectoire sensible à la conjoncture."
+    },
+    "ecart_salaires": {
+      "position": "Le PCF veut réduire les inégalités salariales, sans retenir de plafond unique comme le rapport de 1 à 20 proposé par LFI.",
+      "analysis": "Sans plafond, la réduction des écarts passe par des outils indirects : forte hausse du SMIC pour le bas de l’échelle, grilles de salaires, fiscalité et poids des salariés dans la gouvernance des entreprises. Chacun a ses limites : le SMIC resserre le bas de l’échelle sans toucher aux plus hauts salaires, et la fiscalité des hauts revenus n’agit qu’après coup. Pour les écarts femmes-hommes, qui restent de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, l’index d’égalité professionnelle existant en France montre qu’un outil de mesure seul ne suffit pas sans sanction."
+    },
+    "duree_travail": {
+      "position": "Le PCF propose une semaine de 32 heures pour toutes et tous, sans baisse de salaire.",
+      "analysis": "Passer de 35 à 32 heures à salaire maintenu augmente d’environ 9 % le coût de chaque heure travaillée, soit davantage que les gains de productivité annuels habituels en France. Les évaluations des 35 heures de 1998-2002 (Dares, Insee) évoquent des créations d’emplois, mais avec une modération salariale et des allègements de cotisations qui n’auraient pas d’équivalent évident ici. Là où l’on recrute déjà difficilement, comme à l’hôpital ou dans l’industrie, la mesure pourrait aggraver les pénuries ou pousser à intensifier le travail."
+    },
+    "fiscalite": {
+      "position": "Le PCF propose de tripler l’impôt sur la fortune, de passer à 15 tranches d’impôt sur le revenu, de supprimer progressivement la CSG, de baisser la TVA et de supprimer la taxe forfaitaire de 30 % sur les revenus du capital.",
+      "analysis": "La CSG rapporte plus de 100 milliards d’euros par an, de sorte que sa suppression devrait être compensée par d’autres recettes comme les cotisations ou l’impôt sur le revenu, dont le détail compte beaucoup pour savoir qui y gagne. Baisser la TVA profite proportionnellement davantage aux ménages modestes, qui consacrent une plus grande part de leur revenu à la consommation, mais chaque point coûte plusieurs milliards d’euros et n’est pas toujours répercuté sur les prix. Supprimer le prélèvement forfaitaire unique ferait revenir les dividendes au barème progressif, alors que l’IPP montre que ces revenus sont très concentrés parmi les plus riches."
+    },
+    "financement": {
+      "position": "Le PCF finance ses mesures en créant des emplois et en augmentant les salaires pour élargir les cotisations, en faisant contribuer les revenus financiers des entreprises, en supprimant des exonérations et en taxant davantage le capital.",
+      "analysis": "Ce schéma de croissance par la demande suppose que l’emploi se maintienne malgré un coût du travail plus élevé, ce que contestent les économistes qui craignent moins d’embauches ou plus d’automatisation. Faire contribuer les revenus financiers des entreprises élargit l’assiette au-delà des salaires, mais la mobilité du capital et les possibilités d’optimisation en limitent le rendement. Supprimer des exonérations de cotisations, évaluées à de l’ordre de 70 milliards d’euros par an par la Cour des comptes, rapporterait beaucoup mais renchérirait les emplois proches du SMIC.",
+      "forYou": "Le financement viendrait surtout de l’activité et du capital, pas d’une baisse de vos droits sociaux."
+    },
+    "penibilite": {
+      "position": "Le PCF veut la retraite à 60 ans pour toutes et tous, avec une priorité affichée aux métiers pénibles et à l’espérance de vie en bonne santé.",
+      "analysis": "Un départ à 60 ans pour tous bénéficie d’abord aux carrières longues et usantes, qui connaissent les plus faibles espérances de vie sans incapacité selon l’Insee et la Drees. Cet avantage est toutefois offert à l’ensemble des assurés, y compris ceux dont le métier est peu pénible, ce qui explique en partie le coût élevé : le gouvernement chiffrait la réforme de 2023 à environ 18 milliards d’euros d’économies par an en 2030. Sans hausse de l’emploi ou des cotisations, le ratio entre actifs et retraités rend la soutenabilité difficile."
+    },
+    "services_publics": {
+      "position": "Le PCF veut renforcer les services publics et le système de répartition, sans basculer vers le privé.",
+      "analysis": "Un service public élargi garantit une égalité d’accès et protège les ménages modestes des coûts privés, à condition d’en maintenir la qualité. L’effort suppose de recruter dans des métiers déjà en tension (enseignants, personnels hospitaliers, aides à domicile) et de financer durablement les emplois publics. Pour les retraites, la défense de la répartition signifie que les pensions restent financées par les cotisations des actifs, donc dépendantes de l’emploi et des salaires."
+    },
+    "sante": {
+      "position": "Le PCF veut renforcer la Sécurité sociale en élargissant ses cotisations aux revenus financiers, afin de mieux prendre en charge les soins.",
+      "analysis": "Les revenus financiers contribuent aujourd’hui à la Sécurité sociale surtout par la CSG et les prélèvements sociaux, alors que les cotisations ouvrent des droits et sont assises sur le travail, donc le changement de nature de la ressource est un enjeu en soi. Selon la Drees, les ménages paient environ 7 % des dépenses de santé en direct, et les complémentaires environ 12 % : réduire cette part exige une prise en charge publique plus large et donc un financement à la hauteur. Les tensions sur l’offre de soins, avec les déserts médicaux et les délais d’attente, ne disparaîtraient pas avec les seuls remboursements."
+    },
+    "mobilite": {
+      "position": "Le PCF veut investir dans l’école et la culture publiques et faire des salaires et de l’emploi des leviers d’ascension sociale.",
+      "analysis": "L’OCDE estime qu’il faudrait en France environ six générations à une famille modeste pour atteindre le revenu moyen, ce qui montre le poids de la reproduction sociale. L’approche du PCF agit à la fois sur l’institution scolaire et sur le marché du travail, plutôt que sur le seul mérite individuel. L’effet de l’école dépend de la qualité de l’enseignement et de la mixité des établissements, pas uniquement du budget, et il est lent à apparaître."
+    },
+    "ecologie": {
+      "position": "Le PCF place l’urgence climatique au centre et associe la transition à une reconquête industrielle publique, avec des zones à faibles émissions accompagnées d’aides.",
+      "analysis": "L’empreinte carbone de la France, qui inclut les produits importés, dépasse nettement ses émissions sur le territoire (Haut conseil pour le climat, SDES), donc relocaliser l’industrie peut réduire l’empreinte mondiale. En contrepartie, les émissions du territoire peuvent augmenter si cette industrie n’est pas elle-même décarbonée, ce qui suppose notamment une électricité abondante, comme l’analyse RTE dans ses scénarios à 2050. Les aides aux ménages sont décisives pour que les zones à faibles émissions ne pénalisent pas ceux qui ne peuvent pas changer de véhicule."
+    },
+    "heritage": {
+      "position": "Le PCF veut des droits de succession beaucoup plus progressifs, avec une franchise de l’ordre de 170 000 à 200 000 € qui protège les petites transmissions et un effort accru sur les très gros patrimoines.",
+      "analysis": "La franchise annoncée est plus élevée que l’abattement actuel de 100 000 € par enfant et par parent, mais les textes ne précisent pas toujours si elle s’applique à l’ensemble de l’héritage ou à chaque héritier, ce qui change beaucoup le résultat pour les familles. La progressivité plus forte peut réduire la transmission des inégalités, mais ses effets dépendent du sort réservé à l’assurance-vie, aux pactes Dutreil et aux démembrements de propriété, qui permettent aujourd’hui d’alléger la taxation des plus gros patrimoines. Comme pour tout impôt patrimonial, le risque est un départ des patrimoines les plus mobiles et une assiette qui se réduit."
+    },
+    "securite": {
+      "position": "Le PCF fait reposer la sécurité d’abord sur l’emploi, l’école, les services publics et une justice de proximité, plutôt que sur une seule logique répressive.",
+      "analysis": "Cette lecture rejoint la criminologie qui relie la délinquance à la précarité et à la ségrégation spatiale, et les enquêtes de victimation du ministère de l’Intérieur confirment la concentration des atteintes dans certains quartiers. Les effets de ces politiques sociales se mesurent sur le long terme et sont difficiles à isoler, alors que les attentes de réponse rapide face aux violences sont immédiates. Le programme sera jugé aussi sur la présence effective de la police et de la justice dans les territoires concernés."
+    },
+    "geopolitique": {
+      "position": "Le PCF défend la paix, la coopération internationale et une critique de la logique de blocs.",
+      "analysis": "Refuser la logique de blocs vise à réduire le risque d’escalade et à privilégier la négociation, ce qui rejoint une longue tradition diplomatique française. Cette approche est contestée depuis l’invasion de l’Ukraine en 2022, car elle pourrait être perçue comme affaiblissant la dissuasion collective face à un État qui recourt à la force. Son efficacité dépend de la possibilité de convaincre des partenaires hors de l’Union européenne, ce que le seul principe ne garantit pas."
+    },
+    "immigration": {
+      "position": "Le PCF défend l’égalité des droits des personnes immigrées, la régularisation par le travail et refuse une logique de « forteresse » européenne.",
+      "analysis": "Une régularisation fondée sur l’emploi s’appuie sur des critères comme l’ancienneté de séjour et le travail effectif, à l’image de la circulaire de 2012, et donne accès à des droits et à des cotisations. L’impact dépend du nombre de personnes concernées, qui se compte en centaines de milliers selon les estimations, et de leur capacité à trouver un emploi déclaré, notamment dans les métiers en tension recensés par la Dares. Le Pacte européen sur la migration et l’asile encadre ce que la France peut décider seule, et la capacité d’accueil en logement reste un point d’appui à dimensionner."
+    },
+    "laicite": {
+      "position": "Le PCF défend une laïcité qui émancipe, appuyée sur l’école publique.",
+      "analysis": "Cette approche se rattache à la tradition républicaine de gauche, qui voit dans l’école laïque un espace commun garantissant l’égalité entre élèves quelle que soit leur origine. Elle laisse ouvertes des questions sur lesquelles les lectures divergent, notamment le financement public de l’enseignement privé sous contrat, qui scolarise plus d’un élève sur six, et l’application aux signes religieux. Les textes disponibles ne détaillent pas ces points, ce qui laisse une marge d’interprétation."
+    },
+    "institutions": {
+      "position": "Le PCF veut passer à une VIe République fondée sur une démocratie sociale et introduire la proportionnelle.",
+      "analysis": "La démocratie sociale vise à donner plus de poids aux salariés et à leurs représentants dans les décisions, dans l’entreprise comme au niveau politique, ce qui suppose de définir précisément leurs nouveaux droits. Une réforme de cette ampleur exige une révision de la Constitution, qui passe soit par un référendum, soit par un vote à la majorité des trois cinquièmes du Congrès. La proportionnelle représenterait plus fidèlement les courants politiques, mais favoriserait des coalitions et des majorités moins stables."
+    },
+    "europe": {
+      "position": "Le PCF défend une Europe sociale et refuse les traités d’austérité.",
+      "analysis": "Les règles budgétaires européennes limitent déjà le déficit à 3 % du PIB et la dette à 60 %, et la France fait l’objet d’une procédure pour déficit excessif. Modifier les traités nécessite l’unanimité des États membres, ce qui rend la voie négociée lente et incertaine. Une application sélective des règles ouvrirait un conflit avec la Commission et pourrait coûter cher en taux d’emprunt, tout en élargissant la marge de manœuvre de la politique sociale."
+    },
+    "logement": {
+      "position": "Le PCF veut développer la construction publique de logements, agir sur les loyers et n’exclut pas des nationalisations ciblées.",
+      "analysis": "Le logement social est déjà un levier important, financé en France par le Livret A et la Caisse des dépôts, mais la demande dépasse très largement le nombre de logements attribués chaque année. Les nationalisations évoquées auraient un coût d’indemnisation à préciser, et les textes ne disent pas toujours quels secteurs seraient concernés. Le principal obstacle reste la capacité à produire des logements là où la demande est forte, où le foncier est cher et où les contraintes locales d’urbanisme jouent."
+    },
+    "defense": {
+      "position": "Le PCF met en avant la paix et un non-alignement critique, en s’appuyant sur l’industrie nationale.",
+      "analysis": "La défense française repose sur une industrie qui emploie de l’ordre de 200 000 personnes et dont une part du chiffre d’affaires dépend des exportations d’armement, ce qui crée un lien entre emploi et politique étrangère. Une posture non alignée donne plus d’autonomie de décision mais complique les opérations avec les alliés, et les engagements de l’OTAN pour 2025 portent à 3,5 % du PIB l’effort militaire de base. L’arbitrage porte donc sur l’autonomie stratégique face à la sécurité collective, avec un coût budgétaire élevé dans les deux cas."
+    },
+    "outre_mer": {
+      "position": "Le PCF affiche un objectif d’égalité réelle et de développement pour les outre-mer.",
+      "analysis": "Les écarts sont considérables : le taux de chômage y est souvent le double de celui de l’Hexagone et la pauvreté bien plus fréquente, selon l’Insee, avec des situations extrêmes en Guyane et à Mayotte. Le développement local suppose de réduire la dépendance aux importations et de diversifier des économies souvent fondées sur l’emploi public et le commerce. La loi de 2017 sur l’égalité réelle outre-mer existe déjà, ce qui pose la question de la mise en œuvre plutôt que du seul affichage.",
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
+    },
+    "justice_penale": {
+      "position": "Le PCF privilégie la prévention, demande plus de moyens pour la justice et dénonce une justice qui traiterait différemment les milieux sociaux, une « justice de classe ».",
+      "analysis": "Les travaux de sociologie pénale, dont ceux du CESDIP, montrent que la prison touche surtout des milieux modestes, mais cela reflète aussi la nature des infractions les plus poursuivies, souvent de voie publique, plutôt qu’une seule inégalité de traitement. Les délits économiques et financiers sont plus complexes à instruire et à sanctionner, ce qui renvoie aux moyens des parquets spécialisés. Plus de prévention donnerait des résultats à long terme, tandis que les victimes attendent des réponses rapides, d’où l’enjeu d’une justice effectivement dotée en magistrats et en greffiers.",
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    "discriminations": {
+      "position": "Le PCF défend l’égalité des droits et la lutte contre les discriminations au travail et dans l’accès aux services, en donnant la priorité au collectif et à la justice sociale.",
+      "analysis": "Cette approche universaliste agit surtout par les services publics et le droit du travail, ce qui bénéficie à tous mais peut laisser de côté des discriminations qui ne se réduisent pas à la situation sociale. Les testings de la Dares et du Défenseur des droits montrent pourtant des écarts persistants selon l’origine ou le sexe, ce qui alimente le débat sur la nécessité d’outils plus ciblés. Prouver une discrimination reste difficile, et l’inspection du travail comme les juridictions manquent de moyens pour traiter les cas."
+    },
+    "coherence_budgetaire": {
+      "position": "Le PCF finance ses mesures par les cotisations, la taxation du capital et la fin d’exonérations.",
+      "analysis": "La synthèse disponible ne permet pas d’évaluer le solde global entre dépenses et recettes, ce qui limite la comparaison avec des budgets complètement chiffrés. Les recettes attendues dépendent beaucoup de la réaction des contribuables et des entreprises, que les évaluations de l’OFCE et de l’IPP traitent avec des hypothèses différentes. Avec une dette de plus de 110 % du PIB et environ 50 milliards d’euros d’intérêts par an, la trajectoire resterait très sensible aux taux d’emprunt."
+    },
+    "emploi_macro": {
+      "position": "Le PCF mise sur l’emploi industriel, la semaine de 32 heures et la hausse des salaires pour créer des emplois.",
+      "analysis": "L’industrie représente environ un emploi sur dix en France et le commerce extérieur de biens est durablement déficitaire, ce qui motive la priorité donnée à la réindustrialisation. Celle-ci bute sur le manque de main-d’œuvre qualifiée dans plusieurs filières, et la réduction du temps de travail diminuerait encore les heures disponibles dans ces métiers. La hausse des salaires soutiendrait la demande, mais une partie se reporterait sur des produits importés tant que l’appareil productif n’aurait pas été reconstitué."
+    }
+  },
+  "ps": {
+    "indexation_salaires": {
+      "position": "Le PS ne propose pas d’indexer automatiquement tous les salaires sur les prix. Il mise sur la revalorisation du SMIC et sur la négociation, notamment une conférence salariale.",
+      "analysis": "Le SMIC est déjà indexé par la loi, alors que les salaires situés au-dessus suivent surtout les accords de branche et d’entreprise, avec de fortes disparités selon les secteurs (Dares). Lors du pic d’inflation de 2022-2023, le salaire moyen de base a perdu du pouvoir d’achat avant un rattrapage partiel, ce qui illustre la limite d’un système sans mécanisme automatique. Une conférence salariale peut coordonner les branches mais n’a pas de force contraignante, tandis qu’une indexation généralisée fait craindre à ses détracteurs une spirale prix-salaires."
+    },
+    "indexation_pensions": {
+      "position": "Le PS veut maintenir l’indexation des pensions sur les prix. Il refuse de faire de la capitalisation le pilier principal des retraites.",
+      "analysis": "Une indexation sur les prix protège le pouvoir d’achat des retraités, mais elle les fait mécaniquement décrocher du niveau de vie des actifs lorsque les salaires réels progressent, comme le montrent les projections du COR sur longue période. Son coût dépend de l’inflation: les revalorisations de 2022-2023 ont pesé fortement sur les comptes de l’assurance vieillesse. Le refus de la capitalisation préserve la solidarité entre générations, mais l’équilibre repose alors sur la croissance, l’emploi et les prélèvements."
+    },
+    "ecart_salaires": {
+      "position": "Le PS soutient une réduction des écarts de rémunération dans les entreprises. Il reprend l’idée d’un rapport de 1 à 20 entre hauts et bas salaires, défendue à gauche.",
+      "analysis": "La difficulté principale est de définir ce qui est plafonné: salaire fixe, primes, actions gratuites ou rémunération différée. La loi Pacte oblige déjà les sociétés cotées à publier un ratio d’équité, mais sans plafond contraignant, et un plafond légal poserait des questions constitutionnelles (liberté d’entreprendre). Conditionner les aides publiques ou l’accès aux marchés publics à un ratio maximal serait plus simple à appliquer, au prix d’un effet limité aux entreprises concernées. L’effet sur les bas salaires reste incertain, car réduire le haut de l’échelle ne suffit pas à relever le bas."
+    },
+    "duree_travail": {
+      "position": "Le PS soutient des expérimentations de semaine de quatre jours et de réduction du temps de travail. Il ne fixe pas de nouvelle durée légale nationale.",
+      "analysis": "Les expériences menées en France et à l’étranger, comme celle du Royaume-Uni en 2022, signalent surtout des gains de bien-être et peu de perte de productivité, mais auprès d’entreprises volontaires et donc peu généralisables. Les 35 heures de 2000 ont été associées à des créations d’emplois selon la Dares et l’Insee, à un coût élevé pour les finances publiques et avec une intensification du travail. Une approche par la négociation est moins coûteuse mais produira des effets inégaux selon les branches et les qualifications."
+    },
+    "fiscalite": {
+      "position": "Le PS propose de baisser la CSG en la finançant par une hausse des droits de succession sur les très gros héritages. Il ne prévoit pas de refonte d’ensemble de l’impôt sur le patrimoine de type ISF.",
+      "analysis": "Un point de CSG représente de l’ordre de 20 milliards d’euros, alors que les droits de succession rapportent environ 15 milliards d’euros au total: une hausse ciblée sur les plus gros héritages ne suffirait sans doute pas à financer une baisse significative de la CSG. Comme cette contribution est proportionnelle, sa baisse profite davantage en valeur absolue aux revenus élevés, sauf si elle est ciblée sur les bas et moyens revenus (IPP). Le rendement des successions dépend aussi de l’optimisation permise par l’assurance-vie, les donations et les pactes Dutreil."
+    },
+    "financement": {
+      "position": "Le PS veut financer la protection sociale par une fiscalité plus progressive, une contribution sur les richesses liées à l’intelligence artificielle et un pilotage paritaire des retraites. Il exclut une capitalisation individuelle obligatoire.",
+      "analysis": "La taxe sur l’IA reste à définir: assiette, localisation des profits et effet sur l’innovation sont des inconnues, et sans chiffrage le risque est un financement reporté sur la dette. Le refus de la capitalisation maintient la logique de répartition, mais le COR projette un besoin de financement modéré et persistant selon les scénarios de productivité et d’emploi. Le paritarisme donne un rôle aux partenaires sociaux dans la gestion, sans créer de ressources nouvelles, ce qui renvoie à des arbitrages entre cotisations, impôts et âge de départ."
+    },
+    "penibilite": {
+      "position": "Le PS veut mieux prendre en compte la pénibilité et les carrières hachées dans les règles de départ à la retraite.",
+      "analysis": "Le compte pénibilité de 2015, puis le C2P de 2017 qui a retiré quatre facteurs de risque, ont montré la difficulté de mesurer l’exposition réelle et le coût administratif pour les employeurs. Les écarts d’espérance de vie entre ouvriers et cadres, de plusieurs années selon l’Insee, justifient une prise en compte, mais le coût dépend des seuils retenus. Les carrières hachées concernent surtout les femmes et les emplois précaires, ce qui élargit le public potentiellement bénéficiaire au-delà des métiers physiques."
+    },
+    "services_publics": {
+      "position": "Le PS défend le service public et la retraite par répartition. Il refuse de confier la gestion des droits sociaux au secteur privé.",
+      "analysis": "L’enjeu tient moins au principe qu’aux capacités: recrutement dans les hôpitaux et les écoles, accès dans les territoires ruraux, déserts médicaux et fermetures de classes (Drees, DEPP). Avec une dépense publique d’environ 57 % du PIB et un déficit supérieur à 5 %, toute montée en charge doit être arbitrée avec la trajectoire budgétaire. Le bénéfice d’équité dépend donc de l’amélioration concrète de l’accès, pas seulement des moyens affichés."
+    },
+    "sante": {
+      "position": "Le PS veut consolider la Sécurité sociale et la protection contre les dépenses de santé. Il refuse d’ouvrir le système au privé.",
+      "analysis": "La Sécurité sociale finance environ 80 % de la consommation de soins et les ménages gardent moins de 10 % à leur charge (Drees), le reste revenant aux complémentaires. Réduire encore le reste à charge sans passer à un système intégralement public suppose de renforcer le panier remboursé, avec un coût pour les comptes publics. Le financement ne règle pas à lui seul les difficultés d’accès liées aux déserts médicaux et aux délais de rendez-vous."
+    },
+    "mobilite": {
+      "position": "Le PS veut investir dans l’école publique et réduire les inégalités de parcours pour favoriser l’ascension sociale.",
+      "analysis": "Les évaluations PISA et celles de la DEPP montrent un lien plus fort entre origine sociale et résultats en France que dans la moyenne de l’OCDE. Les leviers les mieux évalués, comme le dédoublement des classes en éducation prioritaire, la mixité sociale ou la formation des enseignants, produisent leurs effets sur plusieurs années, difficiles à juger sur un seul mandat. Des moyens supplémentaires ne suffisent pas si l’attractivité du métier d’enseignant ne s’améliore pas."
+    },
+    "ecologie": {
+      "position": "Le PS défend une transition écologique juste, un Green Deal européen renforcé et le maintien des zones à faibles émissions avec un accompagnement des ménages.",
+      "analysis": "Le Haut conseil pour le climat estime que le rythme actuel de baisse des émissions doit encore s’accélérer pour atteindre les objectifs de 2030. L’accompagnement financier améliore l’acceptabilité, notamment pour les ménages modestes et périurbains les plus touchés par les ZFE, mais il alourdit la facture publique: le rapport Pisani-Mahfouz (2023) évalue les besoins d’investissement supplémentaires de l’ordre de 60 à 70 milliards d’euros par an. Une fiscalité carbone prudente rend la transition plus supportable, au risque de la ralentir."
+    },
+    "heritage": {
+      "position": "Le PS veut augmenter les droits de succession sur les gros héritages, notamment pour financer une baisse de la CSG. Il entend préserver les transmissions modestes.",
+      "analysis": "Les droits de succession combinent un abattement de 100 000 euros par enfant et un taux marginal pouvant atteindre 45 % en ligne directe, si bien qu’une minorité de successions seulement donne lieu à des droits. Les dispositifs d’optimisation (assurance-vie, démembrement, pactes Dutreil) abaissent le taux effectif des plus grands patrimoines, ce qui limite l’effet d’une simple hausse des taux. Une réforme progressive réduit le risque d’exil fiscal et de blocage de la transmission d’entreprises familiales, mais son rendement redistributif immédiat reste modeste."
+    },
+    "securite": {
+      "position": "Le PS associe police de proximité, prévention éducative et sociale, moyens pour la justice et lutte contre les violences, notamment sexistes.",
+      "analysis": "L’efficacité de la police de proximité reste débattue: l’expérience de 1998-2002 n’a pas fait l’objet d’une évaluation consensuelle, et les travaux du CESDIP soulignent la difficulté d’isoler l’effet de la présence policière. Les enquêtes de victimation de l’Insee et du SSMSI mesurent davantage de violences intrafamiliales que les plaintes, ce qui montre que la lutte contre les violences sexistes dépend aussi de la capacité de la justice à traiter les dossiers. La prévention éducative produit surtout des effets à long terme, peu visibles dans un horizon électoral."
+    },
+    "geopolitique": {
+      "position": "Le PS défend le multilatéralisme, une Europe sociale et écologique et la coopération internationale sur le climat.",
+      "analysis": "Le multilatéralisme offre un cadre de règles, mais son efficacité est limitée quand le Conseil de sécurité est paralysé, comme face à l’Ukraine ou à Gaza, et quand de grandes puissances s’en désengagent. Les engagements des COP climat ne sont pas contraignants et dépendent de rapports de force économiques. La capacité de l’Union européenne à parler d’une voix reste freinée par la règle de l’unanimité en politique étrangère."
+    },
+    "immigration": {
+      "position": "Le PS veut un accueil régulé, avec des voies légales d’immigration, un effort d’intégration et une coopération européenne. Il refuse à la fois l’ouverture sans règle et la fermeture totale.",
+      "analysis": "L’exécution des obligations de quitter le territoire reste faible, car elle dépend des laissez-passer consulaires délivrés par les pays d’origine, d’où l’importance d’une coopération européenne et diplomatique. Les délais d’instruction à l’Ofpra et à la CNDA conditionnent à la fois la protection des demandeurs et la crédibilité du système. Les travaux de l’OCDE soulignent que l’intégration par la langue et l’emploi est déterminante pour les finances publiques et la cohésion. Ce compromis est critiqué à la fois comme trop souple et comme insuffisamment ouvert."
+    },
+    "laicite": {
+      "position": "Le PS défend la laïcité républicaine et l’école publique. Il veut combattre les séparatismes sans stigmatiser les croyants.",
+      "analysis": "La loi de 1905 garantit la liberté de conscience et la neutralité de l’État, mais les débats portent sur le périmètre des restrictions, comme les lois de 2004, de 2010 et de 2021. Les outils contre les séparatismes, tels que la dissolution d’associations ou le contrôle des financements, exposent à des contentieux et, selon la CNCDH, à un risque de stigmatisation. L’équilibre entre fermeté et cohésion est difficile à mesurer, même si les signalements à l’école recensés par le ministère de l’Éducation nationale donnent un indicateur partiel."
+    },
+    "institutions": {
+      "position": "Le PS propose des réformes du Parlement et une part de proportionnelle. Il écarte une rupture constituante.",
+      "analysis": "Une proportionnelle partielle améliore la représentativité, mais elle peut aussi multiplier les groupes politiques dans une Assemblée déjà fragmentée en trois blocs depuis 2022 et 2024. Ses effets dépendent du dosage retenu (part de sièges, taille des circonscriptions). Elle ne modifie pas à elle seule le présidentialisme ni l’usage de l’article 49.3, et la défiance mesurée par le baromètre du Cevipof peut ne pas reculer."
+    },
+    "europe": {
+      "position": "Le PS veut ancrer la France dans l’Union européenne et construire une Europe sociale et verte. Il défend un fédéralisme prudent.",
+      "analysis": "Les compétences sociales restent largement nationales et la fiscalité exige l’unanimité, si bien que les avancées récentes, comme la directive sur les salaires minimaux de 2022, sont modestes. L’emprunt commun de NextGenerationEU a créé un précédent, mais les règles budgétaires réformées en 2024 limitent encore les marges d’investissement national. Un fédéralisme prudent suppose des transferts de souveraineté limités, ce qui réduit l’ambition mais facilite l’obtention d’un compromis à vingt-sept."
+    },
+    "logement": {
+      "position": "Le PS veut construire plus de logements sociaux, encadrer les loyers de façon ciblée et aider la rénovation énergétique.",
+      "analysis": "Près de 2,7 millions de ménages attendent un logement social et la construction a nettement reculé depuis 2022, ce qui rend le rattrapage coûteux et lent. Les évaluations de l’encadrement des loyers, à Paris ou à Lille, indiquent une modération des loyers dans le parc concerné, mais il ne crée pas d’offre nouvelle. Plusieurs millions de logements sont classés F ou G au diagnostic de performance énergétique, et leur rénovation se heurte au coût, à la disponibilité des artisans et au foncier."
+    },
+    "defense": {
+      "position": "Le PS reste attaché à l’OTAN et à l’Union européenne, et soutient un effort de défense européen.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit une remontée nette des crédits sur plusieurs années, et toute hausse supplémentaire doit être financée par la dette, l’impôt ou des économies ailleurs. La coopération européenne vise à réduire la fragmentation des équipements, mais elle se heurte aux intérêts industriels nationaux. La France reste dépendante de ses alliés, notamment américains, pour certaines capacités de renseignement et de soutien, tandis que la dissuasion nucléaire demeure strictement nationale."
+    },
+    "outre_mer": {
+      "position": "Le PS promet une continuité républicaine dans les outre-mer et un rattrapage social.",
+      "analysis": "Les écarts avec l’Hexagone sont documentés par l’Insee: prix alimentaires supérieurs de l’ordre de 30 à 40 % dans plusieurs territoires, chômage plus élevé et, à Mayotte, une majorité de la population sous le seuil de pauvreté national. Le rattrapage suppose des investissements en eau, en logement et en santé, mais la Cour des comptes a relevé des difficultés d’ingénierie locale et de consommation des crédits. Les situations très différentes entre territoires limitent l’efficacité de dispositifs uniformes."
+    },
+    "justice_penale": {
+      "position": "Le PS veut donner plus de moyens à la justice, développer la prévention et rester ferme face aux violences.",
+      "analysis": "Le principal goulot d’étranglement reste le délai de traitement, lié au nombre de magistrats et de greffiers, plus faible en France que dans la moyenne européenne selon la CEPEJ. La surpopulation carcérale, avec des établissements très au-dessus de leur capacité, limite la fermeté effective et les possibilités de réinsertion. Les travaux de l’administration pénitentiaire suggèrent une moindre récidive après une peine aménagée qu’après une sortie sans accompagnement, ce qui plaide pour associer sanction et suivi."
+    },
+    "discriminations": {
+      "position": "Le PS veut renforcer les outils existants pour l’égalité entre femmes et hommes, contre les discriminations et contre le harcèlement, sans changement institutionnel.",
+      "analysis": "L’index d’égalité professionnelle de 2019 a accru la transparence, mais ses notes élevées et sa méthode partielle sont critiquées, alors que l’écart de salaire entre femmes et hommes reste d’environ 14 % à temps de travail équivalent (Insee). Les tests de discrimination (Dares, Défenseur des droits) montrent des inégalités persistantes à l’embauche et dans le logement, mais le contentieux reste rare, car la preuve est difficile à apporter. L’efficacité dépendra donc des moyens des contrôles et des sanctions plus que de la création de nouveaux textes."
+    },
+    "coherence_budgetaire": {
+      "position": "Le PS prévoit un financement progressif de ses mesures, sans bouleversement brutal, avec une vigilance sur la dette.",
+      "analysis": "Avec une dette supérieure à 110 % du PIB, un déficit supérieur à 5 % et une procédure européenne de déficit excessif, chaque engagement nouveau, de la baisse de CSG à la défense en passant par le climat, doit être financé. Les recettes annoncées, comme les successions ou la contribution sur l’IA, ont un rendement incertain tant qu’elles ne sont pas chiffrées par des organismes indépendants (Cour des comptes, OFCE, IPP). La crédibilité se jouera aussi sur le coût de la dette, qui dépend de la confiance des marchés dans le calendrier."
+    },
+    "emploi_macro": {
+      "position": "Le PS mise sur la croissance, la formation et la transition écologique pour soutenir l’emploi.",
+      "analysis": "Le chômage est proche de ses plus bas niveaux depuis des décennies selon l’Insee, mais l’emploi reste sensible à la conjoncture et la productivité progresse peu. Les évaluations de la Dares sur la formation des demandeurs d’emploi montrent des effets réels mais modérés, surtout pour les moins qualifiés. La transition écologique crée et détruit des emplois selon les secteurs, avec un solde net jugé modeste par plusieurs études, et les difficultés de recrutement persistent dans certains métiers."
+    }
+  },
+  "ecologistes": {
+    "indexation_salaires": {
+      "position": "Les Écologistes veulent indexer le point d’indice de la fonction publique sur l’inflation. Ils n’annoncent pas d’indexation automatique des salaires du privé.",
+      "analysis": "Le gel du point d’indice entre 2010 et 2016, puis des hausses inférieures à l’inflation, ont réduit le pouvoir d’achat des agents publics. Chaque point d’indice coûte environ 2 milliards d’euros par an à l’ensemble des employeurs publics (État, collectivités, hôpitaux). Dans le privé, les salaires restent déterminés par la négociation et le SMIC, ce qui creuse une dualité de protection entre public et privé, avec un possible effet d’entraînement des hausses publiques sur les rémunérations proches du minimum."
+    },
+    "indexation_pensions": {
+      "position": "Les Écologistes veulent maintenir, voire renforcer, l’indexation des pensions. Ils la combinent avec un âge de départ à 62 ans et des critères de pénibilité.",
+      "analysis": "La réforme de 2023 devait rapporter environ 17 milliards d’euros par an en 2030 selon le gouvernement, si bien que revenir sur ses effets exige des recettes de remplacement, que le parti cherche dans la fiscalité patrimoniale et la CSG. Le COR montre que le niveau de vie moyen des retraités est aujourd’hui proche de celui des actifs, ce qui nourrit le débat sur la place des pensions dans l’effort de redressement. Le rendement des recettes proposées reste incertain."
+    },
+    "ecart_salaires": {
+      "position": "Les Écologistes veulent limiter à 1 pour 20 l’écart entre la rémunération des dirigeants et le salaire médian de l’entreprise.",
+      "analysis": "Se référer au salaire médian est plus exigeant qu’un ratio à la moyenne, et les ratios publiés par les grandes sociétés cotées dépassent souvent nettement ce seuil. Les mécanismes de contournement possibles sont l’externalisation des postes les moins bien payés, le recours à des formes de rémunération différée et la localisation des dirigeants dans d’autres entités du groupe. Un plafond légal soulève aussi des questions de constitutionnalité et son effet sur les bas salaires n’est pas démontré."
+    },
+    "duree_travail": {
+      "position": "Les Écologistes proposent 32 heures hebdomadaires sans perte de salaire dans les métiers pénibles ou de nuit. Ils ajoutent un congé climatique de cinq jours par an.",
+      "analysis": "Le travail de nuit est classé probablement cancérogène par le CIRC depuis 2019, ce qui fonde une réduction ciblée du temps de travail, mais les embauches compensatoires sont difficiles dans les secteurs en tension comme l’hôpital. La définition d’un métier pénible créerait des effets de seuil et des contentieux entre branches. Le congé climatique n’a pas d’équivalent établi à l’étranger, et son coût pour les employeurs, en particulier les petites entreprises, dépendrait de son financement."
+    },
+    "fiscalite": {
+      "position": "Les Écologistes veulent une fiscalité plus progressive et plus verte : une taxe annuelle sur les très grands patrimoines, un ISF réorienté vers la transition, un impôt sur le revenu allégé en bas de l’échelle et plus élevé en haut, ainsi qu’une TVA différenciée selon l’impact écologique.",
+      "analysis": "Les promoteurs de la taxe Zucman estiment son rendement entre 15 et 25 milliards d’euros par an, mais ses critiques pointent l’évaluation des actifs non cotés, le risque d’exil fiscal et sa solidité constitutionnelle. Une CSG progressive suppose de l’asseoir sur le revenu individuel ou sur le foyer, ce qui complexifie sa gestion. Sans compensation, une fiscalité verte pèse plus lourd sur les ménages modestes et périurbains, comme l’ont montré les travaux de l’IPP et de l’OFCE sur la taxe carbone."
+    },
+    "financement": {
+      "position": "Les Écologistes veulent financer leur programme par une taxation des très hauts patrimoines et des grandes entreprises, une CSG progressive, la réduction des niches fiscales et une fiscalité écologique.",
+      "analysis": "Le rendement d’une taxation des très hauts patrimoines dépend de la mobilité du capital et de la coopération internationale (EU Tax Observatory, travaux Zucman). Les niches fiscales offrent des recettes plus immédiates, mais chaque suppression crée des perdants sectoriels. Une fiscalité écologique ne redistribue que si les recettes sont clairement recyclées vers les ménages contraints : sinon le signal-prix pèse d’abord sur eux."
+    },
+    "penibilite": {
+      "position": "Les Écologistes veulent rétablir les critères de pénibilité et permettre un départ anticipé, avec un objectif de 60 ans pour les carrières précoces et pénibles.",
+      "analysis": "L’enquête Sumer de la Dares montre une exposition aux contraintes physiques très concentrée chez les ouvriers, mais le retrait de quatre critères en 2017 illustre la difficulté de mesurer l’exposition. Avec un taux d’emploi des 60-64 ans encore inférieur à 40 %, un départ anticipé élargi réduirait l’activité des seniors, ce qui pèserait sur le financement des régimes. La question de l’équité entre professions dépendra de la fiabilité des critères médicaux et professionnels retenus."
+    },
+    "services_publics": {
+      "position": "Les Écologistes veulent renforcer l’école et la santé, relever les APL de 10 %, ouvrir le RSA dès 18 ans à 50 % du SMIC et augmenter l’AAH de 250 euros.",
+      "analysis": "Les travaux sur les aides au logement montrent qu’une part des APL est captée par les loyers, ce qui limite l’effet d’une revalorisation en l’absence d’encadrement. Étendre le RSA aux moins de 25 ans réduirait la pauvreté des jeunes, que les minima sociaux ne couvrent pas aujourd’hui, mais soulève la question du risque de désincitation à l’emploi, que les évaluations de la Drees et de la Dares ne tranchent pas. Ces transferts améliorent vite les revenus, sans remplacer l’investissement dans les services eux-mêmes, et ils s’ajoutent aux dépenses déjà élevées."
+    },
+    "sante": {
+      "position": "Les Écologistes veulent rééquilibrer le financement de la Sécurité sociale par une CSG progressive. Ils ne prévoient pas de privatisation des soins de base.",
+      "analysis": "Une CSG progressive rendrait le financement plus redistributif, mais l’enjeu de la dépense de santé dépasse son mode de financement: les déserts médicaux et les délais d’accès touchent d’abord les territoires fragiles. La prévention, cœur de la doctrine écologiste, représente une part faible de la dépense courante de santé (Drees), et ses bénéfices, liés à la pollution, à l’alimentation et aux conditions de travail, ne se mesurent que sur de longues périodes. Le gain sanitaire est donc réel mais peu visible dans un horizon de mandat."
+    },
+    "mobilite": {
+      "position": "Les Écologistes veulent faire de l’école et de la transition écologique des leviers de promotion sociale, avec une sécurité sociale professionnelle pour faciliter les reconversions.",
+      "analysis": "Une sécurité sociale professionnelle maintiendrait des droits (revenu, formation) entre deux emplois, dans une logique proche de la flexisécurité, mais elle suppose un financement important en complément du compte personnel de formation et de l’assurance chômage. Les évaluations de la Dares indiquent que la formation des demandeurs d’emploi améliore le retour à l’emploi surtout à moyen terme. Côté école, les inégalités sociales de résultats mesurées par la DEPP et PISA demandent des moyens ciblés sur les territoires défavorisés plutôt que sur les métropoles aisées."
+    },
+    "ecologie": {
+      "position": "Les Écologistes font de l’écologie la priorité, avec des normes plus strictes, un Green Deal renforcé, la rénovation thermique et le développement de l’agriculture biologique.",
+      "analysis": "Selon le Haut conseil pour le climat, la baisse des émissions doit encore s’accélérer pour atteindre les objectifs de 2030, et les normes contraignantes donnent plus de visibilité aux acteurs économiques que le seul prix du carbone. Les rénovations d’ampleur restent très en deçà du rythme nécessaire, et la filière biologique connaît des difficultés de débouchés depuis 2022 malgré l’objectif de hausse des surfaces. La contestation agricole de 2024 montre que l’acceptabilité des normes dépend de leur accompagnement financier."
+    },
+    "heritage": {
+      "position": "Les Écologistes veulent ajouter deux tranches au barème des droits de succession et faire davantage contribuer les hauts patrimoines, via un ISF vert et la taxe Zucman.",
+      "analysis": "L’héritage joue un rôle croissant dans la concentration du patrimoine en France, ce qui fonde l’argument d’équité, mais il pèse sur une minorité de successions. L’efficacité des nouvelles tranches dépend du traitement des dispositifs qui réduisent la base taxable (assurance-vie, pactes Dutreil, donations). La transmission d’entreprises familiales pose un dilemme entre redistribution et maintien de l’emploi local, tandis que l’exil fiscal limite le rendement à défaut de coopération internationale."
+    },
+    "securite": {
+      "position": "Les Écologistes élargissent la notion de sécurité au climat, à la santé et à l’alimentation, tout en mettant l’accent sur la prévention et la justice de proximité pour le quotidien.",
+      "analysis": "Cette approche s’inspire du concept de sécurité humaine formulé par le PNUD en 1994 et permet de traiter les causes de long terme de la vulnérabilité. En revanche, les enquêtes de victimation de l’Insee et du SSMSI montrent une demande persistante de protection face aux cambriolages, aux violences et aux trafics, auxquels une politique de prévention répond lentement. Les évaluations de la justice restaurative en France sont encore limitées, avec des effets positifs sur la satisfaction des victimes mais peu de preuves sur la récidive."
+    },
+    "geopolitique": {
+      "position": "Les Écologistes défendent une diplomatie du climat, une Europe verte et une sécurité humaine plutôt que le surarmement.",
+      "analysis": "Le lien entre dérèglement climatique et conflits, par les ressources et les migrations, est documenté par le GIEC, mais le retour de la guerre conventionnelle en Europe renforce le poids de la dissuasion dans les politiques de sécurité. Les accords des COP restent non contraignants, et l’influence diplomatique dépend de leviers concrets comme le mécanisme d’ajustement carbone aux frontières. Une posture de moindre armement se heurte aux attentes des alliés, notamment à l’Est de l’Europe."
+    },
+    "immigration": {
+      "position": "Les Écologistes défendent l’accueil, le sauvetage en mer, des voies légales d’immigration et une politique européenne solidaire.",
+      "analysis": "La capacité d’accueil est contrainte par la saturation des hébergements pour demandeurs d’asile et par les délais d’instruction. L’expérience des quotas de répartition européens de 2015 montre que la solidarité entre États reste difficile à obtenir, malgré le pacte asile-migration de 2024. Les études sur l’impact budgétaire net de l’immigration (OCDE, France Stratégie) concluent à un effet globalement modeste, qui varie selon l’âge et l’emploi des arrivants, tandis que celles sur un éventuel effet d’appel d’air du sauvetage en mer donnent des résultats contestés."
+    },
+    "laicite": {
+      "position": "Les Écologistes défendent une laïcité inclusive, associée à la lutte contre les discriminations.",
+      "analysis": "Cette lecture s’appuie sur la liberté de conscience de la loi de 1905 et sur les analyses de la CNCDH, mais elle remet en cause l’extension des restrictions, comme celles de 2004, de 2010 et de 2021. Ses partisans soutiennent que certaines interdictions touchent surtout les femmes musulmanes, tandis que ses critiques y voient un affaiblissement de la neutralité de l’espace public. L’enquête Trajectoires et origines de l’Ined et de l’Insee documente des expériences de discrimination liées à la religion, mais l’arbitrage reste politique."
+    },
+    "institutions": {
+      "position": "Les Écologistes proposent la proportionnelle, plus de démocratie participative et, le cas échéant, une VIe République.",
+      "analysis": "La proportionnelle rendrait l’Assemblée plus représentative, mais elle suppose une culture de coalition et peut compliquer la formation d’un gouvernement stable, comme on l’observe dans d’autres pays européens. L’exemple de la Convention citoyenne pour le climat de 2019, dont une partie des propositions n’a pas été reprise, montre que la participation citoyenne ne produit pas d’effet sans lien contraignant avec la décision. Un changement de République exige un processus constituant long et une majorité solide, au risque d’une période d’instabilité."
+    },
+    "europe": {
+      "position": "Les Écologistes veulent une Union européenne plus intégrée, plus écologique et plus sociale.",
+      "analysis": "L’unanimité requise en matière fiscale et sociale limite les avancées, et le budget de l’Union, de l’ordre de 1 % du revenu national brut, reste modeste face aux besoins d’investissement. Le Green Deal a connu un reflux avec l’assouplissement de plusieurs textes en 2024 et les débats sur le calendrier d’interdiction des moteurs thermiques. L’extension du marché carbone aux transports et au chauffage, prévue avec un fonds social pour le climat, illustre l’arbitrage entre ambition climatique et acceptabilité."
+    },
+    "logement": {
+      "position": "Les Écologistes proposent une rénovation thermique massive, une densification douce et un encadrement des loyers.",
+      "analysis": "Une rénovation globale coûte souvent plusieurs dizaines de milliers d’euros par logement, avec un reste à charge élevé pour les propriétaires modestes si les aides sont mal calibrées (ADEME, Cour des comptes sur MaPrimeRénov’). L’encadrement des loyers peut freiner les hausses immédiates en zone tendue, au risque de réduire l’offre locative privée si les plafonds sont trop bas. La densification « douce » n’augmente le parc que si le foncier et les permis suivent réellement."
+    },
+    "defense": {
+      "position": "Les Écologistes veulent une Europe de la défense, une sobriété stratégique et la non-prolifération nucléaire.",
+      "analysis": "Une défense européenne plus intégrée pourrait réduire les duplications industrielles, mais elle implique des choix de souveraineté nationale et des budgets durables. La « sobriété stratégique » n’a d’effet que si l’on précise quelles missions sont abandonnées. Sans cela, le discours reste compatible avec une remontée des crédits déjà engagée par la loi de programmation militaire."
+    },
+    "outre_mer": {
+      "position": "Les Écologistes veulent protéger la biodiversité ultramarine, garantir l’égalité réelle et adapter les territoires au changement climatique.",
+      "analysis": "Les outre-mer abritent l’essentiel de la biodiversité française selon l’Office français de la biodiversité, et ils sont exposés aux cyclones, à la montée des eaux et à des pollutions durables comme le chlordécone. L’égalité réelle, déjà inscrite dans une loi de 2017, se heurte à des écarts persistants de prix, d’emploi et d’accès à l’eau. La protection des milieux peut entrer en tension avec le développement économique, comme le montre le cas du nickel en Nouvelle-Calédonie."
+    },
+    "justice_penale": {
+      "position": "Les Écologistes veulent une justice restaurative, de la prévention et la prison en dernier recours.",
+      "analysis": "La surpopulation carcérale, avec une densité d’occupation supérieure à 120 % dans plusieurs établissements, justifie le recours à des alternatives, et les sorties aménagées sont associées à moins de récidive que les sorties sans accompagnement. Ces peines alternatives demandent toutefois des juges d’application des peines et des conseillers d’insertion et de probation en nombre suffisant, ce qui n’est pas le cas aujourd’hui. L’acceptabilité face aux faits les plus graves, qui touchent aux attentes des victimes, constitue la principale limite politique de cette approche."
+    },
+    "discriminations": {
+      "position": "Les Écologistes veulent lutter contre les discriminations liées au genre, à l’origine, à l’orientation sexuelle et au handicap, en lien avec la justice sociale et écologique.",
+      "analysis": "Les tests de discrimination, les baromètres du Défenseur des droits et l’enquête Trajectoires et origines de l’Ined et de l’Insee documentent des inégalités persistantes à l’embauche et dans le logement. Le droit existe déjà, mais la preuve est difficile à apporter et dépend des moyens du Défenseur des droits et de l’inspection du travail. L’interdiction des statistiques ethniques limite la mesure, et cette approche, plus attentive aux discriminations systémiques, s’oppose à une lecture républicaine universaliste."
+    },
+    "coherence_budgetaire": {
+      "position": "Les Écologistes comptent sur la taxe Zucman, la réduction des niches fiscales et une fiscalité carbone compensée pour financer leur programme.",
+      "analysis": "Avec une dette supérieure à 110 % du PIB et un déficit supérieur à 5 %, la crédibilité repose sur le rendement de la taxe Zucman, dont les estimations sont contestées, et sur la capacité à supprimer des niches utiles à de nombreux ménages. Les dépenses annoncées (APL, RSA jeune, AAH, 32 heures dans les métiers pénibles, rénovation) s’ajoutent à un besoin d’investissement climatique élevé, tandis que la compensation de la fiscalité carbone réduit ses recettes nettes. Seul un chiffrage indépendant complet (IPP, OFCE, Cour des comptes) permettrait de trancher."
+    },
+    "emploi_macro": {
+      "position": "Les Écologistes misent sur les emplois verts, la bifurcation écologique et la formation pour soutenir l’emploi.",
+      "analysis": "Les études disponibles, comme celles de France Stratégie ou de l’Ademe, prévoient des créations d’emplois nettes plutôt modestes dans la transition, avec des destructions concentrées dans certains secteurs comme l’automobile thermique ou les énergies fossiles. La réussite dépend de reconversions localisées et de formations aux métiers de la rénovation et de l’énergie, déjà en pénurie de main-d’œuvre. L’effet global sur l’emploi dépendra aussi de la conjoncture et du financement des investissements, car la productivité du travail progresse peu."
+    }
+  },
+  "ensemble": {
+    "indexation_salaires": {
+      "position": "Le programme ne prévoit pas d’indexation automatique des salaires sur l’inflation. Les salaires continueraient d’être fixés par la négociation et la productivité.",
+      "analysis": "Seul le SMIC est aujourd’hui revalorisé automatiquement avec les prix, et ce mécanisme resterait le seul filet légal. Cette souplesse limite le risque de boucle prix-salaires, mais l’Insee a montré en 2022-2023 que les salaires hors SMIC ont suivi l’inflation avec retard, surtout dans les petites entreprises et les branches peu syndiquées. Le résultat dépend donc de la vigueur des négociations de branche.",
+      "forYou": "Votre salaire dépendrait surtout de la négociation et de la productivité, pas d’un index légal."
+    },
+    "indexation_pensions": {
+      "position": "Les pensions resteraient en principe indexées sur les prix, avec des arbitrages budgétaires possibles. Un pilier de capitalisation viendrait compléter la répartition.",
+      "analysis": "Une indexation sur les prix protège le pouvoir d’achat des retraités mais le fait décrocher de la croissance des salaires, un écart que le COR met en avant dans ses projections de niveau de vie relatif. La capitalisation diversifie le risque démographique, mais elle expose à la volatilité des marchés et aux frais de gestion, et elle reproduit à la retraite les inégalités d’épargne. Son effet sur les comptes publics n’apparaîtrait qu’après plusieurs décennies.",
+      "forYou": "Une part croissante de votre future retraite pourrait ne plus suivre les règles de la répartition."
+    },
+    "ecart_salaires": {
+      "position": "Aucun plafond n’est annoncé sur l’écart entre la rémunération la plus haute et la plus basse d’une entreprise.",
+      "analysis": "Sans encadrement, les écarts restent fixés par le marché et la gouvernance des entreprises. Les travaux de l’OCDE sur la rémunération des dirigeants jugent le lien avec la performance réelle discutable au-delà d’un certain niveau, et les écarts élevés pèsent sur la perception d’équité au travail. À l’inverse, un plafond légal est difficile à appliquer avec des entreprises mobiles et des formes de rémunération variées."
+    },
+    "duree_travail": {
+      "position": "La durée légale de 35 heures est conservée, mais le plafond d’heures supplémentaires serait supprimé. Une semaine en quatre jours serait possible à volume horaire constant.",
+      "analysis": "Libérer les heures supplémentaires augmente la marge de manœuvre des entreprises et peut accroître le temps travaillé effectif. Les évaluations de la défiscalisation de 2007 (Insee, OFCE) ont toutefois relevé des effets d’aubaine et un impact limité sur l’emploi total. Concentrer les heures sur quatre jours améliore la conciliation vie professionnelle et personnelle, mais allonge les journées dans des métiers déjà éprouvants.",
+      "forYou": "Vous ne travaillez pas moins au total : plus d’heures supplémentaires ou le même volume sur quatre jours."
+    },
+    "fiscalite": {
+      "position": "La ligne est celle d’une relative stabilité fiscale, complétée par des outils d’épargne comme la capitalisation dès la naissance.",
+      "analysis": "La stabilité apporte de la visibilité aux investisseurs et aux ménages, mais elle limite la redistribution par l’impôt progressif, alors que l’Insee montre que les prélèvements et prestations réduisent déjà fortement les inégalités. L’épargne dès la naissance profite d’abord aux familles qui peuvent l’abonder, sauf si l’État finance un socle universel. Avec un déficit proche de 6 % du PIB, la marge pour baisser les impôts reste étroite selon la Cour des comptes.",
+      "forYou": "Peu de redistribution nouvelle par l’impôt sur le revenu, avec l’accent mis sur l’épargne individuelle."
+    },
+    "financement": {
+      "position": "Le financement reposerait sur des carrières plus longues, un pilier de capitalisation (par exemple 1 000 € à la naissance) et la maîtrise des dépenses. Le programme écarte une Sécurité sociale remboursant tout à 100 %.",
+      "analysis": "Allonger la durée de cotisation augmente l’offre de travail et améliore le ratio entre cotisants et retraités. Mais l’effort pèse surtout sur les carrières longues, discontinues ou pénibles, où l’espérance de vie en bonne santé est plus courte. La capitalisation diversifie les risques tout en introduisant les aléas de marché et des frais, et elle ne finance rien à court terme puisque les retraites actuelles restent payées par les cotisations. Le COR et l’OFCE rappellent que sans gains de productivité, aucun de ces leviers ne suffit seul.",
+      "forYou": "Une partie de votre retraite future reposerait davantage sur des comptes individuels et les marchés."
+    },
+    "penibilite": {
+      "position": "Sans âge légal unique, la pénibilité serait prise en compte par les règles de cotisation, de décote et de surcote plutôt que par un âge de départ spécifique.",
+      "analysis": "Cette approche est cohérente avec une retraite à la carte, mais elle suppose que les travailleurs usés aient suffisamment de trimestres pour partir sans décote. Or les ouvriers vivent en moyenne plusieurs années de moins que les cadres et passent moins d’années en bonne santé après 60 ans (Insee, Drees). Sans dispositif de reconnaissance de l’usure ou d’invalidité élargi, une décote s’applique à ceux qui ont le plus besoin de partir tôt.",
+      "forYou": "Un métier pénible n’ouvrirait pas automatiquement un départ plus précoce, avec le risque d’une pension réduite."
+    },
+    "services_publics": {
+      "position": "Le programme met l’accent sur la modernisation et l’efficacité des services publics, avec une place pour des dispositifs privés complémentaires comme la capitalisation.",
+      "analysis": "La numérisation et la réorganisation peuvent améliorer la qualité du service rendu à moyens constants, mais la Cour des comptes note que les gains d’efficacité restent difficiles à chiffrer. Le recours à des outils privés complémentaires élargit les choix pour ceux qui ont les moyens d’épargner, et fait peser un risque de service à deux vitesses sur les autres. Les territoires ruraux et les quartiers prioritaires sont les plus sensibles à ce type de bascule.",
+      "forYou": "Vous pourriez recourir davantage à des outils privés pour compléter votre retraite et votre couverture."
+    },
+    "sante": {
+      "position": "Le socle de la Sécurité sociale est maintenu, sans promesse d’un remboursement à 100 % de tous les soins.",
+      "analysis": "En France, l’assurance maladie obligatoire couvre la majeure partie des soins, et les complémentaires le reste. Sans extension du panier remboursé, le reste à charge continue de peser surtout sur les bas revenus et les affections chroniques (Drees, Irdes). Moderniser l’offre (déserts médicaux, délais) change davantage le vécu des patients qu’un simple maintien déclaratif du socle.",
+      "forYou": "Le reste à charge sur les soins courants resterait proche du niveau actuel, avec une hausse possible si franchises ou complémentaires augmentent."
+    },
+    "mobilite": {
+      "position": "L’ascension sociale est pensée par le mérite, l’épargne de long terme et la capitalisation dès la naissance, plutôt que par un grand plan éducatif ou culturel redistributif.",
+      "analysis": "L’OCDE estime qu’il faut en France environ six générations pour qu’une famille modeste atteigne le revenu moyen, un rythme plus lent que dans les pays nordiques. Un capital de départ peut aider à financer des études ou un projet, mais son impact reste limité s’il ne s’accompagne pas d’un investissement dans l’école, notamment dans les premières années et les établissements défavorisés. Les enquêtes PISA montrent que le poids de l’origine sociale sur les résultats scolaires est en France supérieur à la moyenne de l’OCDE.",
+      "forYou": "L’ascension sociale passerait davantage par un capital individuel que par un nouveau plan école ou culture."
+    },
+    "ecologie": {
+      "position": "L’écologie est fondée sur la technologie : relance du nucléaire avec de nouveaux réacteurs, innovation industrielle et adaptation de certaines normes européennes jugées trop rigides.",
+      "analysis": "Les scénarios de RTE montrent que décarboner l’économie suppose à la fois plus d’électricité bas carbone et une forte baisse de la consommation d’énergies fossiles, ce que le nucléaire seul ne garantit pas. Les nouveaux réacteurs n’arriveraient pas avant la seconde moitié des années 2030, et les budgets carbone de la stratégie nationale bas-carbone exigent des réductions bien plus rapides dans les transports et le bâtiment. Alléger les normes peut accélérer certains projets, mais peut aussi affaiblir des objectifs que l’Union européenne a fixés pour 2030."
+    },
+    "heritage": {
+      "position": "Les droits de succession ne seraient pas augmentés, et les donations aux petits-enfants seraient facilitées par un alignement sur le régime applicable aux enfants.",
+      "analysis": "Les abattements en ligne directe sont déjà élevés et renouvelables périodiquement, ce qui concentre l’impôt sur une minorité de transmissions importantes (rapports IPP / France Stratégie). Aligner davantage les donations aux petits-enfants accélère la transmission anticipée du patrimoine sans toucher beaucoup le haut du spectre. L’effet redistributif est donc limité : le principal enjeu reste la concentration des très hauts héritages.",
+      "forYou": "Favorable à la transmission du vivant si vous avez enfants ou petits-enfants et un patrimoine à donner."
+    },
+    "securite": {
+      "position": "La sécurité reste une politique d’État : moyens pour les forces de l’ordre, lutte antiterroriste et contre la radicalisation, vidéoprotection et sanctions. La prévention sociale joue un rôle plus secondaire.",
+      "analysis": "Ce choix renforce l’efficacité sur le terrorisme et les trafics, à condition que le renseignement, la police judiciaire et la justice suivent le rythme. Il agit moins sur la petite délinquance du quotidien, qui dépend aussi de l’emploi, de l’école et du logement. Les enquêtes de victimation de l’Insee et du ministère de l’Intérieur montrent que le sentiment d’insécurité varie fortement selon les territoires, et une réponse surtout répressive peut accentuer la défiance dans certains quartiers."
+    },
+    "geopolitique": {
+      "position": "La ligne est celle d’une Europe compétitive, de la poursuite des alliances occidentales et d’une souveraineté énergétique fondée sur le nucléaire.",
+      "analysis": "Cette continuité offre de la lisibilité à nos partenaires et protège dans un contexte de guerre en Ukraine, mais elle laisse la France dépendante des choix américains et de la cohésion des Vingt-Sept. Le nucléaire réduit la dépendance au gaz importé, tandis que l’uranium et certaines technologies restent soumis à des approvisionnements étrangers. La marge d’autonomie stratégique européenne reste faible tant que les budgets de défense sont mal coordonnés."
+    },
+    "immigration": {
+      "position": "Le programme prévoit de renforcer le contrôle aux frontières de l’Union, de conditionner l’intégration, d’expulser les déboutés du droit d’asile et de cibler l’immigration de travail.",
+      "analysis": "La Cour des comptes relève que le taux d’exécution des obligations de quitter le territoire reste faible, en raison de la procédure, des délais et du refus de certains pays d’origine de délivrer des laissez-passer consulaires. Le durcissement des conditions d’intégration vise la cohésion, mais les travaux de l’OCDE montrent que l’emploi et l’apprentissage de la langue sont les facteurs les plus déterminants. Les besoins de certains secteurs, comme le bâtiment et la restauration, sont au cœur de l’immigration de travail ciblée."
+    },
+    "laicite": {
+      "position": "La ligne est celle de la loi de 1905, avec la fermeté prévue par la loi de 2021 sur le séparatisme, en particulier à l’école et dans l’organisation des cultes.",
+      "analysis": "Le cadre juridique de la loi de 2021 a élargi le contrôle des associations et des financements cultuels, mais son application dépend des moyens des préfectures et de l’Éducation nationale. Les enquêtes sociologiques, notamment celles de l’Ined et de l’Insee, montrent que les discriminations religieuses sont perçues différemment selon les groupes, ce qui alimente un débat sur le risque de stigmatisation. La laïcité reste largement soutenue dans les sondages, mais son contenu précis divise."
+    },
+    "institutions": {
+      "position": "Le régime présidentiel de la Ve République est conservé avec des aménagements, et le programme écarte l’idée d’une VIe République.",
+      "analysis": "Cette stabilité garantit des institutions éprouvées, mais elle laisse intacts les facteurs de défiance : faible participation, rôle du 49.3, absence de majorité claire à l’Assemblée. Les enquêtes du Cevipof montrent que la confiance dans les institutions politiques reste basse, et les ajustements institutionnels limités répondent peu à ce constat. Le débat porte sur la proportionnelle, les référendums et le non-cumul."
+    },
+    "europe": {
+      "position": "Le programme défend une Europe au cœur du projet français, avec davantage de souveraineté européenne et des règles budgétaires adaptées.",
+      "analysis": "L’appartenance à l’Union protège par le marché commun, l’euro et les outils de relance comme NextGenerationEU, mais elle impose aussi des contraintes : le pacte de stabilité réformé en 2024 fixe des trajectoires de déficit et de dette. Une souveraineté européenne renforcée suppose de s’accorder à vingt-sept sur la défense, l’énergie et le budget commun, ce qui reste difficile. Les États membres divergent sur ces sujets, notamment sur la dette commune."
+    },
+    "logement": {
+      "position": "La priorité est de construire davantage et de densifier, avec des aides ciblées plutôt qu’un encadrement généralisé des loyers.",
+      "analysis": "Les mises en chantier ont nettement reculé depuis 2022 (SDES), sous l’effet de la hausse des taux d’intérêt, du coût de la construction et de la rareté du foncier. Soutenir l’offre peut détendre les marchés, mais seulement avec des effets différés, alors que les besoins se concentrent dans les zones tendues. Les aides ciblées protègent les ménages modestes, mais l’OCDE et la Cour des comptes soulignent que les aides personnelles peuvent nourrir la hausse des loyers quand l’offre est rare."
+    },
+    "defense": {
+      "position": "Le programme prévoit une hausse des budgets de défense, le maintien de l’appartenance à l’OTAN et le soutien à l’industrie de défense.",
+      "analysis": "La loi de programmation militaire en vigueur prévoit déjà une remontée nette des crédits sur plusieurs années. Accélérer encore l’effort suppose des arbitrages avec d’autres dépenses, ainsi qu’une capacité industrielle réelle (munitions, maintenance, recrutement). L’appartenance à l’OTAN mutualise une partie de la dissuasion, au prix d’une dépendance politique et capacitaire dont le degré varie selon les domaines."
+    },
+    "outre_mer": {
+      "position": "Le programme privilégie la continuité, avec une différenciation limitée des politiques selon les territoires.",
+      "analysis": "Les outre-mer cumulent un taux de pauvreté et un chômage nettement plus élevés qu’en métropole, ainsi que des prix alimentaires supérieurs (Insee). Face à ces écarts, une politique de continuité limite les ruptures mais laisse en suspens la vie chère, les infrastructures et la situation de Mayotte ou de la Guyane. Le programme ne précise pas comment ces écarts seraient réduits.",
+      "forYou": "Peu de mesures concrètes pour l’outre-mer, donc un effet matériel neutre pour vous."
+    },
+    "justice_penale": {
+      "position": "La politique pénale mise sur la fermeté, des moyens renforcés pour la police et la justice, et une réponse plus ferme à la récidive.",
+      "analysis": "Un signal de fermeté se heurte surtout aux limites matérielles : surpopulation carcérale et greffes saturées (administration pénitentiaire, CEPEJ). Sans places, sans suivi et sans délais raisonnables, les peines annoncées peinent à être exécutées. Les travaux sur la récidive insistent autant sur l’accompagnement à la sortie que sur la durée de détention.",
+      "forYou": "Votre situation personnelle avec la justice détermine l’effet réel de ces mesures."
+    },
+    "discriminations": {
+      "position": "Le programme défend l’égalité formelle et la lutte contre les discriminations dans le cadre républicain, avec un accent sur l’intégration et l’ordre public.",
+      "analysis": "Les tests de discrimination à l’embauche (Dares, France Stratégie) et les baromètres du Défenseur des droits montrent que l’origine, le lieu de résidence et l’apparence continuent de peser sur l’accès à l’emploi et au logement. Les outils existants sont utiles mais peu mobilisés, car les victimes saisissent rarement la justice. Les écarts de salaires entre femmes et hommes, de l’ordre de 14 % en équivalent temps plein selon l’Insee, ne sont pas traités par une mesure nouvelle.",
+      "forYou": "Peu de mesures nouvelles ciblées, donc un effet estimé neutre pour la plupart des profils."
+    },
+    "coherence_budgetaire": {
+      "position": "Le programme prévoit de maîtriser la dépense et de conduire des réformes structurelles, sans compter sur une cagnotte cachée.",
+      "analysis": "Avec un déficit proche de 6 % du PIB et une dette supérieure à 110 %, la Cour des comptes et le Haut Conseil des finances publiques jugent le redressement nécessaire mais exigeant. Les trajectoires s’appuient sur des hypothèses de croissance qui se révèlent souvent trop optimistes, et chaque réforme structurelle a un coût politique à court terme. La mise en œuvre sera décisive, comme l’ont montré les écarts entre prévisions et résultats ces dernières années."
+    },
+    "emploi_macro": {
+      "position": "Pour l’emploi, le programme mise sur la flexisécurité, la formation et l’attractivité des territoires.",
+      "analysis": "La France reste en deçà de plusieurs voisins sur le taux d’emploi des jeunes et des seniors, et sur le nombre d’heures travaillées par habitant (OCDE, Insee). La flexisécurité fonctionne dans les pays nordiques parce qu’elle associe des allocations généreuses à un accompagnement actif et à des formations de qualité, ce qui suppose des moyens importants. Les écarts de chômage entre territoires et l’inadéquation entre compétences et besoins des entreprises restent les principaux freins."
+    }
+  },
+  "horizons": {
+    "indexation_salaires": {
+      "position": "Il n’y aurait pas d’indexation automatique des salaires sur l’inflation. Le pouvoir d’achat passerait surtout par les heures supplémentaires exonérées et par l’équilibre des finances publiques.",
+      "analysis": "Seul le SMIC suit aujourd’hui automatiquement les prix. Éviter une indexation générale limite le risque de boucle prix-salaires, mais l’Insee a montré en 2022-2023 que les salaires hors SMIC ont réagi avec retard à l’inflation. Pour ceux qui ne peuvent pas ou ne veulent pas faire d’heures supplémentaires, le pouvoir d’achat repose alors sur la négociation, ce qui rend la protection inégale selon les secteurs.",
+      "forYou": "Pas d’index légal : votre pouvoir d’achat passerait surtout par le nombre d’heures travaillées."
+    },
+    "indexation_pensions": {
+      "position": "L’indexation des pensions dépendrait de la règle d’or budgétaire et des objectifs d’économies, tandis que la capitalisation et l’épargne retraite seraient encouragées.",
+      "analysis": "Les pensions sont indexées sur les prix depuis les années 1990, et le COR montre que cette règle protège le pouvoir d’achat des retraités mais les fait décrocher du niveau de vie des actifs à long terme. Subordonner l’indexation aux comptes publics rendrait les pensions variables, alors que leur poids est de l’ordre de 14 % du PIB. Les retraités peuvent compenser par une épargne individuelle, mais les ménages modestes en disposent peu.",
+      "forYou": "Vos pensions publiques pourraient être arbitrées, et l’épargne individuelle deviendrait un complément."
+    },
+    "ecart_salaires": {
+      "position": "Il n’y aurait pas de plafond sur l’écart entre la rémunération la plus haute et la plus basse d’une entreprise.",
+      "analysis": "Les rémunérations des dirigeants resteraient fixées par les conseils d’administration et le marché, avec un argument de compétitivité pour attirer les talents. Les travaux de l’OCDE jugent cependant le lien avec la performance discutable au-delà d’un certain niveau. L’absence de plafond renforce les inégalités de revenu, que la fiscalité limiterait peu avec une ligne de non-hausse d’impôts."
+    },
+    "duree_travail": {
+      "position": "Les 35 heures cesseraient d’être la référence, et les heures travaillées au-delà de 35 heures seraient exonérées d’impôt et de cotisations salariales.",
+      "analysis": "Cette mesure est proche de la défiscalisation des heures supplémentaires de 2007, dont les évaluations de l’Insee et de l’OFCE ont relevé un impact limité sur l’emploi total, des effets d’aubaine et un coût de plusieurs milliards d’euros par an. L’exonération augmente la rémunération nette de ceux qui travaillent plus, mais profite peu aux salariés à temps partiel ou aux métiers où les heures sont contraintes. Elle réduit aussi les recettes de la Sécurité sociale.",
+      "forYou": "Vous seriez incité à travailler davantage, avec un allègement fiscal et social au-delà de 35 heures."
+    },
+    "fiscalite": {
+      "position": "Il n’y aurait aucun nouvel impôt, avec une baisse de 50 milliards d’euros des impôts de production, l’exonération des heures supplémentaires et le doublement temporaire des plafonds de donation.",
+      "analysis": "Les impôts de production sont plus élevés en France que dans la plupart des pays voisins, et leur baisse vise la compétitivité de l’industrie (France Stratégie, Conseil d’analyse économique). Un tel allègement coûte cher dans un contexte de déficit élevé et ne se finance que par des économies équivalentes ou une croissance supplémentaire incertaine. La règle d’absence de nouvel impôt interdit aussi de compenser les baisses par des recettes ailleurs.",
+      "forYou": "Peu de redistribution directe pour les bas salaires, avec un gain surtout si vous faites des heures supplémentaires."
+    },
+    "financement": {
+      "position": "Le programme prévoit environ 150 milliards d’euros d’économies, dont une moitié sur la dépense sociale, une règle d’or budgétaire soumise à référendum, et un recours accru à la capitalisation et à l’épargne retraite.",
+      "analysis": "Un tel effort représente environ cinq points de PIB, ce qui est sans précédent dans l’histoire récente, et la Cour des comptes rappelle que les économies annoncées sont rarement réalisées en totalité. Une règle d’or constitutionnelle protège contre les dérapages chroniques, mais elle réduit les marges de manœuvre en récession, ce que le FMI et l’OFCE ont souvent souligné. Couper dans la dépense sociale affecte aussi les stabilisateurs automatiques, qui amortissent les chocs économiques.",
+      "forYou": "Le financement passerait par la compression de la dépense publique et un basculement vers l’épargne privée."
+    },
+    "penibilite": {
+      "position": "Des départs anticipés seraient possibles pour les carrières longues et les métiers pénibles dans une certaine fourchette, mais l’âge de référence serait relevé vers 65 ans.",
+      "analysis": "Les ouvriers vivent en moyenne plusieurs années de moins que les cadres, et moins longtemps en bonne santé (Insee, Drees). Un relèvement à 65 ans avec 45 annuités concerne donc plus durement ceux qui ont commencé tôt et exercé des métiers usants. L’efficacité du dispositif dépendra de la fourchette de départs anticipés retenue et de ses critères d’accès, aujourd’hui peu précisés."
+    },
+    "services_publics": {
+      "position": "Le programme prévoit 250 000 fonctionnaires de moins, la fusion ou la privatisation de certaines agences et une durée d’indemnisation du chômage limitée à 12 mois pour les moins de 50 ans.",
+      "analysis": "Les agents publics sont près de 5,7 millions selon l’Insee, et supprimer 250 000 postes suppose de choisir entre des départs à la retraite non remplacés, des transferts de missions et des abandons de service. Les économies sont réelles à court terme, mais la Cour des comptes et la Drees rappellent que les effets sur l’école, l’hôpital et la sécurité peuvent apparaître plus tard. Raccourcir les droits au chômage incite à reprendre un emploi, mais cela peut aussi accroître la précarité des chômeurs de longue durée.",
+      "forYou": "Les ménages qui dépendent des services publics et des prestations seraient les plus exposés."
+    },
+    "sante": {
+      "position": "Les économies sur la dépense sociale pèseraient sur la santé, avec une pression probable sur le reste à charge et sur l’offre publique.",
+      "analysis": "La Sécurité sociale finance environ 80 % des soins et les complémentaires une large part du reste (Drees). Réduire cette prise en charge reporte la charge sur les ménages ou sur les assureurs privés, avec un risque de renoncement aux soins chez les revenus modestes. Dans un système en tension, la difficulté vient autant du manque de médecins et des services d’urgence saturés que du niveau de remboursement."
+    },
+    "mobilite": {
+      "position": "L’équilibre budgétaire est prioritaire sur un grand plan redistributif pour l’école et la culture, avec une allocation familiale unique de 350 euros évoquée par ailleurs.",
+      "analysis": "L’OCDE estime qu’il faut environ six générations en France pour qu’une famille modeste atteigne le revenu moyen, et les évaluations PISA montrent un poids marqué de l’origine sociale sur les résultats. Une logique de mérite et de responsabilité individuelle valorise l’effort mais ne corrige pas les écarts de départ liés au lieu de naissance et au capital culturel. L’effet d’une allocation unique dépendrait de son financement et du devenir des aides actuelles.",
+      "forYou": "Peu de moyens nouveaux pour l’école et la culture, avec une allocation familiale unique évoquée."
+    },
+    "ecologie": {
+      "position": "Le programme prévoit une adaptation progressive, la révision de certaines normes et l’innovation, dans un cadre d’austérité budgétaire.",
+      "analysis": "Les travaux de I4CE et de France Stratégie estiment qu’il faut investir plusieurs dizaines de milliards d’euros par an de plus pour tenir les objectifs climatiques, et ces dépenses se heurtent à une trajectoire de réduction du déficit. Assouplir les normes peut diminuer les coûts à court terme, mais repousser l’investissement augmente les dépenses d’adaptation et les dommages futurs. Le risque pèse surtout sur les générations plus jeunes."
+    },
+    "heritage": {
+      "position": "Les plafonds de donation seraient doublés pendant trois ans, pour les enfants comme pour les petits-enfants.",
+      "analysis": "Les abattements en ligne directe sont déjà parmi les plus protecteurs d’Europe pour les transmissions ordinaires. Un doublement temporaire des plafonds de donation accélère surtout les transferts des ménages déjà propriétaires, avec un coût budgétaire immédiat et un effet limité sur les inégalités de patrimoine (IPP). Sans contrepartie sur le haut du spectre, la mesure est clairement pro-transmission plutôt que redistributive.",
+      "forYou": "Très favorable à une transmission rapide de votre vivant si vous avez des descendants et un patrimoine."
+    },
+    "securite": {
+      "position": "La sécurité est abordée de façon pragmatique, par les élus locaux : moyens, autorité et efficacité opérationnelle plutôt que causes sociales profondes.",
+      "analysis": "Donner un rôle central aux maires permet une réponse plus rapide aux problèmes locaux, par exemple avec la police municipale et la vidéoprotection, mais crée des disparités entre communes selon leurs ressources. L’exigence de résultats suppose des indicateurs fiables, comme ceux des enquêtes de victimation de l’Insee. À dix ans, l’école, l’emploi et le logement pèsent toutefois sur la délinquance, et des économies budgétaires peuvent aussi affecter ces domaines."
+    },
+    "geopolitique": {
+      "position": "La ligne est celle d’une Europe de la défense et de l’alliance atlantique, avec un réalisme budgétaire et un climat qui passe après l’équilibre des comptes.",
+      "analysis": "L’atlantisme garantit la protection de l’OTAN mais place la sécurité européenne sous dépendance américaine. Une Europe de la défense crédible demande des dépenses supplémentaires et une meilleure coordination industrielle, ce qui s’accorde mal avec 150 milliards d’euros d’économies. Cette tension entre ambition stratégique et rigueur est le principal point d’incertitude de cette ligne."
+    },
+    "immigration": {
+      "position": "Le programme privilégie le contrôle des flux, l’intégration et une gestion pragmatique par l’exécutif.",
+      "analysis": "La Cour des comptes constate que les obligations de quitter le territoire sont peu exécutées, ce qui limite l’effet d’un simple durcissement des règles. Le contrôle des flux demande des moyens administratifs et des accords avec les pays d’origine, alors que le programme prévoit des économies sur la dépense publique. Selon l’OCDE, l’emploi et la maîtrise de la langue sont les facteurs qui jouent le plus sur l’intégration."
+    },
+    "laicite": {
+      "position": "Le programme défend une fermeté républicaine en matière de laïcité.",
+      "analysis": "La laïcité est inscrite dans la loi de 1905, complétée par la loi de 2021 sur le respect des principes de la République, et l’enjeu porte surtout sur l’application, qui dépend des moyens des préfectures et de l’Éducation nationale. Les enquêtes de l’Insee et de l’Ined sur les discriminations montrent que le risque de stigmatisation est perçu différemment selon les groupes. Le programme apporte peu de précisions sur de nouvelles règles, ce qui suggère une continuité."
+    },
+    "institutions": {
+      "position": "Les institutions restent stables, avec l’inscription d’une règle d’or budgétaire et sans VIe République.",
+      "analysis": "Constitutionnaliser une règle d’or lierait les mains de futurs gouvernements, avec un contrôle assuré par le Conseil constitutionnel ou un organisme indépendant, comme le Haut Conseil des finances publiques. Les expériences étrangères, comme le frein à l’endettement allemand, montrent que ces règles imposent de la discipline, mais ont dû être assouplies en cas de crise. Le programme laisse intacts le présidentialisme et les sources de défiance mesurées par le Cevipof."
+    },
+    "europe": {
+      "position": "Le programme assume l’appartenance à l’Union européenne et en fait un levier de compétitivité.",
+      "analysis": "L’Union offre un marché de grande taille et un cadre financier stable, mais ses règles budgétaires, réformées en 2024, fixent des trajectoires de déficit et de dette que la France doit respecter. Une priorité à la compétitivité rejoint les recommandations du rapport Draghi, qui souligne le besoin d’investissement massif. L’alignement avec une rigueur budgétaire nationale facilite le dialogue avec les partenaires frugaux, mais limite l’ambition d’un budget commun."
+    },
+    "logement": {
+      "position": "La priorité va à l’offre de logements, au rôle des maires et à la densification.",
+      "analysis": "Les mises en chantier ont nettement reculé depuis 2022 (SDES), en raison des taux d’intérêt, du coût de la construction et du manque de foncier. Donner la main aux maires accélère les permis lorsque les élus y sont favorables, mais il peut aussi bloquer les projets dans les communes tendues, d’où les débats sur les obligations de la loi SRU. Les économies budgétaires pourraient réduire les aides à la pierre et les aides personnelles, qui soutiennent aujourd’hui les ménages modestes."
+    },
+    "defense": {
+      "position": "Le programme prévoit un effort de défense soutenu et un maintien des alliances.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit déjà une remontée nette des crédits sur plusieurs années, et un effort supplémentaire concurrence les autres dépenses dans un cadre où le programme veut réduire la dépense publique de 150 milliards d’euros. La sécurité du continent reste liée à l’engagement américain dans l’OTAN, ce qui alimente le débat sur l’autonomie européenne. L’industrie de défense peut créer des emplois, mais ses délais de production et de recrutement sont longs."
+    },
+    "outre_mer": {
+      "position": "Le programme prévoit la continuité et le développement des territoires d’outre-mer, sans mesure distinctive annoncée.",
+      "analysis": "Les écarts avec la métropole restent importants : pauvreté plus élevée, chômage supérieur et prix alimentaires plus chers (Insee). Dans un contexte de réduction de la dépense publique, les dotations et les dispositifs fiscaux spécifiques pourraient être touchés, alors qu’ils soutiennent l’activité locale. Les besoins en eau, en logement et en infrastructures, par exemple à Mayotte et en Guyane, sont documentés par la Cour des comptes.",
+      "forYou": "Peu de mesures concrètes pour l’outre-mer, donc un effet matériel neutre pour vous."
+    },
+    "justice_penale": {
+      "position": "La justice pénale est abordée sous l’angle de l’efficacité, des résultats et du rôle des autorités locales.",
+      "analysis": "Une logique de « résultats » suppose des indicateurs fiables et des moyens de greffe, alors que les juridictions et les prisons restent sous tension (CEPEJ, administration pénitentiaire). L’échelle locale peut améliorer la coordination police–parquet–mairie, mais n’élimine pas les goulots nationaux (places, délais, aide juridictionnelle). Sans cela, l’affichage d’efficacité reste difficile à tenir.",
+      "forYou": "Votre situation personnelle avec la justice détermine l’effet réel de ces mesures."
+    },
+    "discriminations": {
+      "position": "Le programme met en avant l’égalité des chances, le mérite et les outils existants contre les discriminations, sans doctrine spécifique sur les discriminations systémiques.",
+      "analysis": "Les tests de discrimination à l’embauche (Dares, France Stratégie) et les baromètres du Défenseur des droits montrent que l’origine et l’adresse continuent d’influencer l’accès à l’emploi et au logement. Les outils actuels sont peu utilisés, car peu de victimes saisissent la justice. Les écarts de salaire entre femmes et hommes, autour de 14 % en équivalent temps plein selon l’Insee, ne font pas l’objet d’une mesure nouvelle.",
+      "forYou": "Peu de propositions nouvelles ciblées, donc un effet estimé neutre pour la plupart des profils."
+    },
+    "coherence_budgetaire": {
+      "position": "Le programme prévoit 150 milliards d’euros d’économies et l’inscription d’une règle d’or budgétaire.",
+      "analysis": "Avec un déficit proche de 6 % du PIB et une dette supérieure à 110 %, le diagnostic est partagé par la Cour des comptes et le Haut Conseil des finances publiques. Mais la Cour souligne que les plans d’économies précédents n’ont été que partiellement exécutés, et l’ampleur de l’effort envisagé réduit la marge d’erreur. Les économies s’accompagnent de baisses d’impôts de production, ce qui accroît le besoin de coupes."
+    },
+    "emploi_macro": {
+      "position": "Le programme mise sur le temps de travail, la compétitivité des entreprises et l’emploi des seniors.",
+      "analysis": "La France a un nombre d’heures travaillées par habitant inférieur à plusieurs voisins et un taux d’emploi des seniors plus bas qu’en Allemagne (OCDE, Insee). Augmenter l’offre de travail est utile quand la demande suit, mais une réduction des dépenses publiques et sociales peut aussi freiner l’activité à court terme. Les effets sur l’emploi des heures exonérées restent discutés, car les évaluations passées montrent un impact limité."
+    }
+  },
+  "lr": {
+    "indexation_salaires": {
+      "position": "Les Républicains refusent toute indexation automatique des salaires sur les prix et privilégient la négociation, avec la priorité donnée à l’équilibre des comptes publics.",
+      "analysis": "Sans mécanisme d’indexation, la protection contre l’inflation repose sur les négociations de branche et d’entreprise, ainsi que sur la revalorisation légale du Smic, seul salaire indexé. Les travaux de l’Insee montrent que les salaires moyens rattrapent l’inflation avec retard, ce qui pénalise surtout les salariés proches du Smic ou peu couverts par la négociation. L’avantage invoqué est la maîtrise du coût du travail et le risque limité de boucle prix-salaires.",
+      "forYou": "Votre salaire ne suivrait les prix que si votre employeur ou votre branche le négocie."
+    },
+    "indexation_pensions": {
+      "position": "L’indexation des pensions sur les prix n’est pas présentée comme intangible face aux économies budgétaires. Une part de capitalisation est prévue pour les nouveaux entrants.",
+      "analysis": "Les pensions du régime général sont aujourd’hui revalorisées sur l’inflation, et leur gel ou leur sous-indexation constitue l’un des leviers d’économies les plus rapides identifiés par le COR et la Cour des comptes. Le niveau de vie des retraités modestes, qui ont peu de capacité d’épargne, serait alors le plus exposé à un décrochage progressif. La capitalisation suppose pour sa part de financer la transition, car les cotisations des actifs paient simultanément les pensions actuelles et l’épargne future.",
+      "forYou": "Votre niveau de vie à la retraite dépendrait davantage de votre épargne et moins d’une indexation publique garantie."
+    },
+    "ecart_salaires": {
+      "position": "Aucun plafonnement de l’écart de rémunération au sein des entreprises n’est envisagé, notamment pas le ratio de 1 à 20.",
+      "analysis": "La rémunération des dirigeants reste fixée par les conseils d’administration et, pour les sociétés cotées, soumise au vote consultatif des actionnaires. Les partisans de cette liberté invoquent l’attractivité des talents et la concurrence internationale, alors que les critiques, appuyés sur des travaux de l’OCDE et de l’Institut des politiques publiques, soulignent l’acceptabilité sociale des écarts extrêmes. Un plafond légal se heurterait par ailleurs à des risques de contournement par des filiales ou des revenus du capital."
+    },
+    "duree_travail": {
+      "position": "Les Républicains veulent sortir du cadre unique des 35 heures et laisser la durée du travail se fixer par accord collectif. Un référentiel annuel d’environ 1 623 heures est évoqué.",
+      "analysis": "Ce volume est proche de la durée légale annuelle de 1 607 heures, de sorte que l’effet dépendra des accords conclus branche par branche plutôt que de la règle elle-même. La Dares observe déjà que les salariés à temps complet travaillent en moyenne davantage que 35 heures hebdomadaires, notamment les cadres. Plus d’heures augmentent l’offre de travail et les cotisations, mais soulèvent des questions de santé au travail, de rémunération des heures supplémentaires et de rapport de forces entre salariés et employeurs selon les secteurs.",
+      "forYou": "Votre durée de travail pourrait dépasser 35 heures si votre branche ou votre entreprise le négocie."
+    },
+    "fiscalite": {
+      "position": "La ligne fiscale repose sur la baisse de la dépense publique et sur l’incitation à l’épargne retraite privée.",
+      "analysis": "Une politique centrée sur l’offre vise à soutenir l’investissement et l’emploi en allégeant les prélèvements, au prix d’un moindre financement de la redistribution. Les études de l’Insee et de l’Institut des politiques publiques indiquent que les baisses d’impôts non compensées bénéficient plus aux ménages aisés, tandis que les économies de dépenses touchent davantage les ménages modestes. Le rendement dépend de la capacité à réaliser réellement les économies annoncées.",
+      "forYou": "Vous bénéficieriez de moins de redistribution publique et d’incitations à constituer une épargne individuelle."
+    },
+    "financement": {
+      "position": "Le financement repose sur environ 40 milliards d’euros d’économies en cinq ans, sur un travail plus long entre 63 et 65 ans et sur une part de capitalisation pour les nouveaux entrants, de 25 à 30 % de la pension à terme.",
+      "analysis": "Le report de l’âge est le levier le plus rentable à court terme selon le COR, mais son rendement diminue si le chômage des seniors, l’invalidité ou l’inaptitude augmentent. Les économies de dépense sociale réduisent le déficit à condition d’être effectivement votées, ce qui a été historiquement difficile, et peuvent peser sur la demande des ménages modestes. La capitalisation transfère le risque de marché vers les ménages et profite surtout aux carrières stables et aux revenus élevés.",
+      "forYou": "Le financement passe surtout par un départ plus tardif et par une part privée de la retraite."
+    },
+    "penibilite": {
+      "position": "Les Républicains proposent un âge minimal de 63 ans avec un taux plein à 65 ans, évolutif, et un départ à 63 ans pour les carrières longues complètes.",
+      "analysis": "Le programme ne prévoit pas de compensation spécifique de l’usure professionnelle au-delà des carrières longues. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers que chez les cadres, de sorte que le recul de l’âge pèse davantage sur les métiers physiques. La décote prévue, de 7 % par année manquante, renchérit fortement un départ avant le taux plein.",
+      "forYou": "Partir avant 65 ans coûterait cher en décote, même dans un métier pénible."
+    },
+    "services_publics": {
+      "position": "Les Républicains veulent réduire la dépense sociale et accorder une place croissante à la capitalisation privée pour la retraite.",
+      "analysis": "Le recentrage de la dépense publique vise à diminuer le poids des prélèvements obligatoires, qui figurent parmi les plus élevés de l’OCDE. Le programme ne précise pas encore quels services seraient concernés, ce qui limite l’évaluation de leur effet territorial. Les rapports de la Cour des comptes soulignent qu’une baisse de la dépense affecte l’accessibilité des services dans les territoires peu denses et pour les ménages modestes, sauf gains d’efficience démontrés.",
+      "forYou": "Si vous avez de faibles revenus et peu d’épargne, vous seriez plus exposé à une contraction des services publics."
+    },
+    "sante": {
+      "position": "Les Républicains prévoient des économies sur la protection sociale et écartent un remboursement intégral par l’Assurance maladie.",
+      "analysis": "Les complémentaires santé prennent déjà en charge environ 12 % de la dépense de soins selon la Drees, et un recul de la Sécurité sociale accroîtrait leur rôle ainsi que les primes. Cette évolution déplace le risque financier vers les ménages et peut conduire au renoncement aux soins des plus modestes. Les partisans d’une maîtrise de la dépense mettent en avant la nécessité de contenir le déficit de l’Assurance maladie.",
+      "forYou": "La part de vos dépenses de santé à votre charge pourrait augmenter."
+    },
+    "mobilite": {
+      "position": "L’ascension sociale est surtout conçue par le travail prolongé et l’épargne plutôt que par un grand plan éducatif ou culturel redistributif.",
+      "analysis": "Les études de l’Insee et de l’OCDE sur la mobilité intergénérationnelle montrent que l’origine sociale reste fortement liée au niveau de diplôme et de revenu en France. Cette approche mise sur la responsabilité individuelle, mais ne traite pas directement les inégalités scolaires et territoriales. Elle repose aussi sur le maintien de filets sociaux pour les ménages sans capacité d’épargne.",
+      "forYou": "Sans capacité d’épargne, l’ascension sociale serait plus difficile si les protections publiques diminuent."
+    },
+    "ecologie": {
+      "position": "Les Républicains défendent une adaptation progressive, la suppression des zones à faibles émissions, une remise en cause forte du Pacte vert européen et le recours au nucléaire.",
+      "analysis": "Les zones à faibles émissions visent à réduire les particules fines, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France, mais elles pèsent sur les ménages qui ne peuvent pas renouveler leur véhicule. Le nucléaire contribue à une électricité très peu carbonée, alors que la neutralité climatique suppose aussi de réduire les émissions des transports et des bâtiments, ce que le Haut Conseil pour le climat juge insuffisant au rythme actuel. L’allègement des contraintes réduit le coût immédiat mais accroît les coûts d’adaptation futurs."
+    },
+    "heritage": {
+      "position": "Un « choc de transmission » exonérerait les dons jusqu’à 150 000 euros avant 30 ans et 100 000 euros avant 40 ans, et une baisse des droits de succession est promise.",
+      "analysis": "Les patrimoines sont très concentrés et l’héritage représente une part croissante du patrimoine des ménages selon l’Insee et le Conseil d’analyse économique. Alléger les droits favorise la transmission précoce et le maintien du capital dans les familles, mais accroît l’écart de départ entre ceux qui reçoivent et ceux qui ne reçoivent pas. La mesure réduit les recettes de l’État, dont l’ampleur dépend du seuil et du nombre de ménages concernés.",
+      "forYou": "Cette mesure est surtout favorable si vous souhaitez transmettre tôt à vos enfants ou petits-enfants."
+    },
+    "securite": {
+      "position": "La sécurité est pensée d’abord comme l’autorité de l’État, avec fermeté pénale, soutien aux forces de l’ordre et lien établi entre immigration et sécurité.",
+      "analysis": "La criminologie, notamment les travaux du CESDIP, indique que la certitude et la rapidité de la sanction dissuadent davantage que la sévérité des peines. L’efficacité dépend donc des moyens de la police et de la justice autant que du niveau des peines. Les facteurs sociaux, comme l’échec scolaire, la ségrégation urbaine ou les violences intrafamiliales, interviennent aussi dans la délinquance, ce que les politiques de prévention visent à traiter."
+    },
+    "geopolitique": {
+      "position": "Les Républicains défendent la souveraineté nationale et le réalisme stratégique, avec une moindre intégration européenne sur le climat.",
+      "analysis": "Une posture de souveraineté peut renforcer la liberté d’action de la France, notamment sur la dissuasion nucléaire et la diplomatie. Elle peut en revanche limiter le poids collectif de l’Union européenne face à d’autres puissances, qui repose sur des positions communes. Le dosage dépend des dossiers, entre défense, commerce, énergie et climat."
+    },
+    "immigration": {
+      "position": "Les Républicains veulent réduire les flux migratoires, restreindre l’asile, réserver certaines prestations aux nationaux et accélérer les expulsions.",
+      "analysis": "Les effets budgétaires de l’immigration sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde proche de zéro en moyenne et des écarts selon l’âge, le niveau d’emploi et la durée de présence. La priorité nationale, même atténuée, se heurte au principe constitutionnel d’égalité et au droit de l’Union européenne, ce qui conditionne sa faisabilité sans révision. Les expulsions dépendent aussi de la coopération des pays d’origine, comme le montrent les faibles taux d’exécution des obligations de quitter le territoire."
+    },
+    "laicite": {
+      "position": "Les Républicains associent la laïcité à l’autorité de l’État, avec une fermeté particulière dans le cadre scolaire.",
+      "analysis": "Le cadre légal actuel combine la loi de 1905, la loi de 2004 sur les signes religieux à l’école et la loi de 2021 confortant le respect des principes de la République. Une extension des règles de neutralité suppose de respecter la liberté de conscience protégée par la Constitution et la Convention européenne des droits de l’homme. Le débat porte sur la frontière entre la neutralité de l’État et la régulation des pratiques privées."
+    },
+    "institutions": {
+      "position": "Les Républicains défendent l’autorité de l’État et s’opposent à une proportionnelle intégrale.",
+      "analysis": "Le scrutin majoritaire à deux tours favorise des majorités de gouvernement stables, mais produit des écarts entre voix et sièges. La proportionnelle accroît la représentativité, mais impose des coalitions et peut ralentir la décision. Le maintien du régime actuel conserve le poids de l’exécutif sous la Ve République."
+    },
+    "europe": {
+      "position": "Les Républicains défendent une Europe des nations avec moins de normes, sans fédéralisme.",
+      "analysis": "Une plus grande marge nationale permet d’adapter certaines règles, mais la majorité des normes du marché unique relève du droit européen, dont la dérogation suppose une négociation ou une renégociation des traités. L’accès au marché unique, qui concentre une large part du commerce extérieur français, suppose de respecter ses règles. La contribution nette de la France au budget européen reste un autre point d’arbitrage."
+    },
+    "logement": {
+      "position": "Les Républicains veulent libérer la construction en allégeant les normes et faciliter l’accession à la propriété.",
+      "analysis": "Une réduction des normes peut abaisser le coût et les délais de construction, mais son effet sur les prix dépend surtout du foncier et de la demande dans les zones tendues. Les études de l’Insee et de la Cour des comptes indiquent que les aides personnelles et le logement social jouent un rôle majeur pour les ménages modestes. Une baisse de ces aides, si elle était prévue, réduirait leur solvabilité même avec une offre plus abondante."
+    },
+    "defense": {
+      "position": "Les Républicains veulent un effort de défense accru, la préservation de la souveraineté et le maintien dans l’OTAN.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. Financer cet effort suppose des arbitrages avec les autres dépenses ou des recettes nouvelles, d’autant que le programme prévoit par ailleurs de réduire la dépense publique. Il reste aussi à préciser la part des équipements produits nationalement ou en coopération européenne."
+    },
+    "outre_mer": {
+      "position": "Les Républicains mettent en avant l’ordre républicain et le développement économique des territoires ultramarins.",
+      "analysis": "Les territoires d’outre-mer cumulent un taux de pauvreté élevé, un chômage supérieur à la moyenne et un coût de la vie plus haut selon l’Insee. Le renforcement de la sécurité traite une partie des attentes, mais l’investissement social, éducatif et en équipements est un autre levier important. Les mesures concrètes pour ces territoires sont peu détaillées dans les sources relevées.",
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
+    },
+    "justice_penale": {
+      "position": "Les Républicains veulent des peines effectivement exécutées, davantage de places de prison et une exécution plus stricte des peines.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne selon l’administration pénitentiaire, ce qui rend la construction de places au centre du dispositif. Les travaux de criminologie indiquent que l’effet dissuasif repose davantage sur la probabilité d’être sanctionné que sur la durée de la peine, et que les sorties sans accompagnement augmentent le risque de récidive. Le coût des places et le recrutement de personnel pénitentiaire en sont les principales contraintes."
+    },
+    "discriminations": {
+      "position": "Les Républicains défendent l’égalité républicaine et l’assimilation, avec une méfiance envers les approches communautaires ou intersectionnelles.",
+      "analysis": "L’universalisme garantit l’égalité formelle des citoyens devant la loi, mais la mesure des discriminations est limitée en France par l’interdiction des statistiques ethniques. Les enquêtes du Défenseur des droits, de l’Insee et les études de testing documentent pourtant des écarts à l’embauche, au logement et dans les contrôles d’identité. Les politiques ciblées sont ainsi moins développées dans cette approche, au profit de règles générales."
+    },
+    "coherence_budgetaire": {
+      "position": "Le programme repose sur des économies, un travail plus long et une baisse de la dépense publique.",
+      "analysis": "L’équilibre dépend de la réalisation d’économies d’ampleur, dont la Cour des comptes rappelle qu’elles sont difficiles à obtenir sans réformes structurelles précises. Les effets récessifs d’une consolidation rapide, mesurés par l’OFCE, peuvent réduire les recettes et ralentir le désendettement. La cohérence dépend donc du calendrier et de la composition des économies."
+    },
+    "emploi_macro": {
+      "position": "Les Républicains veulent soutenir l’emploi par l’offre de travail et la compétitivité des entreprises.",
+      "analysis": "Cette approche vise à relever le taux d’emploi, notamment des seniors, plus faible en France que dans la moyenne de l’OCDE. Elle repose sur l’hypothèse que l’offre de travail crée sa propre demande, ce que l’OFCE nuance en période de faible activité. La baisse de la dépense publique peut aussi réduire la demande intérieure à court terme."
+    }
+  },
+  "rn": {
+    "indexation_salaires": {
+      "position": "Le Rassemblement national n’envisage pas d’indexation généralisée des salaires sur les prix. Il évoque une conférence sociale sur les salaires.",
+      "analysis": "Sans indexation automatique, la protection contre l’inflation repose sur la négociation, sur le Smic, déjà revalorisé automatiquement, et sur d’éventuelles mesures ponctuelles. Les données de l’Insee montrent que les salaires moyens ajustent leur progression avec retard après un choc de prix. Le choix évite le risque de boucle prix-salaires, mais laisse les salariés les moins couverts par la négociation exposés à une baisse de pouvoir d’achat.",
+      "forYou": "Vos salaires ne seraient pas automatiquement ajustés à l’inflation."
+    },
+    "indexation_pensions": {
+      "position": "Le Rassemblement national défend, dans plusieurs textes, l’indexation des pensions sur l’inflation.",
+      "analysis": "Cette indexation est déjà la règle pour les pensions du régime général, et la préserver protège le pouvoir d’achat des retraités lors des poussées de prix. Le COR et la Cour des comptes rappellent qu’elle pèse sur les comptes en période d’inflation élevée, la charge étant alors financée par les cotisations, la dette ou d’autres économies. Elle s’oppose à une indexation sur les salaires, plus favorable en période de forte croissance salariale.",
+      "forYou": "Le pouvoir d’achat de votre pension serait protégé face aux prix."
+    },
+    "ecart_salaires": {
+      "position": "Le Rassemblement national ne prévoit pas de plafond d’écart de rémunération de 1 à 20 et évoque une conférence sociale sur les salaires.",
+      "analysis": "Les inégalités de rémunération internes aux entreprises ne constituent pas un axe central du programme. Le sujet relève donc de la gouvernance des entreprises et de la négociation collective. Les études de l’Insee sur la distribution des salaires montrent que les écarts se creusent surtout au sommet de l’échelle, notamment chez les dirigeants."
+    },
+    "duree_travail": {
+      "position": "Le Rassemblement national maintient les 35 heures, sans passage généralisé à 32 heures ni sortie du cadre actuel dans les sources relevées.",
+      "analysis": "Le statu quo laisse le partage du temps de travail inchangé, avec des heures supplémentaires et des accords d’entreprise comme variables d’ajustement. La Dares montre que la durée effective des salariés à temps complet dépasse souvent 35 heures, notamment pour les cadres. Le programme concentre son action sur l’emploi et la priorité nationale plutôt que sur la durée.",
+      "forYou": "La durée légale de 35 heures resterait inchangée."
+    },
+    "fiscalite": {
+      "position": "Le Rassemblement national exonérerait d’impôt sur le revenu les moins de 30 ans jusqu’à 4 Smic et appliquerait la priorité nationale à certaines aides.",
+      "analysis": "Moins de la moitié des foyers fiscaux étant imposables à l’impôt sur le revenu selon l’Insee, l’exonération profiterait surtout aux jeunes actifs ayant déjà des revenus suffisants, mais pas aux plus modestes. Un seuil d’âge crée aussi un effet de bord à 30 ans et un coût budgétaire de plusieurs milliards d’euros selon les chiffrages publics. Pour les aides, la priorité nationale se heurte au principe d’égalité et au droit européen, ce qui conditionne sa faisabilité.",
+      "forYou": "Si vous avez moins de 30 ans, vous pourriez bénéficier d’un gain fiscal. Certaines aides pourraient être réservées selon la nationalité."
+    },
+    "financement": {
+      "position": "Le Rassemblement national finance ses mesures par une réaffectation de dépenses, une décote plus forte, un recentrage de certaines prestations, la priorité nationale et une capitalisation partielle.",
+      "analysis": "Les gains attendus de la priorité nationale sont discutés par les économistes, car ils dépendent du nombre de bénéficiaires concernés et d’éventuels effets sur l’emploi et les recettes fiscales. Ils restent contraints par la Constitution et le droit européen. Recentrer les prestations réduit la dépense mais peut accroître la pauvreté, tandis que la capitalisation suppose de financer une période de transition. Le risque macroéconomique est que le départ anticipé promis ne soit pas couvert si les économies attendues ne se concrétisent pas.",
+      "forYou": "Un départ plus tôt serait compensé par des règles plus dures sur la décote, les trimestres et certaines prestations."
+    },
+    "penibilite": {
+      "position": "Le Rassemblement national supprime les critères actuels de pénibilité. Le départ anticipé dépend surtout de l’âge d’entrée dans l’emploi, avec un départ entre 60 et 62 ans selon le premier emploi.",
+      "analysis": "Le critère du premier emploi est simple à appliquer, mais ne mesure pas l’usure réelle du métier. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers et que la pénibilité s’accumule parfois en cours de carrière. Un salarié ayant commencé tard dans un métier physique ne serait donc pas couvert, alors qu’un salarié ayant commencé tôt dans un emploi peu pénible le serait.",
+      "forYou": "Dans un métier pénible, seul le début de votre carrière compterait pour un départ anticipé."
+    },
+    "services_publics": {
+      "position": "Le Rassemblement national recentre les prestations, ajoute un pilier privé de retraite et applique la priorité nationale à une partie de la dépense.",
+      "analysis": "Le recentrage vise à réduire la dépense en réservant les prestations à certains publics, notamment sous conditions de nationalité ou de ressources. Il peut diminuer les coûts, mais accroître le non-recours et la pauvreté parmi les personnes exclues, comme l’observent la Drees et la Cour des comptes pour les prestations sous condition. L’effet réel dépend des critères retenus, qui sont peu précisés dans les sources relevées.",
+      "forYou": "Si vous dépendez de minima sociaux ou d’aides, vous seriez exposé à un recentrage qui pourrait vous en exclure."
+    },
+    "sante": {
+      "position": "Le Rassemblement national écarte le remboursement à 100 % par la Sécurité sociale et combine financement croisé, capitalisation et recentrage.",
+      "analysis": "Le maintien du partage entre Assurance maladie et complémentaires laisse subsister un reste à charge qui varie selon les contrats, comme le montrent les données de la Drees. Le recentrage de certaines prestations pourrait créer un accès différencié aux soins selon les revenus. Les mesures de santé précises, par exemple sur le panier de soins ou les déserts médicaux, sont peu détaillées dans les sources relevées.",
+      "forYou": "Le reste à charge ne baisserait pas nettement pour les bas revenus, et le panier de soins pourrait être discuté."
+    },
+    "mobilite": {
+      "position": "Le Rassemblement national privilégie des mesures ciblées pour les jeunes, comme le permis et l’impôt sur le revenu, plutôt qu’un grand plan éducatif ou culturel.",
+      "analysis": "Les travaux de l’Insee et de l’OCDE montrent que l’origine sociale reste fortement corrélée au niveau de diplôme et de revenu en France. Des aides ciblées peuvent lever certains obstacles pratiques, mais n’agissent pas sur les inégalités scolaires. La priorité nationale pour l’emploi et les prestations modifie en outre l’accès aux droits selon la nationalité.",
+      "forYou": "Des leviers ciblés existent pour les jeunes, mais pas de stratégie large d’investissement culturel et éducatif."
+    },
+    "ecologie": {
+      "position": "Le Rassemblement national reconnaît le dérèglement climatique, mais refuse ce qu’il appelle l’écologie punitive, notamment les zones à faibles émissions, une taxe carbone trop lourde pour les ménages et le Green Deal européen tel qu’il est conçu.",
+      "analysis": "La suppression de ces dispositifs réduit les coûts immédiats pour les ménages, notamment ceux qui dépendent de la voiture. Les zones à faibles émissions visent la pollution de l’air, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France. Le Haut Conseil pour le climat souligne que la neutralité climatique exige aussi des investissements, ce qui pose la question des politiques de substitution."
+    },
+    "heritage": {
+      "position": "Le Rassemblement national annonce un alourdissement sur les très hauts patrimoines et la priorité nationale pour certaines aides, avec une transmission présentée « pour les Français ».",
+      "analysis": "Les sources relevées ne détaillent pas de réforme majeure des droits de succession ou du patrimoine. Les patrimoines sont très concentrés selon l’Insee, et l’effet redistributif dépendrait du seuil et de l’assiette retenus. Une priorité fondée sur la nationalité en matière de transmission serait difficile à concilier avec le droit constitutionnel et européen.",
+      "forYou": "L’effet dépend du niveau de votre patrimoine, sans allègement général comme chez d’autres partis."
+    },
+    "securite": {
+      "position": "Le Rassemblement national définit la sécurité surtout par le contrôle migratoire et la priorité nationale, avec des frontières renforcées, des expulsions et une réponse pénale ferme.",
+      "analysis": "Les étrangers apparaissent plus souvent parmi les personnes mises en cause dans les statistiques du ministère de l’Intérieur, mais l’écart s’explique en partie par l’âge, le sexe et la situation sociale, selon les recherches disponibles, et par l’activité de police. Les enquêtes de victimisation de l’Insee montrent que de nombreuses violences se produisent dans le cercle proche, ce que cette approche traite moins directement. Les politiques de sécurité efficaces combinent en général contrôle et prévention locale, selon le CESDIP."
+    },
+    "geopolitique": {
+      "position": "Le Rassemblement national met en avant les frontières, la priorité nationale, un moindre multilatéralisme climatique et une lecture sécuritaire des migrations.",
+      "analysis": "Cette approche accorde plus de poids aux décisions nationales et au contrôle des flux, en lien avec la sécurité intérieure. Elle peut réduire certaines dépendances, mais limiter aussi les coopérations multilatérales sur la défense, le climat et le commerce. Les effets dépendent donc de la capacité à obtenir des accords bilatéraux ou européens."
+    },
+    "immigration": {
+      "position": "Le Rassemblement national veut appliquer la priorité nationale, restreindre fortement l’asile, accélérer les expulsions et supprimer le droit du sol selon les textes relevés.",
+      "analysis": "Ces mesures constituent le cœur du programme, mais leur faisabilité dépend du droit constitutionnel et européen, notamment du principe d’égalité, de la Convention européenne des droits de l’homme et du droit d’asile. La suppression du droit du sol, déjà restreint à Mayotte depuis 2018, impliquerait une révision de la loi, voire de la Constitution. Les effets économiques sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde budgétaire de l’immigration proche de zéro en moyenne."
+    },
+    "laicite": {
+      "position": "Le Rassemblement national mobilise la laïcité contre l’islam politique, tout en revendiquant la continuité avec la loi de 1905.",
+      "analysis": "La loi de 1905 garantit la liberté de conscience et la neutralité de l’État, et l’extension éventuelle de restrictions à des pratiques religieuses précises devrait respecter le contrôle du Conseil constitutionnel et de la Cour européenne des droits de l’homme. Des enquêtes comme Trajectoires et origines de l’Insee et de l’Ined et celles du Défenseur des droits documentent des discriminations liées à l’origine ou à la religion supposée. Les partisans de cette orientation y voient une protection de la neutralité publique et des libertés individuelles, alors que ses critiques y lisent un risque pour la liberté religieuse."
+    },
+    "institutions": {
+      "position": "Le Rassemblement national propose un recours sélectif au référendum, notamment d’initiative populaire, et un renforcement de l’exécutif.",
+      "analysis": "Le référendum permet de trancher directement des questions de société, mais un texte adopté par le peuple reste soumis, selon les cas, au respect de la Constitution et des engagements européens de la France. Son effet dépend des modalités d’initiative, de son champ et du rôle du Conseil constitutionnel. L’équilibre des pouvoirs dépend donc de ces garde-fous.",
+      "forYou": "Cette orientation touche les règles du jeu démocratique et n’a pas d’effet chiffrable sur votre revenu."
+    },
+    "europe": {
+      "position": "Le Rassemblement national défend une Europe des nations, s’oppose aux nouveaux élargissements et réclame une renégociation des règles.",
+      "analysis": "Une renégociation suppose l’accord des autres États membres et, souvent, une révision des traités à l’unanimité. L’accès au marché unique et aux fonds européens, notamment la politique agricole commune, dépend du respect de règles communes. La France contribue nettement plus au budget de l’Union qu’elle n’en reçoit, ce que le programme met en balance avec ces avantages."
+    },
+    "logement": {
+      "position": "Le Rassemblement national instaure une priorité nationale pour l’accès au logement social et encourage la construction.",
+      "analysis": "Réserver l’accès aux « nationaux » modifie l’ordre de la file d’attente mais n’augmente pas le parc, alors que la demande de logement social dépasse largement l’offre annuelle (USH, SDES). Sans construction nette et sans libération du foncier en zone tendue, la priorisation redistribue la pénurie plus qu’elle ne la résout. Les ménages exclus de la priorité nationale y perdent immédiatement de l’accès."
+    },
+    "defense": {
+      "position": "Le Rassemblement national met en avant l’armée, les frontières et la souveraineté.",
+      "analysis": "Cet engagement est cohérent avec la doctrine du parti, mais son financement reste à préciser dans un cadre de recentrage budgétaire. La loi de programmation militaire 2024-2030 prévoit déjà 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. La place de la France dans les structures de commandement atlantiques et dans les coopérations européennes reste un point d’arbitrage."
+    },
+    "outre_mer": {
+      "position": "Le Rassemblement national met en avant la continuité nationale et la lutte contre l’immigration dans les territoires ultramarins.",
+      "analysis": "L’Insee relève un taux de pauvreté élevé, un chômage supérieur à la moyenne et une vie plus chère dans les territoires d’outre-mer, qui ne sont pas au centre du programme. À Mayotte, une part importante de la population est de nationalité étrangère, ce qui explique l’accent mis sur l’immigration. Les mesures de développement économique et social spécifiques sont peu détaillées.",
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
+    },
+    "justice_penale": {
+      "position": "Le Rassemblement national veut davantage de fermeté pénale, des peines planchers, une meilleure exécution des peines et plus de moyens pour la police.",
+      "analysis": "Les peines planchers, appliquées de 2007 à 2014, n’ont pas montré d’effet dissuasif clairement établi dans les évaluations disponibles. Les travaux de criminologie indiquent que la certitude de la sanction compte davantage que sa durée, et la surpopulation carcérale limite l’exécution effective des peines. Les moyens de la justice et de l’administration pénitentiaire sont donc déterminants."
+    },
+    "discriminations": {
+      "position": "Le Rassemblement national ne fait pas de la lutte contre les discriminations un axe central et met en avant la priorité nationale, l’identité nationale et la laïcité.",
+      "analysis": "Les distinctions de traitement selon la nationalité sont possibles dans certains cas, mais le Conseil constitutionnel et le droit européen en limitent le champ. Des enquêtes de la CNCDH, du Défenseur des droits et des études par testing documentent des écarts à l’embauche, au logement et lors des contrôles selon l’origine ou l’apparence. Les politiques ciblées de lutte contre ces écarts ne figurent pas parmi les mesures relevées.",
+      "forYou": "Les sources relevées ne prévoient pas de mesure spécifique de lutte contre les discriminations à l’origine ou à l’apparence."
+    },
+    "coherence_budgetaire": {
+      "position": "Le Rassemblement national finance son programme par le recentrage des prestations et la priorité nationale.",
+      "analysis": "Les chiffrages indépendants, comme ceux de l’Institut Montaigne, de l’OFCE ou de la presse économique, estiment que les recettes attendues de ces mesures sont inférieures aux dépenses de plusieurs promesses. Les économies dépendent de la faisabilité juridique et du nombre réel de bénéficiaires concernés. Le principal point de discussion est donc l’écart entre promesses et financements."
+    },
+    "emploi_macro": {
+      "position": "Le Rassemblement national veut favoriser l’emploi par la préférence nationale et la réindustrialisation.",
+      "analysis": "La préférence nationale à l’embauche se heurte au principe de non-discrimination et au droit européen, et son effet sur l’emploi global est débattu, car elle réaffecte des postes plus qu’elle n’en crée. La réindustrialisation peut créer des emplois, mais suppose des investissements, des compétences et des débouchés. L’OFCE et l’Insee relèvent que les créations d’emploi dépendent surtout de l’activité et de la compétitivité."
+    }
+  }
+}

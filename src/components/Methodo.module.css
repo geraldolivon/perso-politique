@@ -93,3 +93,33 @@
 .legendBad .dot {
   background: #9b2c2c;
 }
+
+.links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+  margin-top: 0.55rem;
+}
+
+.linkBtn,
+.linkBtnSecondary {
+  appearance: none;
+  border-radius: 999px;
+  padding: 0.4rem 0.85rem;
+  font: inherit;
+  font-size: 0.82rem;
+  font-weight: 650;
+  cursor: pointer;
+  border: 1px solid var(--border-strong);
+  background: color-mix(in srgb, var(--accent) 14%, var(--surface));
+  color: var(--ink);
+}
+
+.linkBtn:hover,
+.linkBtnSecondary:hover {
+  border-color: var(--accent);
+}
+
+.linkBtnSecondary {
+  background: var(--surface);
+}

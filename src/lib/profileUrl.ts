@@ -20,6 +20,18 @@ export function profileToSearchParams(profile: Profile, showAll: boolean): strin
   if (profile.penibiliteOverride) p.set('pen', profile.penibiliteOverride)
   p.set('pat', profile.patrimoine)
   p.set('prop', profile.propriete)
+  if (profile.residence && profile.residence !== 'hexagone') {
+    p.set('res', profile.residence)
+  }
+  if (profile.religion && profile.religion !== 'nsp') {
+    p.set('rel', profile.religion)
+  }
+  if (
+    profile.discriminationExperience &&
+    profile.discriminationExperience !== 'nsp'
+  ) {
+    p.set('disc', profile.discriminationExperience)
+  }
   if (profile.family.partenaire) p.set('part', '1')
   if (profile.family.parentsACharge) p.set('par', '1')
   if (profile.family.enfants) p.set('enf', String(profile.family.enfants))
@@ -73,6 +85,13 @@ export function profileFromSearchParams(search: string): {
       penibiliteOverride: (p.get('pen') as Profile['penibiliteOverride']) || null,
       patrimoine: (p.get('pat') as Profile['patrimoine']) || base.patrimoine,
       propriete: (p.get('prop') as Profile['propriete']) || base.propriete,
+      residence:
+        p.get('res') === 'outre_mer' ? 'outre_mer' : base.residence ?? 'hexagone',
+      religion: (p.get('rel') as Profile['religion']) || base.religion || 'nsp',
+      discriminationExperience:
+        p.get('disc') === 'oui' || p.get('disc') === 'non'
+          ? (p.get('disc') as Profile['discriminationExperience'])
+          : base.discriminationExperience || 'nsp',
       family: {
         partenaire: p.get('part') === '1',
         parentsACharge: p.get('par') === '1',

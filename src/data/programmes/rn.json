@@ -85,8 +85,8 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Pas d’indexation salariale généralisée type LFI ; conférence sociale sur les salaires évoquée.",
-      "forYou": "Pas d’index automatique des salaires sur l’inflation.",
+      "position": "Le Rassemblement national n’envisage pas d’indexation généralisée des salaires sur les prix. Il évoque une conférence sociale sur les salaires.",
+      "forYou": "Vos salaires ne seraient pas automatiquement ajustés à l’inflation.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -97,11 +97,13 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "analysis": "Pas d’index général : le levier affiché est plutôt national / négocié. Peu de protection automatique contre l’inflation hors mesures ponctuelles.",
+      "analysis": "Sans indexation automatique, la protection contre l’inflation repose sur la négociation, sur le Smic, déjà revalorisé automatiquement, et sur d’éventuelles mesures ponctuelles. Les données de l’Insee montrent que les salaires moyens ajustent leur progression avec retard après un choc de prix. Le choix évite le risque de boucle prix-salaires, mais laisse les salariés les moins couverts par la négociation exposés à une baisse de pouvoir d’achat.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
-          "penibilite"
+          "penibilite",
+          "jeunes",
+          "familles"
         ]
       },
       "orientationTags": [
@@ -112,8 +114,8 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Indexation des pensions sur l’inflation défendue dans plusieurs textes RN.",
-      "forYou": "Protection annoncée du pouvoir d’achat des retraités face aux prix.",
+      "position": "Le Rassemblement national défend, dans plusieurs textes, l’indexation des pensions sur l’inflation.",
+      "forYou": "Le pouvoir d’achat de votre pension serait protégé face aux prix.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -125,7 +127,7 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "analysis": "Défense de l’indexation des pensions sur les prix : protecteur pour les retraités électoralement centraux. Coût budgétaire en période d’inflation élevée à financer ailleurs (prestations, dette, priorités nationales).",
+      "analysis": "Cette indexation est déjà la règle pour les pensions du régime général, et la préserver protège le pouvoir d’achat des retraités lors des poussées de prix. Le COR et la Cour des comptes rappellent qu’elle pèse sur les comptes en période d’inflation élevée, la charge étant alors financée par les cotisations, la dette ou d’autres économies. Elle s’oppose à une indexation sur les salaires, plus favorable en période de forte croissance salariale.",
       "benefitHints": {
         "helps": [
           "heritiers",
@@ -144,7 +146,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Pas de plafond 1–20 ; conférence sociale sur les salaires évoquée.",
+      "position": "Le Rassemblement national ne prévoit pas de plafond d’écart de rémunération de 1 à 20 et évoque une conférence sociale sur les salaires.",
       "tone": "neutre",
       "highlight": true,
       "appliesIf": {
@@ -162,11 +164,13 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Pas de plafond 1–20. Les inégalités salariales internes aux entreprises ne sont pas un axe central du programme.",
+      "analysis": "Les inégalités de rémunération internes aux entreprises ne constituent pas un axe central du programme. Le sujet relève donc de la gouvernance des entreprises et de la négociation collective. Les études de l’Insee sur la distribution des salaires montrent que les écarts se creusent surtout au sommet de l’échelle, notamment chez les dirigeants.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
-          "penibilite"
+          "penibilite",
+          "jeunes",
+          "familles"
         ]
       },
       "orientationTags": [
@@ -177,8 +181,8 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Maintien des 35 h : ni passage généralisé à 32 h, ni sortie officielle du cadre des 35 h dans les sources relevées.",
-      "forYou": "Durée de référence inchangée à 35 h — pas de réduction supplémentaire annoncée.",
+      "position": "Le Rassemblement national maintient les 35 heures, sans passage généralisé à 32 heures ni sortie du cadre actuel dans les sources relevées.",
+      "forYou": "La durée légale de 35 heures resterait inchangée.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -189,9 +193,9 @@
         "label": "Isoloir 2027 — Temps de travail",
         "url": "https://isoloir2027.fr/positions/temps-travail"
       },
-      "analysis": "Pas de RTT généralisée ; focus emploi et priorité nationale. Peu d’effet attendu sur le partage du temps de travail.",
+      "analysis": "Le statu quo laisse le partage du temps de travail inchangé, avec des heures supplémentaires et des accords d’entreprise comme variables d’ajustement. La Dares montre que la durée effective des salariés à temps complet dépasse souvent 35 heures, notamment pour les cadres. Le programme concentre son action sur l’emploi et la priorité nationale plutôt que sur la durée.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
           "penibilite"
         ]
@@ -205,8 +209,8 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Exonération d'IR avant 30 ans jusqu'à 4× SMIC ; priorité nationale sur certaines aides.",
-      "forYou": "Si vous avez moins de 30 ans, gain fiscal possible. Les aides peuvent être recentrées selon la nationalité / priorité nationale.",
+      "position": "Le Rassemblement national exonérerait d’impôt sur le revenu les moins de 30 ans jusqu’à 4 Smic et appliquerait la priorité nationale à certaines aides.",
+      "forYou": "Si vous avez moins de 30 ans, vous pourriez bénéficier d’un gain fiscal. Certaines aides pourraient être réservées selon la nationalité.",
       "tone": "mixte",
       "exposes": [
         "jeunes",
@@ -217,7 +221,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": true,
-      "analysis": "Recentrage et priorité nationale sur la dépense / fiscalité. Effets nets très dépendants de la faisabilité juridique (UE) et des bases taxables réelles.",
+      "analysis": "Moins de la moitié des foyers fiscaux étant imposables à l’impôt sur le revenu selon l’Insee, l’exonération profiterait surtout aux jeunes actifs ayant déjà des revenus suffisants, mais pas aux plus modestes. Un seuil d’âge crée aussi un effet de bord à 30 ans et un coût budgétaire de plusieurs milliards d’euros selon les chiffrages publics. Pour les aides, la priorité nationale se heurte au principe d’égalité et au droit européen, ce qui conditionne sa faisabilité.",
       "benefitHints": {
         "helps": [
           "jeunes",
@@ -236,11 +240,11 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers affichés : réaffectation (logement, formation, FRR…), décote plus dure, recentrage de prestations, priorité nationale sur une partie de la dépense, capitalisation partielle.",
-      "analysis": "Le « gain » budgétaire lié à la préférence nationale est très contesté empiriquement (effets nets migration / fiscalité / croissance) et juridiquement contraint (UE, Constitution). Recentrer les prestations peut baisser la dépense mais accroît la pauvreté et la tension sociale. La capitalisation + décote plus dure finance un départ plus tôt pour certains au prix d’une solidité collective moindre. Risque macro : promesse de départ anticipé sous-financée si les réaffectations ne se matérialisent pas.",
-      "forYou": "Le départ plus tôt est compensé par des règles plus dures (décote, trimestres, prestations).",
+      "position": "Le Rassemblement national finance ses mesures par une réaffectation de dépenses, une décote plus forte, un recentrage de certaines prestations, la priorité nationale et une capitalisation partielle.",
+      "analysis": "Les gains attendus de la priorité nationale sont discutés par les économistes, car ils dépendent du nombre de bénéficiaires concernés et d’éventuels effets sur l’emploi et les recettes fiscales. Ils restent contraints par la Constitution et le droit européen. Recentrer les prestations réduit la dépense mais peut accroître la pauvreté, tandis que la capitalisation suppose de financer une période de transition. Le risque macroéconomique est que le départ anticipé promis ne soit pas couvert si les économies attendues ne se concrétisent pas.",
+      "forYou": "Un départ plus tôt serait compensé par des règles plus dures sur la décote, les trimestres et certaines prestations.",
       "tone": "mixte",
-      "exists": false,
+      "exists": true,
       "highlight": true,
       "exposes": [
         "bas_revenus",
@@ -265,8 +269,8 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Suppression des critères actuels de pénibilité ; le départ anticipé repose surtout sur l'âge du 1er emploi.",
-      "forYou": "Même avec un métier très pénible, la pénibilité administrative ne compterait plus — seul le début de carrière compte.",
+      "position": "Le Rassemblement national supprime les critères actuels de pénibilité. Le départ anticipé dépend surtout de l’âge d’entrée dans l’emploi, avec un départ entre 60 et 62 ans selon le premier emploi.",
+      "forYou": "Dans un métier pénible, seul le début de votre carrière compterait pour un départ anticipé.",
       "tone": "defavorable",
       "highlight": true,
       "exposes": [
@@ -279,8 +283,8 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "exists": false,
-      "analysis": "Suppression des critères de pénibilité au profit du 1er emploi. Simplifie la règle mais efface la reconnaissance de l’usure — inégal pour les métiers lourds à carrière tardive.",
+      "exists": true,
+      "analysis": "Le critère du premier emploi est simple à appliquer, mais ne mesure pas l’usure réelle du métier. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers et que la pénibilité s’accumule parfois en cours de carrière. Un salarié ayant commencé tard dans un métier physique ne serait donc pas couvert, alors qu’un salarié ayant commencé tôt dans un emploi peu pénible le serait.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -295,8 +299,8 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Recentrage des prestations + pilier privé de retraite ; priorité nationale sur une partie de la dépense.",
-      "forYou": "Qui souffre le plus : ménages précaires dépendant des minima / aides, si le recentrage les exclut.",
+      "position": "Le Rassemblement national recentre les prestations, ajoute un pilier privé de retraite et applique la priorité nationale à une partie de la dépense.",
+      "forYou": "Si vous dépendez de minima sociaux ou d’aides, vous seriez exposé à un recentrage qui pourrait vous en exclure.",
       "tone": "defavorable",
       "exposes": [
         "bas_revenus"
@@ -305,8 +309,8 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "exists": false,
-      "analysis": "Recentrage des prestations. Baisse possible de la dépense et de la pauvreté non couverte ; tension sociale et santé publique à moyen terme.",
+      "exists": true,
+      "analysis": "Le recentrage vise à réduire la dépense en réservant les prestations à certains publics, notamment sous conditions de nationalité ou de ressources. Il peut diminuer les coûts, mais accroître le non-recours et la pauvreté parmi les personnes exclues, comme l’observent la Drees et la Cour des comptes pour les prestations sous condition. L’effet réel dépend des critères retenus, qui sont peu précisés dans les sources relevées.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -321,8 +325,8 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Pas de 100 % Sécu ; financement croisé avec capitalisation et recentrage.",
-      "forYou": "Reste à charge : pas d'amélioration claire pour les bas revenus ; risque de pression sur le panier de soins.",
+      "position": "Le Rassemblement national écarte le remboursement à 100 % par la Sécurité sociale et combine financement croisé, capitalisation et recentrage.",
+      "forYou": "Le reste à charge ne baisserait pas nettement pour les bas revenus, et le panier de soins pourrait être discuté.",
       "tone": "neutre",
       "exposes": [
         "bas_revenus"
@@ -331,8 +335,8 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "exists": false,
-      "analysis": "Pas de 100 % Sécu ; articulation avec capitalisation / recentrage. Risque de dualisation de l’accès aux soins.",
+      "exists": true,
+      "analysis": "Le maintien du partage entre Assurance maladie et complémentaires laisse subsister un reste à charge qui varie selon les contrats, comme le montrent les données de la Drees. Le recentrage de certaines prestations pourrait créer un accès différencié aux soins selon les revenus. Les mesures de santé précises, par exemple sur le panier de soins ou les déserts médicaux, sont peu détaillées dans les sources relevées.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -347,8 +351,8 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Mesures jeunes ciblées (permis, IR) plutôt qu'un grand plan culture/école redistributif.",
-      "forYou": "Ascenseur social : leviers ciblés pour les jeunes, pas une stratégie large d'investissement culturel public.",
+      "position": "Le Rassemblement national privilégie des mesures ciblées pour les jeunes, comme le permis et l’impôt sur le revenu, plutôt qu’un grand plan éducatif ou culturel.",
+      "forYou": "Des leviers ciblés existent pour les jeunes, mais pas de stratégie large d’investissement culturel et éducatif.",
       "tone": "mixte",
       "exposes": [
         "jeunes"
@@ -358,9 +362,9 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Priorité nationale sur l’emploi et les prestations. Ascenseur social peu pensé via l’école universelle ; filtre identitaire sur l’accès aux droits.",
+      "analysis": "Les travaux de l’Insee et de l’OCDE montrent que l’origine sociale reste fortement corrélée au niveau de diplôme et de revenu en France. Des aides ciblées peuvent lever certains obstacles pratiques, mais n’agissent pas sur les inégalités scolaires. La priorité nationale pour l’emploi et les prestations modifie en outre l’accès aux droits selon la nationalité.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
           "penibilite"
         ]
@@ -373,7 +377,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Climat reconnu ; refus écologie punitive (ZFE, taxe carbone, Green Deal) ; priorité pouvoir d’achat.",
+      "position": "Le Rassemblement national reconnaît le dérèglement climatique, mais refuse ce qu’il appelle l’écologie punitive, notamment les zones à faibles émissions, une taxe carbone trop lourde pour les ménages et le Green Deal européen tel qu’il est conçu.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -385,7 +389,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Opposition fréquente aux contraintes (ZFE, etc.) au nom du pouvoir d’achat. Soulage court terme certains ménages ; augmente le risque climatique et sanitaire local (air).",
+      "analysis": "La suppression de ces dispositifs réduit les coûts immédiats pour les ménages, notamment ceux qui dépendent de la voiture. Les zones à faibles émissions visent la pollution de l’air, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France. Le Haut Conseil pour le climat souligne que la neutralité climatique exige aussi des investissements, ce qui pose la question des politiques de substitution.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -403,8 +407,8 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Alourdissement annoncé sur les très hauts patrimoines ; priorité nationale sur certaines aides (transmission « pour les Français » selon les formulations RN).",
-      "forYou": "Effet dépend du niveau de patrimoine et du statut ; pas un allègement général type LR/Ensemble.",
+      "position": "Le Rassemblement national annonce un alourdissement sur les très hauts patrimoines et la priorité nationale pour certaines aides, avec une transmission présentée « pour les Français ».",
+      "forYou": "L’effet dépend du niveau de votre patrimoine, sans allègement général comme chez d’autres partis.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -419,7 +423,7 @@
         "label": "NokxiHub — Héritage / succession 2027",
         "url": "https://www.nokxihub.com/presidentielle-2027/heritage-succession/"
       },
-      "analysis": "Pas de durcissement redistributif majeur affiché. Statu quo favorable aux patrimoines déjà constitués.",
+      "analysis": "Les sources relevées ne détaillent pas de réforme majeure des droits de succession ou du patrimoine. Les patrimoines sont très concentrés selon l’Insee, et l’effet redistributif dépendrait du seuil et de l’assiette retenus. Une priorité fondée sur la nationalité en matière de transmission serait difficile à concilier avec le droit constitutionnel et européen.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -437,8 +441,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Sécurité définie surtout par le contrôle migratoire et la priorité nationale : protéger « les Français » via frontières, expulsion, fermeté — plutôt que via la prévention sociale universelle.",
-      "analysis": "Cadre où l’insécurité est lue comme un problème d’identité et de flux. Cela peut mobiliser électoralement, mais les données de victimisation montrent une réalité plus locale (densité urbaine, inégalités) que purement migratoire. Une politique centrée sur l’exclusion risque d’accroître la polarisation sans traiter les causes structurelles de l’insécurité quotidienne.",
+      "position": "Le Rassemblement national définit la sécurité surtout par le contrôle migratoire et la priorité nationale, avec des frontières renforcées, des expulsions et une réponse pénale ferme.",
+      "analysis": "Les étrangers apparaissent plus souvent parmi les personnes mises en cause dans les statistiques du ministère de l’Intérieur, mais l’écart s’explique en partie par l’âge, le sexe et la situation sociale, selon les recherches disponibles, et par l’activité de police. Les enquêtes de victimisation de l’Insee montrent que de nombreuses violences se produisent dans le cercle proche, ce que cette approche traite moins directement. Les politiques de sécurité efficaces combinent en général contrôle et prévention locale, selon le CESDIP.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -449,22 +453,16 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete"
-      ]
+      ],
+      "forYou": "Pas de gain matériel démontré pour votre profil : le cadre lie surtout sécurité et migration, alors que les données de victimisation pointent surtout le cercle proche, le foyer et, pour une part des violences, les interactions avec les forces de l’ordre — pas un effet « immigration → sécurité » établie."
     },
     {
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Frontières, priorité nationale, moindre multilatéralisme climatique ; lecture sécuritaire des migrations.",
+      "position": "Le Rassemblement national met en avant les frontières, la priorité nationale, un moindre multilatéralisme climatique et une lecture sécuritaire des migrations.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -478,7 +476,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Souverainisme et frontières comme sécurité. Peut réduire certains risques perçus de flux ; fragilise les coopérations qui mutualisent la défense et le climat.",
+      "analysis": "Cette approche accorde plus de poids aux décisions nationales et au contrôle des flux, en lien avec la sécurité intérieure. Elle peut réduire certaines dépendances, mais limiter aussi les coopérations multilatérales sur la défense, le climat et le commerce. Les effets dépendent donc de la capacité à obtenir des accords bilatéraux ou européens.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -489,8 +487,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Priorité nationale, suppression du droit du sol (selon textes), expulsion, asile très restreint.",
-      "analysis": "Cœur doctrinal ; faisabilité UE/Constitution et effets économiques contestés.",
+      "position": "Le Rassemblement national veut appliquer la priorité nationale, restreindre fortement l’asile, accélérer les expulsions et supprimer le droit du sol selon les textes relevés.",
+      "analysis": "Ces mesures constituent le cœur du programme, mais leur faisabilité dépend du droit constitutionnel et européen, notamment du principe d’égalité, de la Convention européenne des droits de l’homme et du droit d’asile. La suppression du droit du sol, déjà restreint à Mayotte depuis 2018, impliquerait une révision de la loi, voire de la Constitution. Les effets économiques sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde budgétaire de l’immigration proche de zéro en moyenne.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -517,8 +515,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Laïcité instrumentalisée contre l’islam politique selon la ligne ; continuité 1905 revendiquée.",
-      "analysis": "Lecture identitaire de la laïcité — polarisante.",
+      "position": "Le Rassemblement national mobilise la laïcité contre l’islam politique, tout en revendiquant la continuité avec la loi de 1905.",
+      "analysis": "La loi de 1905 garantit la liberté de conscience et la neutralité de l’État, et l’extension éventuelle de restrictions à des pratiques religieuses précises devrait respecter le contrôle du Conseil constitutionnel et de la Cour européenne des droits de l’homme. Des enquêtes comme Trajectoires et origines de l’Insee et de l’Ined et celles du Défenseur des droits documentent des discriminations liées à l’origine ou à la religion supposée. Les partisans de cette orientation y voient une protection de la neutralité publique et des libertés individuelles, alors que ses critiques y lisent un risque pour la liberté religieuse.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -528,11 +526,6 @@
       "source": {
         "label": "Les Échos — programmes déchiffrés",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
-      },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
       },
       "orientationTags": [
         "laicite_ferme"
@@ -542,8 +535,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "Référendum, RIC sélectif, présidentialisme populaire.",
-      "analysis": "Démocratie directe partielle ; risques majoritaires.",
+      "position": "Le Rassemblement national propose un recours sélectif au référendum, notamment d’initiative populaire, et un renforcement de l’exécutif.",
+      "analysis": "Le référendum permet de trancher directement des questions de société, mais un texte adopté par le peuple reste soumis, selon les cas, au respect de la Constitution et des engagements européens de la France. Son effet dépend des modalités d’initiative, de son champ et du rôle du Conseil constitutionnel. L’équilibre des pouvoirs dépend donc de ces garde-fous.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -554,21 +547,17 @@
         "label": "Les Échos — programmes déchiffrés",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "souverainete"
-      ]
+      ],
+      "forYou": "Cette orientation touche les règles du jeu démocratique et n’a pas d’effet chiffrable sur votre revenu."
     },
     {
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "Europe des nations, frein aux élargissements, renégociation.",
-      "analysis": "Souverainisme vs accès marché/fonds.",
+      "position": "Le Rassemblement national défend une Europe des nations, s’oppose aux nouveaux élargissements et réclame une renégociation des règles.",
+      "analysis": "Une renégociation suppose l’accord des autres États membres et, souvent, une révision des traités à l’unanimité. L’accès au marché unique et aux fonds européens, notamment la politique agricole commune, dépend du respect de règles communes. La France contribue nettement plus au budget de l’Union qu’elle n’en reçoit, ce que le programme met en balance avec ces avantages.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -592,8 +581,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Priorité nationale sur le logement social, construction.",
-      "analysis": "File d’attente réordonnée ; volume global non garanti.",
+      "position": "Le Rassemblement national instaure une priorité nationale pour l’accès au logement social et encourage la construction.",
+      "analysis": "Réserver l’accès aux « nationaux » modifie l’ordre de la file d’attente mais n’augmente pas le parc, alors que la demande de logement social dépasse largement l’offre annuelle (USH, SDES). Sans construction nette et sans libération du foncier en zone tendue, la priorisation redistribue la pénurie plus qu’elle ne la résout. Les ménages exclus de la priorité nationale y perdent immédiatement de l’accès.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -618,8 +607,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Armée, frontières, souveraineté.",
-      "analysis": "Cohérent avec la doctrine ; budget à arbitrer.",
+      "position": "Le Rassemblement national met en avant l’armée, les frontières et la souveraineté.",
+      "analysis": "Cet engagement est cohérent avec la doctrine du parti, mais son financement reste à préciser dans un cadre de recentrage budgétaire. La loi de programmation militaire 2024-2030 prévoit déjà 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. La place de la France dans les structures de commandement atlantiques et dans les coopérations européennes reste un point d’arbitrage.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -643,33 +632,29 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Continuité nationale, lutte immigration.",
-      "analysis": "Spécificités ultramarines souvent sous-traitées.",
+      "position": "Le Rassemblement national met en avant la continuité nationale et la lutte contre l’immigration dans les territoires ultramarins.",
+      "analysis": "L’Insee relève un taux de pauvreté élevé, un chômage supérieur à la moyenne et une vie plus chère dans les territoires d’outre-mer, qui ne sont pas au centre du programme. À Mayotte, une part importante de la population est de nationalité étrangère, ce qui explique l’accent mis sur l’immigration. Les mesures de développement économique et social spécifiques sont peu détaillées.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "Les Échos — programmes déchiffrés",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "recentrage"
-      ]
+      ],
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Fermeté, peines planchers / exécution, moyens police.",
-      "analysis": "Signal dissuasif ; saturation carcérale.",
+      "position": "Le Rassemblement national veut davantage de fermeté pénale, des peines planchers, une meilleure exécution des peines et plus de moyens pour la police.",
+      "analysis": "Les peines planchers, appliquées de 2007 à 2014, n’ont pas montré d’effet dissuasif clairement établi dans les évaluations disponibles. Les travaux de criminologie indiquent que la certitude de la sanction compte davantage que sa durée, et la surpopulation carcérale limite l’exécution effective des peines. Les moyens de la justice et de l’administration pénitentiaire sont donc déterminants.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -680,25 +665,47 @@
         "label": "Les Échos — programmes déchiffrés",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete_militaire"
-      ]
+      ],
+      "forYou": "Impact personnalisé non calculé : sans connaître vos liens concrets avec la justice (victime, mis en cause, proche détenu, litige…), un « positif / négatif pour vous » serait arbitraire. L’orientation politique reste comparable ; l’effet matériel, non."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Le Rassemblement national ne fait pas de la lutte contre les discriminations un axe central et met en avant la priorité nationale, l’identité nationale et la laïcité.",
+      "analysis": "Les distinctions de traitement selon la nationalité sont possibles dans certains cas, mais le Conseil constitutionnel et le droit européen en limitent le champ. Des enquêtes de la CNCDH, du Défenseur des droits et des études par testing documentent des écarts à l’embauche, au logement et lors des contrôles selon l’origine ou l’apparence. Les politiques ciblées de lutte contre ces écarts ne figurent pas parmi les mesures relevées.",
+      "tone": "defavorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "Les Échos — programmes déchiffrés",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      },
+      "orientationTags": [
+        "statu_quo_egalite"
+      ],
+      "benefitHints": {
+        "hurts": [
+          "discrimine_apparence"
+        ]
+      },
+      "forYou": "Les sources relevées ne prévoient pas de mesure spécifique de lutte contre les discriminations à l’origine ou à l’apparence."
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Financement via recentrage prestations + priorité ; critiques fortes sur les trous.",
-      "analysis": "Principale faille soulignée par adversaires et presse éco : promesses vs recettes crédibles.",
+      "position": "Le Rassemblement national finance son programme par le recentrage des prestations et la priorité nationale.",
+      "analysis": "Les chiffrages indépendants, comme ceux de l’Institut Montaigne, de l’OFCE ou de la presse économique, estiment que les recettes attendues de ces mesures sont inférieures aux dépenses de plusieurs promesses. Les économies dépendent de la faisabilité juridique et du nombre réel de bénéficiaires concernés. Le principal point de discussion est donc l’écart entre promesses et financements.",
       "tone": "defavorable",
-      "exists": false,
+      "exists": true,
       "highlight": true,
       "exposes": [
         "tous"
@@ -722,8 +729,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emploi par préférence nationale et réindustrialisation.",
-      "analysis": "Effet net emploi empiriquement disputé.",
+      "position": "Le Rassemblement national veut favoriser l’emploi par la préférence nationale et la réindustrialisation.",
+      "analysis": "La préférence nationale à l’embauche se heurte au principe de non-discrimination et au droit européen, et son effet sur l’emploi global est débattu, car elle réaffecte des postes plus qu’elle n’en crée. La réindustrialisation peut créer des emplois, mais suppose des investissements, des compétences et des débouchés. L’OFCE et l’Insee relèvent que les créations d’emploi dépendent surtout de l’activité et de la compétitivité.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,

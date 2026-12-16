@@ -42,6 +42,10 @@ export interface FiscalImpact {
   source?: SourceRef
 }
 
+function absLabel(n: number): string {
+  return `${Math.abs(n)} €`
+}
+
 function annualIr(taxableAnnual: number, brackets: IrBracket[], multiplier = 1): number {
   let remaining = Math.max(0, taxableAnnual)
   let prev = 0
@@ -153,7 +157,30 @@ export function computeFiscalImpact(
     (today.csgMonthly - csgParty) +
     bonus
 
-  const sign = disposableDeltaMonthly >= 0 ? '+' : '−'
+  const rounded = Math.round(disposableDeltaMonthly)
+  const abs = Math.abs(rounded)
+  // disposableDelta > 0 ⇒ prélèvements (IR/CSG) en baisse nette pour vous.
+  let display: string
+  if (abs < 1) {
+    display = '≈ même niveau de prélèvements / mois'
+  } else if (rounded > 0) {
+    display = `${abs} €/mois de prélèvements en moins`
+  } else {
+    display = `${abs} €/mois de prélèvements en plus`
+  }
+
+  const irDelta = Math.round(today.irMonthly - irParty)
+  const csgDelta = Math.round(today.csgMonthly - csgParty)
+  const detailParts = [
+    irDelta !== 0
+      ? `IR ${irDelta > 0 ? absLabel(irDelta) + ' en moins' : absLabel(irDelta) + ' en plus'}`
+      : null,
+    csgDelta !== 0
+      ? `CSG ${csgDelta > 0 ? absLabel(csgDelta) + ' en moins' : absLabel(csgDelta) + ' en plus'}`
+      : null,
+    bonus !== 0 ? `autre +${Math.round(bonus)} €` : null,
+  ].filter(Boolean)
+
   return {
     label: rule.label,
     irMonthlyToday: today.irMonthly,
@@ -161,8 +188,10 @@ export function computeFiscalImpact(
     csgMonthlyToday: today.csgMonthly,
     csgMonthlyParty: csgParty,
     disposableDeltaMonthly,
-    display: `${sign}${Math.round(Math.abs(disposableDeltaMonthly))} €/mois vs aujourd’hui`,
-    note: `${rule.label}. ${fiscal.note}`,
+    display,
+    note: `${rule.label}. ${
+      detailParts.length ? `Détail : ${detailParts.join(' · ')}. ` : ''
+    }${fiscal.note}`,
     source: rule.source,
   }
 }

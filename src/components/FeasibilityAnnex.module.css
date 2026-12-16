@@ -1,8 +1,47 @@
 .body {
   display: flex;
   flex-direction: column;
-  gap: 0.65rem;
+  gap: 0.55rem;
   margin: 0;
+  min-height: 0;
+  height: 100%;
+}
+
+.introDetails {
+  flex: 0 0 auto;
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  background: color-mix(in srgb, var(--surface) 70%, #eef2f5);
+  padding: 0 0.65rem;
+}
+
+.introSummary {
+  cursor: pointer;
+  list-style: none;
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--ink);
+  padding: 0.45rem 0;
+}
+
+.introSummary::-webkit-details-marker {
+  display: none;
+}
+
+.introSummary::before {
+  content: '▸ ';
+  color: var(--muted);
+}
+
+.introDetails[open] .introSummary::before {
+  content: '▾ ';
+}
+
+.introBody {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  padding-bottom: 0.55rem;
 }
 
 .intro,
@@ -22,26 +61,42 @@
 .legend {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.45rem 1rem;
+  gap: 0.35rem 1rem;
   font-size: 0.76rem;
   color: var(--muted);
 }
 
 .tableScroll {
+  display: none;
+  flex: 1 1 auto;
+  min-height: 0;
   overflow: auto;
-  max-height: min(58dvh, 28rem);
   -webkit-overflow-scrolling: touch;
+  overscroll-behavior: contain;
+  touch-action: pan-x pan-y;
   border-radius: 8px;
   border: 1px solid var(--border);
   background: var(--surface);
 }
 
+.scrollHint {
+  display: none;
+  position: sticky;
+  left: 0;
+  z-index: 6;
+  padding: 0.35rem 0.55rem;
+  font-size: 0.72rem;
+  color: var(--muted);
+  background: color-mix(in srgb, var(--surface) 80%, #dfe6ec);
+  border-bottom: 1px solid var(--border);
+}
+
 .table {
-  width: 100%;
+  width: max-content;
+  min-width: 100%;
   border-collapse: separate;
   border-spacing: 0;
   font-size: 0.78rem;
-  min-width: 640px;
 }
 
 .table th,
@@ -131,6 +186,8 @@
 .missing {
   color: var(--muted);
   font-style: italic;
+  margin: 0;
+  font-size: 0.8rem;
 }
 
 .chip {
@@ -159,20 +216,107 @@
   color: #9b2c2c;
 }
 
-@media (max-width: 720px) {
+/* —— Mobile : cartes —— */
+.mobileList {
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+  flex: 1 1 auto;
+  min-height: 0;
+  overflow: auto;
+  -webkit-overflow-scrolling: touch;
+  padding-bottom: 0.25rem;
+}
+
+.mobileTheme {
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  background: var(--surface);
+  padding: 0.55rem 0.65rem 0.35rem;
+}
+
+.mobileThemeTitle {
+  margin: 0 0 0.45rem;
+  font-size: 0.88rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+
+.mobileCard {
+  padding: 0.45rem 0;
+  border-top: 1px solid var(--border);
+}
+
+.mobileParty {
+  font-weight: 750;
+  font-size: 0.84rem;
+  margin-bottom: 0.3rem;
+}
+
+.mobileChips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem 0.65rem;
+  align-items: center;
+  font-size: 0.72rem;
+  color: var(--muted);
+}
+
+.mobileChips em {
+  font-style: normal;
+  font-weight: 650;
+  margin-right: 0.2rem;
+}
+
+.mobileNote {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  color: var(--ink-soft);
+}
+
+/* Tablette / desktop : tableau */
+@media (min-width: 720px) {
   .tableScroll {
-    max-height: min(50dvh, 22rem);
+    display: block;
+    max-height: min(62dvh, 32rem);
   }
 
-  .colSection,
-  .sectionCell {
-    min-width: 6.5rem;
-    max-width: 7rem;
+  .mobileList {
+    display: none;
+  }
+}
+
+/* Écran court / paysage : maximiser la zone utile (intro repliée via JS) */
+@media (max-height: 520px) {
+  .tableScroll {
+    max-height: none;
+    flex: 1 1 auto;
   }
 
-  .colParty,
-  .partyCell {
-    left: 6.5rem;
-    min-width: 4.5rem;
+  .mobileList {
+    max-height: none;
+  }
+}
+
+@media (orientation: landscape) and (max-height: 520px) and (min-width: 560px) {
+  .tableScroll {
+    display: block;
+    flex: 1 1 auto;
+    max-height: none;
+  }
+
+  .scrollHint {
+    display: block;
+  }
+
+  .mobileList {
+    display: none;
+  }
+}
+
+@media (min-width: 720px) and (max-width: 900px) {
+  .scrollHint {
+    display: block;
   }
 }

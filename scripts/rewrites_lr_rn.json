@@ -1,0 +1,230 @@
+{
+  "lr": {
+    "indexation_salaires": {
+      "position": "Les Républicains refusent toute indexation automatique des salaires sur les prix et privilégient la négociation, avec la priorité donnée à l’équilibre des comptes publics.",
+      "analysis": "Sans mécanisme d’indexation, la protection contre l’inflation repose sur les négociations de branche et d’entreprise, ainsi que sur la revalorisation légale du Smic, seul salaire indexé. Les travaux de l’Insee montrent que les salaires moyens rattrapent l’inflation avec retard, ce qui pénalise surtout les salariés proches du Smic ou peu couverts par la négociation. L’avantage invoqué est la maîtrise du coût du travail et le risque limité de boucle prix-salaires.",
+      "forYou": "Votre salaire ne suivrait les prix que si votre employeur ou votre branche le négocie."
+    },
+    "indexation_pensions": {
+      "position": "L’indexation des pensions sur les prix n’est pas présentée comme intangible face aux économies budgétaires. Une part de capitalisation est prévue pour les nouveaux entrants.",
+      "analysis": "Les pensions du régime général sont aujourd’hui revalorisées sur l’inflation, et leur gel ou leur sous-indexation constitue l’un des leviers d’économies les plus rapides identifiés par le COR et la Cour des comptes. Le niveau de vie des retraités modestes, qui ont peu de capacité d’épargne, serait alors le plus exposé à un décrochage progressif. La capitalisation suppose pour sa part de financer la transition, car les cotisations des actifs paient simultanément les pensions actuelles et l’épargne future.",
+      "forYou": "Votre niveau de vie à la retraite dépendrait davantage de votre épargne et moins d’une indexation publique garantie."
+    },
+    "ecart_salaires": {
+      "position": "Aucun plafonnement de l’écart de rémunération au sein des entreprises n’est envisagé, notamment pas le ratio de 1 à 20.",
+      "analysis": "La rémunération des dirigeants reste fixée par les conseils d’administration et, pour les sociétés cotées, soumise au vote consultatif des actionnaires. Les partisans de cette liberté invoquent l’attractivité des talents et la concurrence internationale, alors que les critiques, appuyés sur des travaux de l’OCDE et de l’Institut des politiques publiques, soulignent l’acceptabilité sociale des écarts extrêmes. Un plafond légal se heurterait par ailleurs à des risques de contournement par des filiales ou des revenus du capital."
+    },
+    "duree_travail": {
+      "position": "Les Républicains veulent sortir du cadre unique des 35 heures et laisser la durée du travail se fixer par accord collectif. Un référentiel annuel d’environ 1 623 heures est évoqué.",
+      "analysis": "Ce volume est proche de la durée légale annuelle de 1 607 heures, de sorte que l’effet dépendra des accords conclus branche par branche plutôt que de la règle elle-même. La Dares observe déjà que les salariés à temps complet travaillent en moyenne davantage que 35 heures hebdomadaires, notamment les cadres. Plus d’heures augmentent l’offre de travail et les cotisations, mais soulèvent des questions de santé au travail, de rémunération des heures supplémentaires et de rapport de forces entre salariés et employeurs selon les secteurs.",
+      "forYou": "Votre durée de travail pourrait dépasser 35 heures si votre branche ou votre entreprise le négocie."
+    },
+    "fiscalite": {
+      "position": "La ligne fiscale repose sur la baisse de la dépense publique et sur l’incitation à l’épargne retraite privée.",
+      "analysis": "Une politique centrée sur l’offre vise à soutenir l’investissement et l’emploi en allégeant les prélèvements, au prix d’un moindre financement de la redistribution. Les études de l’Insee et de l’Institut des politiques publiques indiquent que les baisses d’impôts non compensées bénéficient plus aux ménages aisés, tandis que les économies de dépenses touchent davantage les ménages modestes. Le rendement dépend de la capacité à réaliser réellement les économies annoncées.",
+      "forYou": "Vous bénéficieriez de moins de redistribution publique et d’incitations à constituer une épargne individuelle."
+    },
+    "financement": {
+      "position": "Le financement repose sur environ 40 milliards d’euros d’économies en cinq ans, sur un travail plus long entre 63 et 65 ans et sur une part de capitalisation pour les nouveaux entrants, de 25 à 30 % de la pension à terme.",
+      "analysis": "Le report de l’âge est le levier le plus rentable à court terme selon le COR, mais son rendement diminue si le chômage des seniors, l’invalidité ou l’inaptitude augmentent. Les économies de dépense sociale réduisent le déficit à condition d’être effectivement votées, ce qui a été historiquement difficile, et peuvent peser sur la demande des ménages modestes. La capitalisation transfère le risque de marché vers les ménages et profite surtout aux carrières stables et aux revenus élevés.",
+      "forYou": "Le financement passe surtout par un départ plus tardif et par une part privée de la retraite."
+    },
+    "penibilite": {
+      "position": "Les Républicains proposent un âge minimal de 63 ans avec un taux plein à 65 ans, évolutif, et un départ à 63 ans pour les carrières longues complètes.",
+      "analysis": "Le programme ne prévoit pas de compensation spécifique de l’usure professionnelle au-delà des carrières longues. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers que chez les cadres, de sorte que le recul de l’âge pèse davantage sur les métiers physiques. La décote prévue, de 7 % par année manquante, renchérit fortement un départ avant le taux plein.",
+      "forYou": "Partir avant 65 ans coûterait cher en décote, même dans un métier pénible."
+    },
+    "services_publics": {
+      "position": "Les Républicains veulent réduire la dépense sociale et accorder une place croissante à la capitalisation privée pour la retraite.",
+      "analysis": "Le recentrage de la dépense publique vise à diminuer le poids des prélèvements obligatoires, qui figurent parmi les plus élevés de l’OCDE. Le programme ne précise pas encore quels services seraient concernés, ce qui limite l’évaluation de leur effet territorial. Les rapports de la Cour des comptes soulignent qu’une baisse de la dépense affecte l’accessibilité des services dans les territoires peu denses et pour les ménages modestes, sauf gains d’efficience démontrés.",
+      "forYou": "Si vous avez de faibles revenus et peu d’épargne, vous seriez plus exposé à une contraction des services publics."
+    },
+    "sante": {
+      "position": "Les Républicains prévoient des économies sur la protection sociale et écartent un remboursement intégral par l’Assurance maladie.",
+      "analysis": "Les complémentaires santé prennent déjà en charge environ 12 % de la dépense de soins selon la Drees, et un recul de la Sécurité sociale accroîtrait leur rôle ainsi que les primes. Cette évolution déplace le risque financier vers les ménages et peut conduire au renoncement aux soins des plus modestes. Les partisans d’une maîtrise de la dépense mettent en avant la nécessité de contenir le déficit de l’Assurance maladie.",
+      "forYou": "La part de vos dépenses de santé à votre charge pourrait augmenter."
+    },
+    "mobilite": {
+      "position": "L’ascension sociale est surtout conçue par le travail prolongé et l’épargne plutôt que par un grand plan éducatif ou culturel redistributif.",
+      "analysis": "Les études de l’Insee et de l’OCDE sur la mobilité intergénérationnelle montrent que l’origine sociale reste fortement liée au niveau de diplôme et de revenu en France. Cette approche mise sur la responsabilité individuelle, mais ne traite pas directement les inégalités scolaires et territoriales. Elle repose aussi sur le maintien de filets sociaux pour les ménages sans capacité d’épargne.",
+      "forYou": "Sans capacité d’épargne, l’ascension sociale serait plus difficile si les protections publiques diminuent."
+    },
+    "ecologie": {
+      "position": "Les Républicains défendent une adaptation progressive, la suppression des zones à faibles émissions, une remise en cause forte du Pacte vert européen et le recours au nucléaire.",
+      "analysis": "Les zones à faibles émissions visent à réduire les particules fines, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France, mais elles pèsent sur les ménages qui ne peuvent pas renouveler leur véhicule. Le nucléaire contribue à une électricité très peu carbonée, alors que la neutralité climatique suppose aussi de réduire les émissions des transports et des bâtiments, ce que le Haut Conseil pour le climat juge insuffisant au rythme actuel. L’allègement des contraintes réduit le coût immédiat mais accroît les coûts d’adaptation futurs."
+    },
+    "heritage": {
+      "position": "Un « choc de transmission » exonérerait les dons jusqu’à 150 000 euros avant 30 ans et 100 000 euros avant 40 ans, et une baisse des droits de succession est promise.",
+      "analysis": "Les patrimoines sont très concentrés et l’héritage représente une part croissante du patrimoine des ménages selon l’Insee et le Conseil d’analyse économique. Alléger les droits favorise la transmission précoce et le maintien du capital dans les familles, mais accroît l’écart de départ entre ceux qui reçoivent et ceux qui ne reçoivent pas. La mesure réduit les recettes de l’État, dont l’ampleur dépend du seuil et du nombre de ménages concernés.",
+      "forYou": "Cette mesure est surtout favorable si vous souhaitez transmettre tôt à vos enfants ou petits-enfants."
+    },
+    "securite": {
+      "position": "La sécurité est pensée d’abord comme l’autorité de l’État, avec fermeté pénale, soutien aux forces de l’ordre et lien établi entre immigration et sécurité.",
+      "analysis": "La criminologie, notamment les travaux du CESDIP, indique que la certitude et la rapidité de la sanction dissuadent davantage que la sévérité des peines. L’efficacité dépend donc des moyens de la police et de la justice autant que du niveau des peines. Les facteurs sociaux, comme l’échec scolaire, la ségrégation urbaine ou les violences intrafamiliales, interviennent aussi dans la délinquance, ce que les politiques de prévention visent à traiter."
+    },
+    "geopolitique": {
+      "position": "Les Républicains défendent la souveraineté nationale et le réalisme stratégique, avec une moindre intégration européenne sur le climat.",
+      "analysis": "Une posture de souveraineté peut renforcer la liberté d’action de la France, notamment sur la dissuasion nucléaire et la diplomatie. Elle peut en revanche limiter le poids collectif de l’Union européenne face à d’autres puissances, qui repose sur des positions communes. Le dosage dépend des dossiers, entre défense, commerce, énergie et climat."
+    },
+    "immigration": {
+      "position": "Les Républicains veulent réduire les flux migratoires, restreindre l’asile, réserver certaines prestations aux nationaux et accélérer les expulsions.",
+      "analysis": "Les effets budgétaires de l’immigration sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde proche de zéro en moyenne et des écarts selon l’âge, le niveau d’emploi et la durée de présence. La priorité nationale, même atténuée, se heurte au principe constitutionnel d’égalité et au droit de l’Union européenne, ce qui conditionne sa faisabilité sans révision. Les expulsions dépendent aussi de la coopération des pays d’origine, comme le montrent les faibles taux d’exécution des obligations de quitter le territoire."
+    },
+    "laicite": {
+      "position": "Les Républicains associent la laïcité à l’autorité de l’État, avec une fermeté particulière dans le cadre scolaire.",
+      "analysis": "Le cadre légal actuel combine la loi de 1905, la loi de 2004 sur les signes religieux à l’école et la loi de 2021 confortant le respect des principes de la République. Une extension des règles de neutralité suppose de respecter la liberté de conscience protégée par la Constitution et la Convention européenne des droits de l’homme. Le débat porte sur la frontière entre la neutralité de l’État et la régulation des pratiques privées."
+    },
+    "institutions": {
+      "position": "Les Républicains défendent l’autorité de l’État et s’opposent à une proportionnelle intégrale.",
+      "analysis": "Le scrutin majoritaire à deux tours favorise des majorités de gouvernement stables, mais produit des écarts entre voix et sièges. La proportionnelle accroît la représentativité, mais impose des coalitions et peut ralentir la décision. Le maintien du régime actuel conserve le poids de l’exécutif sous la Ve République."
+    },
+    "europe": {
+      "position": "Les Républicains défendent une Europe des nations avec moins de normes, sans fédéralisme.",
+      "analysis": "Une plus grande marge nationale permet d’adapter certaines règles, mais la majorité des normes du marché unique relève du droit européen, dont la dérogation suppose une négociation ou une renégociation des traités. L’accès au marché unique, qui concentre une large part du commerce extérieur français, suppose de respecter ses règles. La contribution nette de la France au budget européen reste un autre point d’arbitrage."
+    },
+    "logement": {
+      "position": "Les Républicains veulent libérer la construction en allégeant les normes et faciliter l’accession à la propriété.",
+      "analysis": "Une réduction des normes peut abaisser le coût et les délais de construction, mais son effet sur les prix dépend surtout du foncier et de la demande dans les zones tendues. Les études de l’Insee et de la Cour des comptes indiquent que les aides personnelles et le logement social jouent un rôle majeur pour les ménages modestes. Une baisse de ces aides, si elle était prévue, réduirait leur solvabilité même avec une offre plus abondante."
+    },
+    "defense": {
+      "position": "Les Républicains veulent un effort de défense accru, la préservation de la souveraineté et le maintien dans l’OTAN.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. Financer cet effort suppose des arbitrages avec les autres dépenses ou des recettes nouvelles, d’autant que le programme prévoit par ailleurs de réduire la dépense publique. Il reste aussi à préciser la part des équipements produits nationalement ou en coopération européenne."
+    },
+    "outre_mer": {
+      "position": "Les Républicains mettent en avant l’ordre républicain et le développement économique des territoires ultramarins.",
+      "analysis": "Les territoires d’outre-mer cumulent un taux de pauvreté élevé, un chômage supérieur à la moyenne et un coût de la vie plus haut selon l’Insee. Le renforcement de la sécurité traite une partie des attentes, mais l’investissement social, éducatif et en équipements est un autre levier important. Les mesures concrètes pour ces territoires sont peu détaillées dans les sources relevées.",
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
+    },
+    "justice_penale": {
+      "position": "Les Républicains veulent des peines effectivement exécutées, davantage de places de prison et une exécution plus stricte des peines.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne selon l’administration pénitentiaire, ce qui rend la construction de places au centre du dispositif. Les travaux de criminologie indiquent que l’effet dissuasif repose davantage sur la probabilité d’être sanctionné que sur la durée de la peine, et que les sorties sans accompagnement augmentent le risque de récidive. Le coût des places et le recrutement de personnel pénitentiaire en sont les principales contraintes."
+    },
+    "discriminations": {
+      "position": "Les Républicains défendent l’égalité républicaine et l’assimilation, avec une méfiance envers les approches communautaires ou intersectionnelles.",
+      "analysis": "L’universalisme garantit l’égalité formelle des citoyens devant la loi, mais la mesure des discriminations est limitée en France par l’interdiction des statistiques ethniques. Les enquêtes du Défenseur des droits, de l’Insee et les études de testing documentent pourtant des écarts à l’embauche, au logement et dans les contrôles d’identité. Les politiques ciblées sont ainsi moins développées dans cette approche, au profit de règles générales."
+    },
+    "coherence_budgetaire": {
+      "position": "Le programme repose sur des économies, un travail plus long et une baisse de la dépense publique.",
+      "analysis": "L’équilibre dépend de la réalisation d’économies d’ampleur, dont la Cour des comptes rappelle qu’elles sont difficiles à obtenir sans réformes structurelles précises. Les effets récessifs d’une consolidation rapide, mesurés par l’OFCE, peuvent réduire les recettes et ralentir le désendettement. La cohérence dépend donc du calendrier et de la composition des économies."
+    },
+    "emploi_macro": {
+      "position": "Les Républicains veulent soutenir l’emploi par l’offre de travail et la compétitivité des entreprises.",
+      "analysis": "Cette approche vise à relever le taux d’emploi, notamment des seniors, plus faible en France que dans la moyenne de l’OCDE. Elle repose sur l’hypothèse que l’offre de travail crée sa propre demande, ce que l’OFCE nuance en période de faible activité. La baisse de la dépense publique peut aussi réduire la demande intérieure à court terme."
+    }
+  },
+  "rn": {
+    "indexation_salaires": {
+      "position": "Le Rassemblement national n’envisage pas d’indexation généralisée des salaires sur les prix. Il évoque une conférence sociale sur les salaires.",
+      "analysis": "Sans indexation automatique, la protection contre l’inflation repose sur la négociation, sur le Smic, déjà revalorisé automatiquement, et sur d’éventuelles mesures ponctuelles. Les données de l’Insee montrent que les salaires moyens ajustent leur progression avec retard après un choc de prix. Le choix évite le risque de boucle prix-salaires, mais laisse les salariés les moins couverts par la négociation exposés à une baisse de pouvoir d’achat.",
+      "forYou": "Vos salaires ne seraient pas automatiquement ajustés à l’inflation."
+    },
+    "indexation_pensions": {
+      "position": "Le Rassemblement national défend, dans plusieurs textes, l’indexation des pensions sur l’inflation.",
+      "analysis": "Cette indexation est déjà la règle pour les pensions du régime général, et la préserver protège le pouvoir d’achat des retraités lors des poussées de prix. Le COR et la Cour des comptes rappellent qu’elle pèse sur les comptes en période d’inflation élevée, la charge étant alors financée par les cotisations, la dette ou d’autres économies. Elle s’oppose à une indexation sur les salaires, plus favorable en période de forte croissance salariale.",
+      "forYou": "Le pouvoir d’achat de votre pension serait protégé face aux prix."
+    },
+    "ecart_salaires": {
+      "position": "Le Rassemblement national ne prévoit pas de plafond d’écart de rémunération de 1 à 20 et évoque une conférence sociale sur les salaires.",
+      "analysis": "Les inégalités de rémunération internes aux entreprises ne constituent pas un axe central du programme. Le sujet relève donc de la gouvernance des entreprises et de la négociation collective. Les études de l’Insee sur la distribution des salaires montrent que les écarts se creusent surtout au sommet de l’échelle, notamment chez les dirigeants."
+    },
+    "duree_travail": {
+      "position": "Le Rassemblement national maintient les 35 heures, sans passage généralisé à 32 heures ni sortie du cadre actuel dans les sources relevées.",
+      "analysis": "Le statu quo laisse le partage du temps de travail inchangé, avec des heures supplémentaires et des accords d’entreprise comme variables d’ajustement. La Dares montre que la durée effective des salariés à temps complet dépasse souvent 35 heures, notamment pour les cadres. Le programme concentre son action sur l’emploi et la priorité nationale plutôt que sur la durée.",
+      "forYou": "La durée légale de 35 heures resterait inchangée."
+    },
+    "fiscalite": {
+      "position": "Le Rassemblement national exonérerait d’impôt sur le revenu les moins de 30 ans jusqu’à 4 Smic et appliquerait la priorité nationale à certaines aides.",
+      "analysis": "Moins de la moitié des foyers fiscaux étant imposables à l’impôt sur le revenu selon l’Insee, l’exonération profiterait surtout aux jeunes actifs ayant déjà des revenus suffisants, mais pas aux plus modestes. Un seuil d’âge crée aussi un effet de bord à 30 ans et un coût budgétaire de plusieurs milliards d’euros selon les chiffrages publics. Pour les aides, la priorité nationale se heurte au principe d’égalité et au droit européen, ce qui conditionne sa faisabilité.",
+      "forYou": "Si vous avez moins de 30 ans, vous pourriez bénéficier d’un gain fiscal. Certaines aides pourraient être réservées selon la nationalité."
+    },
+    "financement": {
+      "position": "Le Rassemblement national finance ses mesures par une réaffectation de dépenses, une décote plus forte, un recentrage de certaines prestations, la priorité nationale et une capitalisation partielle.",
+      "analysis": "Les gains attendus de la priorité nationale sont discutés par les économistes, car ils dépendent du nombre de bénéficiaires concernés et d’éventuels effets sur l’emploi et les recettes fiscales. Ils restent contraints par la Constitution et le droit européen. Recentrer les prestations réduit la dépense mais peut accroître la pauvreté, tandis que la capitalisation suppose de financer une période de transition. Le risque macroéconomique est que le départ anticipé promis ne soit pas couvert si les économies attendues ne se concrétisent pas.",
+      "forYou": "Un départ plus tôt serait compensé par des règles plus dures sur la décote, les trimestres et certaines prestations."
+    },
+    "penibilite": {
+      "position": "Le Rassemblement national supprime les critères actuels de pénibilité. Le départ anticipé dépend surtout de l’âge d’entrée dans l’emploi, avec un départ entre 60 et 62 ans selon le premier emploi.",
+      "analysis": "Le critère du premier emploi est simple à appliquer, mais ne mesure pas l’usure réelle du métier. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers et que la pénibilité s’accumule parfois en cours de carrière. Un salarié ayant commencé tard dans un métier physique ne serait donc pas couvert, alors qu’un salarié ayant commencé tôt dans un emploi peu pénible le serait.",
+      "forYou": "Dans un métier pénible, seul le début de votre carrière compterait pour un départ anticipé."
+    },
+    "services_publics": {
+      "position": "Le Rassemblement national recentre les prestations, ajoute un pilier privé de retraite et applique la priorité nationale à une partie de la dépense.",
+      "analysis": "Le recentrage vise à réduire la dépense en réservant les prestations à certains publics, notamment sous conditions de nationalité ou de ressources. Il peut diminuer les coûts, mais accroître le non-recours et la pauvreté parmi les personnes exclues, comme l’observent la Drees et la Cour des comptes pour les prestations sous condition. L’effet réel dépend des critères retenus, qui sont peu précisés dans les sources relevées.",
+      "forYou": "Si vous dépendez de minima sociaux ou d’aides, vous seriez exposé à un recentrage qui pourrait vous en exclure."
+    },
+    "sante": {
+      "position": "Le Rassemblement national écarte le remboursement à 100 % par la Sécurité sociale et combine financement croisé, capitalisation et recentrage.",
+      "analysis": "Le maintien du partage entre Assurance maladie et complémentaires laisse subsister un reste à charge qui varie selon les contrats, comme le montrent les données de la Drees. Le recentrage de certaines prestations pourrait créer un accès différencié aux soins selon les revenus. Les mesures de santé précises, par exemple sur le panier de soins ou les déserts médicaux, sont peu détaillées dans les sources relevées.",
+      "forYou": "Le reste à charge ne baisserait pas nettement pour les bas revenus, et le panier de soins pourrait être discuté."
+    },
+    "mobilite": {
+      "position": "Le Rassemblement national privilégie des mesures ciblées pour les jeunes, comme le permis et l’impôt sur le revenu, plutôt qu’un grand plan éducatif ou culturel.",
+      "analysis": "Les travaux de l’Insee et de l’OCDE montrent que l’origine sociale reste fortement corrélée au niveau de diplôme et de revenu en France. Des aides ciblées peuvent lever certains obstacles pratiques, mais n’agissent pas sur les inégalités scolaires. La priorité nationale pour l’emploi et les prestations modifie en outre l’accès aux droits selon la nationalité.",
+      "forYou": "Des leviers ciblés existent pour les jeunes, mais pas de stratégie large d’investissement culturel et éducatif."
+    },
+    "ecologie": {
+      "position": "Le Rassemblement national reconnaît le dérèglement climatique, mais refuse l’écologie punitive, notamment les zones à faibles émissions, la taxe carbone et le Pacte vert européen, et fait du pouvoir d’achat la priorité.",
+      "analysis": "La suppression de ces dispositifs réduit les coûts immédiats pour les ménages, notamment ceux qui dépendent de la voiture. Les zones à faibles émissions visent la pollution de l’air, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France. Le Haut Conseil pour le climat souligne que la neutralité climatique exige aussi des investissements, ce qui pose la question des politiques de substitution."
+    },
+    "heritage": {
+      "position": "Le Rassemblement national annonce un alourdissement sur les très hauts patrimoines et la priorité nationale pour certaines aides, avec une transmission présentée « pour les Français ».",
+      "analysis": "Les sources relevées ne détaillent pas de réforme majeure des droits de succession ou du patrimoine. Les patrimoines sont très concentrés selon l’Insee, et l’effet redistributif dépendrait du seuil et de l’assiette retenus. Une priorité fondée sur la nationalité en matière de transmission serait difficile à concilier avec le droit constitutionnel et européen.",
+      "forYou": "L’effet dépend du niveau de votre patrimoine, sans allègement général comme chez d’autres partis."
+    },
+    "securite": {
+      "position": "Le Rassemblement national définit la sécurité surtout par le contrôle migratoire et la priorité nationale, avec des frontières renforcées, des expulsions et une réponse pénale ferme.",
+      "analysis": "Les étrangers apparaissent plus souvent parmi les personnes mises en cause dans les statistiques du ministère de l’Intérieur, mais l’écart s’explique en partie par l’âge, le sexe et la situation sociale, selon les recherches disponibles, et par l’activité de police. Les enquêtes de victimisation de l’Insee montrent que de nombreuses violences se produisent dans le cercle proche, ce que cette approche traite moins directement. Les politiques de sécurité efficaces combinent en général contrôle et prévention locale, selon le CESDIP."
+    },
+    "geopolitique": {
+      "position": "Le Rassemblement national met en avant les frontières, la priorité nationale, un moindre multilatéralisme climatique et une lecture sécuritaire des migrations.",
+      "analysis": "Cette approche accorde plus de poids aux décisions nationales et au contrôle des flux, en lien avec la sécurité intérieure. Elle peut réduire certaines dépendances, mais limiter aussi les coopérations multilatérales sur la défense, le climat et le commerce. Les effets dépendent donc de la capacité à obtenir des accords bilatéraux ou européens."
+    },
+    "immigration": {
+      "position": "Le Rassemblement national veut appliquer la priorité nationale, restreindre fortement l’asile, accélérer les expulsions et supprimer le droit du sol selon les textes relevés.",
+      "analysis": "Ces mesures constituent le cœur du programme, mais leur faisabilité dépend du droit constitutionnel et européen, notamment du principe d’égalité, de la Convention européenne des droits de l’homme et du droit d’asile. La suppression du droit du sol, déjà restreint à Mayotte depuis 2018, impliquerait une révision de la loi, voire de la Constitution. Les effets économiques sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde budgétaire de l’immigration proche de zéro en moyenne."
+    },
+    "laicite": {
+      "position": "Le Rassemblement national mobilise la laïcité contre l’islam politique, tout en revendiquant la continuité avec la loi de 1905.",
+      "analysis": "La loi de 1905 garantit la liberté de conscience et la neutralité de l’État, et l’extension éventuelle de restrictions à des pratiques religieuses précises devrait respecter le contrôle du Conseil constitutionnel et de la Cour européenne des droits de l’homme. Des enquêtes comme Trajectoires et origines de l’Insee et de l’Ined et celles du Défenseur des droits documentent des discriminations liées à l’origine ou à la religion supposée. Les partisans de cette orientation y voient une protection de la neutralité publique et des libertés individuelles, alors que ses critiques y lisent un risque pour la liberté religieuse."
+    },
+    "institutions": {
+      "position": "Le Rassemblement national propose un recours sélectif au référendum, notamment d’initiative populaire, et un renforcement de l’exécutif.",
+      "analysis": "Le référendum permet de trancher directement des questions de société, mais un texte adopté par le peuple reste soumis, selon les cas, au respect de la Constitution et des engagements européens de la France. Son effet dépend des modalités d’initiative, de son champ et du rôle du Conseil constitutionnel. L’équilibre des pouvoirs dépend donc de ces garde-fous.",
+      "forYou": "Cette orientation touche les règles du jeu démocratique et n’a pas d’effet chiffrable sur votre revenu."
+    },
+    "europe": {
+      "position": "Le Rassemblement national défend une Europe des nations, s’oppose aux nouveaux élargissements et réclame une renégociation des règles.",
+      "analysis": "Une renégociation suppose l’accord des autres États membres et, souvent, une révision des traités à l’unanimité. L’accès au marché unique et aux fonds européens, notamment la politique agricole commune, dépend du respect de règles communes. La France contribue nettement plus au budget de l’Union qu’elle n’en reçoit, ce que le programme met en balance avec ces avantages."
+    },
+    "logement": {
+      "position": "Le Rassemblement national instaure une priorité nationale pour l’accès au logement social et encourage la construction.",
+      "analysis": "Réserver l’accès aux nationaux modifie l’ordre de la file d’attente mais n’augmente pas le parc, alors que plus de 2,6 millions de ménages sont demandeurs. Les besoins se concentrent dans les zones tendues, où l’offre est insuffisante. L’effet global dépend donc du volume de construction et de la compatibilité de la priorité avec l’égalité de traitement des résidents réguliers."
+    },
+    "defense": {
+      "position": "Le Rassemblement national met en avant l’armée, les frontières et la souveraineté.",
+      "analysis": "Cet engagement est cohérent avec la doctrine du parti, mais son financement reste à préciser dans un cadre de recentrage budgétaire. La loi de programmation militaire 2024-2030 prévoit déjà 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. La place de la France dans les structures de commandement atlantiques et dans les coopérations européennes reste un point d’arbitrage."
+    },
+    "outre_mer": {
+      "position": "Le Rassemblement national met en avant la continuité nationale et la lutte contre l’immigration dans les territoires ultramarins.",
+      "analysis": "L’Insee relève un taux de pauvreté élevé, un chômage supérieur à la moyenne et une vie plus chère dans les territoires d’outre-mer, qui ne sont pas au centre du programme. À Mayotte, une part importante de la population est de nationalité étrangère, ce qui explique l’accent mis sur l’immigration. Les mesures de développement économique et social spécifiques sont peu détaillées.",
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
+    },
+    "justice_penale": {
+      "position": "Le Rassemblement national veut davantage de fermeté pénale, des peines planchers, une meilleure exécution des peines et plus de moyens pour la police.",
+      "analysis": "Les peines planchers, appliquées de 2007 à 2014, n’ont pas montré d’effet dissuasif clairement établi dans les évaluations disponibles. Les travaux de criminologie indiquent que la certitude de la sanction compte davantage que sa durée, et la surpopulation carcérale limite l’exécution effective des peines. Les moyens de la justice et de l’administration pénitentiaire sont donc déterminants."
+    },
+    "discriminations": {
+      "position": "Le Rassemblement national ne fait pas de la lutte contre les discriminations un axe central et met en avant la priorité nationale, l’identité nationale et la laïcité.",
+      "analysis": "Les distinctions de traitement selon la nationalité sont possibles dans certains cas, mais le Conseil constitutionnel et le droit européen en limitent le champ. Des enquêtes de la CNCDH, du Défenseur des droits et des études par testing documentent des écarts à l’embauche, au logement et lors des contrôles selon l’origine ou l’apparence. Les politiques ciblées de lutte contre ces écarts ne figurent pas parmi les mesures relevées.",
+      "forYou": "Les sources relevées ne prévoient pas de mesure spécifique de lutte contre les discriminations à l’origine ou à l’apparence."
+    },
+    "coherence_budgetaire": {
+      "position": "Le Rassemblement national finance son programme par le recentrage des prestations et la priorité nationale.",
+      "analysis": "Les chiffrages indépendants, comme ceux de l’Institut Montaigne, de l’OFCE ou de la presse économique, estiment que les recettes attendues de ces mesures sont inférieures aux dépenses de plusieurs promesses. Les économies dépendent de la faisabilité juridique et du nombre réel de bénéficiaires concernés. Le principal point de discussion est donc l’écart entre promesses et financements."
+    },
+    "emploi_macro": {
+      "position": "Le Rassemblement national veut favoriser l’emploi par la préférence nationale et la réindustrialisation.",
+      "analysis": "La préférence nationale à l’embauche se heurte au principe de non-discrimination et au droit européen, et son effet sur l’emploi global est débattu, car elle réaffecte des postes plus qu’elle n’en crée. La réindustrialisation peut créer des emplois, mais suppose des investissements, des compétences et des débouchés. L’OFCE et l’Insee relèvent que les créations d’emploi dépendent surtout de l’activité et de la compétitivité."
+    }
+  }
+}

@@ -1,0 +1,213 @@
+{
+  "lfi": {
+    "indexation_salaires": {
+      "position": "LFI veut que les salaires du privé comme du public augmentent automatiquement avec l’inflation.",
+      "analysis": "Le SMIC est déjà revalorisé par la loi quand les prix montent, donc la mesure change surtout la situation des salariés situés au-dessus du salaire minimum. La France a connu une « échelle mobile » jusqu’en 1982-1983, abandonnée notamment par crainte de la boucle prix-salaires : les entreprises relèvent leurs prix, ce qui déclenche de nouvelles hausses de salaires. Les petites entreprises exposées à la concurrence internationale auraient le plus de mal à absorber ce surcoût, et l’indexation des salaires publics pèserait directement sur le budget de l’État."
+    },
+    "indexation_pensions": {
+      "position": "LFI vise une indexation des retraites sur l’évolution des salaires, plus favorable qu’une indexation sur les seuls prix, tout en évoquant l’inflation dans son budget intermédiaire.",
+      "analysis": "Quand les pensions suivent les prix, leur niveau relatif par rapport aux salaires baisse peu à peu, un décrochage que le Conseil d’orientation des retraites (COR) documente dans ses projections. Suivre les salaires évite ce glissement, mais coûte d’autant plus cher que les salaires réels progressent, ce qui exige davantage de cotisations, d’impôts ou de dette. Cette hausse de dépense s’ajoute au coût du retour de l’âge de départ à 60 ans, ce qui pose la question du financement d’ensemble du système."
+    },
+    "ecart_salaires": {
+      "position": "LFI propose de limiter à 1 pour 20 l’écart entre la plus haute et la plus basse rémunération d’une même entreprise, et de revaloriser les métiers majoritairement féminins.",
+      "analysis": "Dans de nombreuses grandes entreprises cotées, l’écart entre le dirigeant et le salaire moyen dépasse très largement 20, donc la règle changerait réellement les pratiques. Elle pourrait toutefois être contournée par la sous-traitance des emplois les moins payés ou par des rémunérations versées en dehors du salaire, comme les actions gratuites. Elle ne réduit ni les écarts entre entreprises ni ceux de patrimoine, et l’écart de rémunération entre femmes et hommes, de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, dépend surtout de la revalorisation effective des métiers féminisés."
+    },
+    "duree_travail": {
+      "position": "LFI veut faire respecter réellement les 35 heures, avec des heures supplémentaires mieux majorées, et passer à 32 heures dans les métiers pénibles ou de nuit, avec une extension possible par la négociation.",
+      "analysis": "Les évaluations de la Dares et de l’Insee attribuent plusieurs centaines de milliers d’emplois aux lois sur les 35 heures de 1998-2002, mais dans un contexte de modération salariale et d’allègements de cotisations. Une réduction à salaire maintenu augmente le coût de chaque heure travaillée, et les gains sont incertains là où les entreprises ne parviennent déjà pas à recruter ou où le travail est simplement plus intense. Cibler les métiers pénibles ou de nuit s’appuie sur des écarts d’espérance de vie et de santé bien établis, et limite le coût global par rapport à une baisse générale."
+    },
+    "fiscalite": {
+      "position": "LFI propose un impôt sur le revenu à 14 tranches et une taxation renforcée des hauts revenus et des gros patrimoines, dans le cadre d’une « révolution fiscale ».",
+      "analysis": "Moins d’un foyer fiscal sur deux paie aujourd’hui l’impôt sur le revenu, et les revenus du capital sont très concentrés en haut de la distribution, ce qui explique le choix de viser ces catégories. Les rendements dépendent de la réaction des contribuables : expatriation, optimisation, baisse de l’activité déclarée, que les travaux de l’Institut des politiques publiques (IPP) mesurent de façon variable selon les impôts. Une partie de la charge peut aussi être répercutée sur les salaires ou les prix, si bien que le bénéfice réel pour les bas revenus est moins direct que ne le laisse penser le taux affiché."
+    },
+    "financement": {
+      "position": "LFI finance ses mesures sociales par la hausse des salaires, qui élargit les cotisations, par une meilleure contribution des dividendes et des revenus du capital, par une fiscalité plus progressive et par la réduction d’exonérations jugées inefficaces.",
+      "analysis": "Le schéma suppose que les bases taxées restent en France et que l’emploi supporte la hausse du coût du travail, deux hypothèses qui ont fait l’objet de nombreuses évaluations contradictoires. Supprimer des exonérations de cotisations, qui représentent de l’ordre de 70 milliards d’euros par an selon la Cour des comptes, rapporterait beaucoup mais renchérirait le travail près du SMIC, où ces allègements ont été conçus pour soutenir l’emploi. Le rendement des taxes sur les patrimoines dépend de l’évasion et de la capacité de contrôle, et les règles européennes sur la concurrence et les mouvements de capitaux limitent la marge d’action nationale."
+    },
+    "penibilite": {
+      "position": "LFI veut rétablir la retraite à 60 ans avec 40 annuités et mieux reconnaître la pénibilité de certains métiers.",
+      "analysis": "L’écart d’espérance de vie entre cadres et ouvriers dépasse six ans pour les hommes à 35 ans selon l’Insee, et l’écart est plus grand encore pour l’espérance de vie sans incapacité, ce qui fonde l’argument d’équité. Mais un retour à 60 ans bénéficie à tous les assurés et pas seulement aux métiers pénibles, et il coûte cher : le gouvernement chiffrait l’économie de la réforme de 2023 à environ 18 milliards d’euros par an à l’horizon 2030. Le dispositif actuel de prévention de la pénibilité a été restreint en 2017, et tout système ciblé exige des critères d’exposition vérifiables pour éviter les contestations et les effets d’aubaine."
+    },
+    "services_publics": {
+      "position": "LFI veut renforcer les services publics, notamment l’école, la santé et les crèches, plutôt que de transférer leurs missions au secteur privé.",
+      "analysis": "Un service public plus étendu réduit ce que les ménages paient de leur poche et peut améliorer l’égalité des chances, à condition que la qualité suive. Le principal obstacle est la difficulté à recruter : les concours d’enseignants, les postes hospitaliers et les places en crèche souffrent déjà de pénuries de personnel, qui ne se règlent pas seulement par des budgets. Quand l’offre publique reste saturée, les ménages qui en ont les moyens se tournent vers le privé, ce qui peut accroître les inégalités que la mesure cherche à réduire."
+    },
+    "sante": {
+      "position": "LFI propose un « 100 % Sécu » où l’assurance maladie rembourse l’intégralité des soins, afin de supprimer le reste à charge.",
+      "analysis": "Selon la Drees, la Sécurité sociale finance près de 80 % des dépenses de santé, les complémentaires environ 12 % et les ménages environ 7 % directement. Le gain serait important pour les ménages modestes et pour ceux qui ne sont pas couverts par une mutuelle, mais il suppose de transférer à l’assurance maladie des dépenses aujourd’hui payées par les cotisations des mutuelles, soit un besoin de financement public élevé. Les dépassements d’honoraires, les délais d’attente et les déserts médicaux ne disparaîtraient pas par le seul remboursement, et la demande de soins pourrait augmenter plus vite que l’offre."
+    },
+    "mobilite": {
+      "position": "LFI veut investir massivement dans l’école publique et la culture, et instaurer une garantie d’autonomie pour les jeunes.",
+      "analysis": "L’enquête PISA de l’OCDE place la France parmi les pays où l’origine sociale pèse le plus sur les résultats scolaires, ce qui justifie une action précoce et ciblée. Les évaluations de la Depp sur le dédoublement des classes en éducation prioritaire montrent que les effets dépendent des méthodes pédagogiques et de la formation des enseignants, pas seulement du nombre d’élèves par classe. Pour la culture, la gratuité ou l’offre accrue ne suffisent pas toujours à élargir les publics, comme le montrent les enquêtes du ministère de la Culture sur les pratiques culturelles."
+    },
+    "ecologie": {
+      "position": "LFI veut une planification écologique rapide, une sobriété des consommations et une sortie accélérée des énergies fossiles, avec des zones à faibles émissions maintenues et accompagnées d’aides.",
+      "analysis": "Le Haut conseil pour le climat juge régulièrement que le rythme actuel de baisse des émissions reste insuffisant pour atteindre les objectifs de 2030, ce qui donne du poids à l’idée d’accélérer. Les coûts de la transition pèsent d’abord sur les ménages modestes des zones périurbaines, dépendants de la voiture, et sur les salariés des secteurs fossiles : sans compensation, l’acceptation sociale s’effondre, comme l’ont montré les « gilets jaunes ». Quant aux zones à faibles émissions, elles répondent à un enjeu sanitaire majeur (de l’ordre de 40 000 décès par an liés aux particules fines selon Santé publique France), mais leur efficacité dépend du montant et de l’accessibilité des aides."
+    },
+    "heritage": {
+      "position": "LFI veut taxer sur la totalité de la vie ce que chacun reçoit en dons et héritages, et relever les droits sur les très gros patrimoines, pour un rendement annoncé d’environ 20 milliards d’euros.",
+      "analysis": "Le patrimoine est très concentré, les 10 % les plus aisés en détenant près de la moitié selon l’Insee, et l’héritage entretient une part de cette inégalité. Le taux effectif des gros patrimoines est aujourd’hui allégé par l’assurance-vie, les pactes Dutreil sur les entreprises familiales et les démembrements de propriété, que le nouveau barème devrait aussi viser pour rapporter ce qui est annoncé. Cumuler dons et héritages sur la vie entière suppose un suivi administratif fiable, et le risque de départ à l’étranger des patrimoines les plus mobiles réduirait le produit attendu.",
+      "forYou": "Si vous avez un gros patrimoine à transmettre, la fiscalité serait plus lourde, sinon l’effet resterait limité."
+    },
+    "securite": {
+      "position": "LFI donne la priorité à la prévention sociale par l’école, l’emploi et le logement, à une police de proximité et à une justice rapide et égalitaire, plutôt qu’à la seule augmentation des effectifs.",
+      "analysis": "Les enquêtes de victimation du service statistique du ministère de l’Intérieur montrent que les atteintes aux personnes se concentrent dans certains quartiers et touchent surtout les ménages modestes, ce qui justifie une approche territoriale. La police de proximité créée en 1998 a été supprimée en 2003 avant qu’on puisse l’évaluer sur la durée, de sorte que les preuves françaises sont minces, et l’effet de la prévention sociale n’apparaît qu’à moyen terme. Face à des faits violents ou au trafic de stupéfiants, la question reste de savoir si ces moyens suffisent à court terme sans réponse policière et judiciaire plus ferme."
+    },
+    "geopolitique": {
+      "position": "LFI prône un non-alignement critique de la France sur les grandes puissances, en donnant la priorité à la paix et à la justice climatique internationale.",
+      "analysis": "Une politique non alignée donne plus de marge de manœuvre diplomatique et réduit le risque d’être entraîné dans une escalade, notamment avec la Russie ou en Asie. Elle peut en contrepartie affaiblir la cohésion avec les partenaires européens et américains, dont dépend la dissuasion collective, surtout depuis l’invasion de l’Ukraine en 2022. Les effets concrets dépendent des dossiers : un même principe peut conduire à des choix très différents selon qu’il s’applique à l’Ukraine, au Proche-Orient ou aux relations avec l’Afrique."
+    },
+    "immigration": {
+      "position": "LFI propose de régulariser les travailleurs sans papiers, d’assurer un accueil digne et de s’opposer aux centres de rétention de grande ampleur, en misant sur l’intégration par le travail et le logement.",
+      "analysis": "Les personnes en situation irrégulière, estimées à plusieurs centaines de milliers, pourraient déclarer leur emploi et cotiser, mais l’effet sur les finances publiques dépend de leur insertion réelle. Les études internationales sur les régularisations passées, en Espagne ou en Italie par exemple, sont partagées sur le risque d’« appel d’air » pour de nouvelles arrivées. La capacité d’accueil en logement et les délais des préfectures sont déjà critiqués par le Défenseur des droits, et le Pacte européen sur la migration et l’asile limite la marge de manœuvre nationale."
+    },
+    "laicite": {
+      "position": "LFI défend une laïcité stricte de l’État et des services publics, la liberté de conscience, et refuse que la laïcité serve à stigmatiser certaines populations.",
+      "analysis": "Le cadre juridique repose sur la loi de 1905, complétée notamment par la loi de 2004 sur les signes religieux à l’école et celle de 2021 sur le respect des principes de la République. Les désaccords portent moins sur le principe que sur son application : tenues à l’école, accompagnatrices de sorties scolaires, usages dans l’espace public. La Commission nationale consultative des droits de l’homme (CNCDH) alerte régulièrement sur le risque de discrimination perçue, tandis que d’autres acteurs jugent que l’État n’est pas assez ferme, et la définition de ce qui est une « instrumentalisation » est elle-même contestée."
+    },
+    "institutions": {
+      "position": "LFI veut passer à une VIe République par une assemblée constituante, introduire la proportionnelle et créer un référendum d’initiative citoyenne.",
+      "analysis": "La proportionnelle représenterait plus fidèlement les courants politiques mais rend les coalitions plus nécessaires, avec un risque de négociations longues. Le référendum d’initiative citoyenne existe sous diverses formes en Suisse, où il bloque parfois les réformes, et son encadrement (seuils de signatures, domaines exclus) est décisif. Le processus constituant est lui-même risqué : au Chili, deux projets successifs de constitution ont été rejetés par référendum en 2022 et 2023."
+    },
+    "europe": {
+      "position": "LFI défend une « Europe des peuples », avec des conditions sociales et écologiques aux politiques européennes et une remise en cause des règles budgétaires jugées austéritaires.",
+      "analysis": "Le pacte de stabilité réformé en 2024 limite toujours le déficit à 3 % du PIB et la dette à 60 %, et la France est déjà sous procédure pour déficit excessif. Modifier les traités exige l’unanimité des 27 États, ce qui rend la voie négociée longue et incertaine. Ne pas appliquer les règles unilatéralement exposerait à des sanctions et à des taux d’emprunt plus élevés sur les marchés, mais élargirait la marge budgétaire nationale."
+    },
+    "logement": {
+      "position": "LFI propose d’encadrer les loyers, de lancer un grand programme de construction publique, de réquisitionner les logements vacants et de planifier l’isolation des bâtiments.",
+      "analysis": "Les études internationales sur l’encadrement des loyers montrent en général une baisse des loyers pour les logements concernés, mais parfois aussi une baisse de l’offre locative ou de l’entretien. Les 3 millions de logements vacants recensés par l’Insee sont en grande partie inutilisables rapidement (travaux, zones peu tendues, blocages de succession), si bien que la réquisition ne résoudrait qu’une part limitée de la pénurie dans les grandes villes. Le goulot principal reste la capacité de construction, le coût du foncier et le financement du logement social, tandis que la rénovation touche environ cinq millions de logements classés F ou G."
+    },
+    "defense": {
+      "position": "LFI maintient la dissuasion nucléaire, veut sortir progressivement des commandements militaires jugés trop alignés sur l’OTAN et fait de la paix une priorité.",
+      "analysis": "Rester hors de certaines structures de l’OTAN renforcerait l’autonomie de décision, mais compliquerait les opérations conjointes avec les alliés, qui reposent sur une forte interopérabilité des moyens. Les pays de l’OTAN se sont engagés en 2025 à porter leur effort de défense vers 3,5 % du PIB pour les dépenses militaires de base, et un non-alignement ne dispense pas d’un effort budgétaire important pour rester crédible. L’arbitrage est donc entre autonomie stratégique et sécurité collective, avec un coût qui dépend des menaces régionales."
+    },
+    "outre_mer": {
+      "position": "LFI veut une égalité réelle entre les outre-mer et l’Hexagone, avec une planification écologique adaptée à chaque territoire et la fin des écarts de prix et de services.",
+      "analysis": "Selon l’Insee, les prix alimentaires dépassent souvent de 30 à 40 % ceux de l’Hexagone dans les départements d’outre-mer, et les taux de pauvreté y sont très supérieurs, avec des situations extrêmes en Guyane et à Mayotte. Les causes sont structurelles : éloignement, petite taille des marchés, importations concentrées entre quelques opérateurs que surveille l’Autorité de la concurrence. Les chantiers sanitaires et environnementaux (eau en Guadeloupe, pollution au chlordécone) nécessitent des investissements lourds et une gouvernance locale efficace, que la seule hausse des crédits ne garantit pas.",
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
+    },
+    "justice_penale": {
+      "position": "LFI veut une justice de proximité dotée de plus de moyens, des alternatives à la prison pour les auteurs non violents et une lutte contre les discriminations.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne et bien plus dans les maisons d’arrêt, et les études du ministère de la Justice montrent que les sorties sans aménagement de peine s’accompagnent d’une récidive plus fréquente. La Commission européenne pour l’efficacité de la justice (CEPEJ) place la France sous la médiane européenne pour le nombre de magistrats par habitant, ce qui nourrit les délais de jugement. L’effet sur la récidive dépend de la mise en œuvre réelle des alternatives, et la réponse aux faits les plus graves reste un point de débat."
+      ,
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    "discriminations": {
+      "position": "LFI propose un plan d’égalité réelle contre le racisme, le sexisme, les LGBTIphobies et le validisme, avec un Défenseur des droits renforcé et des sanctions accrues.",
+      "analysis": "Les opérations de testing menées par la Dares et le Défenseur des droits montrent des écarts de réponse à l’embauche selon l’origine supposée du candidat, tandis que l’enquête Trajectoires et Origines de l’Insee et de l’Ined documente des discriminations dans le logement et l’emploi. La principale difficulté est de prouver la discrimination et d’inciter les victimes à saisir la justice, car peu de cas aboutissent aujourd’hui à une sanction. Renforcer les sanctions n’a de portée que si les moyens de contrôle suivent, et l’adhésion dépend de la clarté des outils retenus (testing, statistiques, quotas ou non)."
+    },
+    "coherence_budgetaire": {
+      "position": "LFI présente un budget 2027 chiffré qui finance ses dépenses par des recettes nouvelles, comme l’impôt sur la fortune, la réduction des niches fiscales et des cotisations.",
+      "analysis": "Les chiffrages indépendants de l’OFCE, de l’IPP ou de la Cour des comptes divergent souvent des chiffrages partisans, surtout sur le rendement des nouvelles taxes et sur l’effet des mesures sur l’activité. Le contexte est contraignant : la dette dépasse 110 % du PIB et la charge d’intérêts, de l’ordre de 50 milliards d’euros par an, limite la marge de manœuvre. Le programme accepte une part de déficit d’investissement, ce qui est cohérent s’il est productif mais expose à une hausse des taux si les marchés doutent de la trajectoire."
+    },
+    "emploi_macro": {
+      "position": "LFI veut créer des emplois par la hausse des salaires, la réduction du temps de travail et la planification industrielle écologique.",
+      "analysis": "Soutenir les salaires soutient la demande, mais en économie très ouverte une partie de cette demande se reporte sur des produits importés, ce qui limite l’effet sur l’emploi national. Plusieurs secteurs ont déjà du mal à recruter (Dares), ce qui suggère que le manque de main-d’œuvre qualifiée pèse autant que la demande. Les emplois de la transition écologique, par exemple dans la rénovation des bâtiments et les énergies renouvelables, sont réels, mais ils exigent des formations et ne se situent pas toujours là où disparaissent les emplois fossiles."
+    }
+  },
+  "pcf": {
+    "indexation_salaires": {
+      "position": "Le PCF propose une forte hausse du SMIC, à 2 200 € brut par mois, et l’indexation des salaires.",
+      "analysis": "Ce montant représente environ un cinquième de plus que le SMIC actuel, et la France a déjà l’un des salaires minimums les plus élevés de l’OCDE par rapport au salaire médian. Une telle hausse tirerait vers le haut les grilles de salaires de nombreuses branches, mais augmenterait fortement le coût du travail dans les petites entreprises et les secteurs à faible marge. L’effet sur l’emploi peu qualifié est le principal point d’incertitude et dépend d’éventuelles compensations."
+    },
+    "indexation_pensions": {
+      "position": "Le PCF propose de revaloriser et d’indexer les pensions, considérées comme un salaire différé, et de rétablir la retraite à 60 ans pour toutes et tous.",
+      "analysis": "Considérer la pension comme un salaire différé conduit à la faire suivre l’évolution des revenus d’activité plutôt que de la traiter comme une variable d’ajustement, ce qui protège le niveau de vie des retraités. Le Conseil d’orientation des retraites (COR) rappelle toutefois qu’un départ plus précoce et des pensions plus élevées augmentent à la fois les dépenses et la durée de versement. Le financement repose alors sur la hausse des cotisations et sur la création d’emplois, ce qui rend la trajectoire sensible à la conjoncture."
+    },
+    "ecart_salaires": {
+      "position": "Le PCF veut réduire les inégalités salariales, sans retenir de plafond unique comme le rapport de 1 à 20 proposé par LFI.",
+      "analysis": "Sans plafond, la réduction des écarts passe par des outils indirects : forte hausse du SMIC pour le bas de l’échelle, grilles de salaires, fiscalité et poids des salariés dans la gouvernance des entreprises. Chacun a ses limites : le SMIC resserre le bas de l’échelle sans toucher aux plus hauts salaires, et la fiscalité des hauts revenus n’agit qu’après coup. Pour les écarts femmes-hommes, qui restent de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, l’index d’égalité professionnelle existant en France montre qu’un outil de mesure seul ne suffit pas sans sanction."
+    },
+    "duree_travail": {
+      "position": "Le PCF propose une semaine de 32 heures pour toutes et tous, sans baisse de salaire.",
+      "analysis": "Passer de 35 à 32 heures à salaire maintenu augmente d’environ 9 % le coût de chaque heure travaillée, soit davantage que les gains de productivité annuels habituels en France. Les évaluations des 35 heures de 1998-2002 (Dares, Insee) évoquent des créations d’emplois, mais avec une modération salariale et des allègements de cotisations qui n’auraient pas d’équivalent évident ici. Là où l’on recrute déjà difficilement, comme à l’hôpital ou dans l’industrie, la mesure pourrait aggraver les pénuries ou pousser à intensifier le travail."
+    },
+    "fiscalite": {
+      "position": "Le PCF propose de tripler l’impôt sur la fortune, de passer à 15 tranches d’impôt sur le revenu, de supprimer progressivement la CSG, de baisser la TVA et de supprimer la taxe forfaitaire de 30 % sur les revenus du capital.",
+      "analysis": "La CSG rapporte plus de 100 milliards d’euros par an, de sorte que sa suppression devrait être compensée par d’autres recettes comme les cotisations ou l’impôt sur le revenu, dont le détail compte beaucoup pour savoir qui y gagne. Baisser la TVA profite proportionnellement davantage aux ménages modestes, qui consacrent une plus grande part de leur revenu à la consommation, mais chaque point coûte plusieurs milliards d’euros et n’est pas toujours répercuté sur les prix. Supprimer le prélèvement forfaitaire unique ferait revenir les dividendes au barème progressif, alors que l’IPP montre que ces revenus sont très concentrés parmi les plus riches."
+    },
+    "financement": {
+      "position": "Le PCF finance ses mesures en créant des emplois et en augmentant les salaires pour élargir les cotisations, en faisant contribuer les revenus financiers des entreprises, en supprimant des exonérations et en taxant davantage le capital.",
+      "analysis": "Ce schéma de croissance par la demande suppose que l’emploi se maintienne malgré un coût du travail plus élevé, ce que contestent les économistes qui craignent moins d’embauches ou plus d’automatisation. Faire contribuer les revenus financiers des entreprises élargit l’assiette au-delà des salaires, mais la mobilité du capital et les possibilités d’optimisation en limitent le rendement. Supprimer des exonérations de cotisations, évaluées à de l’ordre de 70 milliards d’euros par an par la Cour des comptes, rapporterait beaucoup mais renchérirait les emplois proches du SMIC.",
+      "forYou": "Le financement viendrait surtout de l’activité et du capital, pas d’une baisse de vos droits sociaux."
+    },
+    "penibilite": {
+      "position": "Le PCF veut la retraite à 60 ans pour toutes et tous, avec une priorité affichée aux métiers pénibles et à l’espérance de vie en bonne santé.",
+      "analysis": "Un départ à 60 ans pour tous bénéficie d’abord aux carrières longues et usantes, qui connaissent les plus faibles espérances de vie sans incapacité selon l’Insee et la Drees. Cet avantage est toutefois offert à l’ensemble des assurés, y compris ceux dont le métier est peu pénible, ce qui explique en partie le coût élevé : le gouvernement chiffrait la réforme de 2023 à environ 18 milliards d’euros d’économies par an en 2030. Sans hausse de l’emploi ou des cotisations, le ratio entre actifs et retraités rend la soutenabilité difficile."
+    },
+    "services_publics": {
+      "position": "Le PCF veut renforcer les services publics et le système de répartition, sans basculer vers le privé.",
+      "analysis": "Un service public élargi garantit une égalité d’accès et protège les ménages modestes des coûts privés, à condition d’en maintenir la qualité. L’effort suppose de recruter dans des métiers déjà en tension (enseignants, personnels hospitaliers, aides à domicile) et de financer durablement les emplois publics. Pour les retraites, la défense de la répartition signifie que les pensions restent financées par les cotisations des actifs, donc dépendantes de l’emploi et des salaires."
+    },
+    "sante": {
+      "position": "Le PCF veut renforcer la Sécurité sociale en élargissant ses cotisations aux revenus financiers, afin de mieux prendre en charge les soins.",
+      "analysis": "Les revenus financiers contribuent aujourd’hui à la Sécurité sociale surtout par la CSG et les prélèvements sociaux, alors que les cotisations ouvrent des droits et sont assises sur le travail, donc le changement de nature de la ressource est un enjeu en soi. Selon la Drees, les ménages paient environ 7 % des dépenses de santé en direct, et les complémentaires environ 12 % : réduire cette part exige une prise en charge publique plus large et donc un financement à la hauteur. Les tensions sur l’offre de soins, avec les déserts médicaux et les délais d’attente, ne disparaîtraient pas avec les seuls remboursements."
+    },
+    "mobilite": {
+      "position": "Le PCF veut investir dans l’école et la culture publiques et faire des salaires et de l’emploi des leviers d’ascension sociale.",
+      "analysis": "L’OCDE estime qu’il faudrait en France environ six générations à une famille modeste pour atteindre le revenu moyen, ce qui montre le poids de la reproduction sociale. L’approche du PCF agit à la fois sur l’institution scolaire et sur le marché du travail, plutôt que sur le seul mérite individuel. L’effet de l’école dépend de la qualité de l’enseignement et de la mixité des établissements, pas uniquement du budget, et il est lent à apparaître."
+    },
+    "ecologie": {
+      "position": "Le PCF place l’urgence climatique au centre et associe la transition à une reconquête industrielle publique, avec des zones à faibles émissions accompagnées d’aides.",
+      "analysis": "L’empreinte carbone de la France, qui inclut les produits importés, dépasse nettement ses émissions sur le territoire (Haut conseil pour le climat, SDES), donc relocaliser l’industrie peut réduire l’empreinte mondiale. En contrepartie, les émissions du territoire peuvent augmenter si cette industrie n’est pas elle-même décarbonée, ce qui suppose notamment une électricité abondante, comme l’analyse RTE dans ses scénarios à 2050. Les aides aux ménages sont décisives pour que les zones à faibles émissions ne pénalisent pas ceux qui ne peuvent pas changer de véhicule."
+    },
+    "heritage": {
+      "position": "Le PCF veut des droits de succession beaucoup plus progressifs, avec une franchise de l’ordre de 170 000 à 200 000 € qui protège les petites transmissions et un effort accru sur les très gros patrimoines.",
+      "analysis": "La franchise annoncée est plus élevée que l’abattement actuel de 100 000 € par enfant et par parent, mais les textes ne précisent pas toujours si elle s’applique à l’ensemble de l’héritage ou à chaque héritier, ce qui change beaucoup le résultat pour les familles. La progressivité plus forte peut réduire la transmission des inégalités, mais ses effets dépendent du sort réservé à l’assurance-vie, aux pactes Dutreil et aux démembrements de propriété, qui permettent aujourd’hui d’alléger la taxation des plus gros patrimoines. Comme pour tout impôt patrimonial, le risque est un départ des patrimoines les plus mobiles et une assiette qui se réduit."
+    },
+    "securite": {
+      "position": "Le PCF mise sur le progrès social, avec des services publics, de l’emploi, l’école et une justice de proximité, et lit l’insécurité d’abord comme le symptôme d’un abandon de certains territoires.",
+      "analysis": "Cette lecture rejoint la criminologie qui relie la délinquance à la précarité et à la ségrégation spatiale, et les enquêtes de victimation du ministère de l’Intérieur confirment la concentration des atteintes dans certains quartiers. Les effets de ces politiques sociales se mesurent sur le long terme et sont difficiles à isoler, alors que les attentes de réponse rapide face aux violences sont immédiates. Le programme sera jugé aussi sur la présence effective de la police et de la justice dans les territoires concernés."
+    },
+    "geopolitique": {
+      "position": "Le PCF défend la paix, la coopération internationale et une critique de la logique de blocs.",
+      "analysis": "Refuser la logique de blocs vise à réduire le risque d’escalade et à privilégier la négociation, ce qui rejoint une longue tradition diplomatique française. Cette approche est contestée depuis l’invasion de l’Ukraine en 2022, car elle pourrait être perçue comme affaiblissant la dissuasion collective face à un État qui recourt à la force. Son efficacité dépend de la possibilité de convaincre des partenaires hors de l’Union européenne, ce que le seul principe ne garantit pas."
+    },
+    "immigration": {
+      "position": "Le PCF défend l’égalité des droits des personnes immigrées, la régularisation par le travail et refuse une logique de « forteresse » européenne.",
+      "analysis": "Une régularisation fondée sur l’emploi s’appuie sur des critères comme l’ancienneté de séjour et le travail effectif, à l’image de la circulaire de 2012, et donne accès à des droits et à des cotisations. L’impact dépend du nombre de personnes concernées, qui se compte en centaines de milliers selon les estimations, et de leur capacité à trouver un emploi déclaré, notamment dans les métiers en tension recensés par la Dares. Le Pacte européen sur la migration et l’asile encadre ce que la France peut décider seule, et la capacité d’accueil en logement reste un point d’appui à dimensionner."
+    },
+    "laicite": {
+      "position": "Le PCF défend une laïcité qui émancipe, appuyée sur l’école publique.",
+      "analysis": "Cette approche se rattache à la tradition républicaine de gauche, qui voit dans l’école laïque un espace commun garantissant l’égalité entre élèves quelle que soit leur origine. Elle laisse ouvertes des questions sur lesquelles les lectures divergent, notamment le financement public de l’enseignement privé sous contrat, qui scolarise plus d’un élève sur six, et l’application aux signes religieux. Les textes disponibles ne détaillent pas ces points, ce qui laisse une marge d’interprétation."
+    },
+    "institutions": {
+      "position": "Le PCF veut passer à une VIe République fondée sur une démocratie sociale et introduire la proportionnelle.",
+      "analysis": "La démocratie sociale vise à donner plus de poids aux salariés et à leurs représentants dans les décisions, dans l’entreprise comme au niveau politique, ce qui suppose de définir précisément leurs nouveaux droits. Une réforme de cette ampleur exige une révision de la Constitution, qui passe soit par un référendum, soit par un vote à la majorité des trois cinquièmes du Congrès. La proportionnelle représenterait plus fidèlement les courants politiques, mais favoriserait des coalitions et des majorités moins stables."
+    },
+    "europe": {
+      "position": "Le PCF défend une Europe sociale et refuse les traités d’austérité.",
+      "analysis": "Les règles budgétaires européennes limitent déjà le déficit à 3 % du PIB et la dette à 60 %, et la France fait l’objet d’une procédure pour déficit excessif. Modifier les traités nécessite l’unanimité des États membres, ce qui rend la voie négociée lente et incertaine. Une application sélective des règles ouvrirait un conflit avec la Commission et pourrait coûter cher en taux d’emprunt, tout en élargissant la marge de manœuvre de la politique sociale."
+    },
+    "logement": {
+      "position": "Le PCF veut développer la construction publique de logements, agir sur les loyers et n’exclut pas des nationalisations ciblées.",
+      "analysis": "Le logement social est déjà un levier important, financé en France par le Livret A et la Caisse des dépôts, mais la demande dépasse très largement le nombre de logements attribués chaque année. Les nationalisations évoquées auraient un coût d’indemnisation à préciser, et les textes ne disent pas toujours quels secteurs seraient concernés. Le principal obstacle reste la capacité à produire des logements là où la demande est forte, où le foncier est cher et où les contraintes locales d’urbanisme jouent."
+    },
+    "defense": {
+      "position": "Le PCF met en avant la paix et un non-alignement critique, en s’appuyant sur l’industrie nationale.",
+      "analysis": "La défense française repose sur une industrie qui emploie de l’ordre de 200 000 personnes et dont une part du chiffre d’affaires dépend des exportations d’armement, ce qui crée un lien entre emploi et politique étrangère. Une posture non alignée donne plus d’autonomie de décision mais complique les opérations avec les alliés, et les engagements de l’OTAN pour 2025 portent à 3,5 % du PIB l’effort militaire de base. L’arbitrage porte donc sur l’autonomie stratégique face à la sécurité collective, avec un coût budgétaire élevé dans les deux cas."
+    },
+    "outre_mer": {
+      "position": "Le PCF affiche un objectif d’égalité réelle et de développement pour les outre-mer.",
+      "analysis": "Les écarts sont considérables : le taux de chômage y est souvent le double de celui de l’Hexagone et la pauvreté bien plus fréquente, selon l’Insee, avec des situations extrêmes en Guyane et à Mayotte. Le développement local suppose de réduire la dépendance aux importations et de diversifier des économies souvent fondées sur l’emploi public et le commerce. La loi de 2017 sur l’égalité réelle outre-mer existe déjà, ce qui pose la question de la mise en œuvre plutôt que du seul affichage.",
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
+    },
+    "justice_penale": {
+      "position": "Le PCF privilégie la prévention, demande plus de moyens pour la justice et dénonce une justice qui traiterait différemment les milieux sociaux, une « justice de classe ».",
+      "analysis": "Les travaux de sociologie pénale, dont ceux du CESDIP, montrent que la prison touche surtout des milieux modestes, mais cela reflète aussi la nature des infractions les plus poursuivies, souvent de voie publique, plutôt qu’une seule inégalité de traitement. Les délits économiques et financiers sont plus complexes à instruire et à sanctionner, ce qui renvoie aux moyens des parquets spécialisés. Plus de prévention donnerait des résultats à long terme, tandis que les victimes attendent des réponses rapides, d’où l’enjeu d’une justice effectivement dotée en magistrats et en greffiers.",
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    "discriminations": {
+      "position": "Le PCF défend l’égalité des droits et la lutte contre les discriminations au travail et dans l’accès aux services, en donnant la priorité au collectif et à la justice sociale.",
+      "analysis": "Cette approche universaliste agit surtout par les services publics et le droit du travail, ce qui bénéficie à tous mais peut laisser de côté des discriminations qui ne se réduisent pas à la situation sociale. Les testings de la Dares et du Défenseur des droits montrent pourtant des écarts persistants selon l’origine ou le sexe, ce qui alimente le débat sur la nécessité d’outils plus ciblés. Prouver une discrimination reste difficile, et l’inspection du travail comme les juridictions manquent de moyens pour traiter les cas."
+    },
+    "coherence_budgetaire": {
+      "position": "Le PCF finance ses mesures par les cotisations, la taxation du capital et la fin d’exonérations.",
+      "analysis": "La synthèse disponible ne permet pas d’évaluer le solde global entre dépenses et recettes, ce qui limite la comparaison avec des budgets complètement chiffrés. Les recettes attendues dépendent beaucoup de la réaction des contribuables et des entreprises, que les évaluations de l’OFCE et de l’IPP traitent avec des hypothèses différentes. Avec une dette de plus de 110 % du PIB et environ 50 milliards d’euros d’intérêts par an, la trajectoire resterait très sensible aux taux d’emprunt."
+    },
+    "emploi_macro": {
+      "position": "Le PCF mise sur l’emploi industriel, la semaine de 32 heures et la hausse des salaires pour créer des emplois.",
+      "analysis": "L’industrie représente environ un emploi sur dix en France et le commerce extérieur de biens est durablement déficitaire, ce qui motive la priorité donnée à la réindustrialisation. Celle-ci bute sur le manque de main-d’œuvre qualifiée dans plusieurs filières, et la réduction du temps de travail diminuerait encore les heures disponibles dans ces métiers. La hausse des salaires soutiendrait la demande, mais une partie se reporterait sur des produits importés tant que l’appareil productif n’aurait pas été reconstitué."
+    }
+  }
+}

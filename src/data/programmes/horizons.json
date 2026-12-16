@@ -69,8 +69,8 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Pas d’indexation automatique des salaires ; priorité à l’équilibre budgétaire et aux heures supplémentaires exonérées.",
-      "forYou": "Pas d’index légal ; le pouvoir d’achat passerait surtout par le volume d’heures travaillées.",
+      "position": "Il n’y aurait pas d’indexation automatique des salaires sur l’inflation. Le pouvoir d’achat passerait surtout par les heures supplémentaires exonérées et par l’équilibre des finances publiques.",
+      "forYou": "Pas d’index légal : votre pouvoir d’achat passerait surtout par le nombre d’heures travaillées.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -81,7 +81,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Pas d’index : le pouvoir d’achat passe par le volume d’heures et l’équilibre macro. Cohérent avec une règle d’or ; exposé les salariés à l’inflation non compensée.",
+      "analysis": "Seul le SMIC suit aujourd’hui automatiquement les prix. Éviter une indexation générale limite le risque de boucle prix-salaires, mais l’Insee a montré en 2022-2023 que les salaires hors SMIC ont réagi avec retard à l’inflation. Pour ceux qui ne peuvent pas ou ne veulent pas faire d’heures supplémentaires, le pouvoir d’achat repose alors sur la négociation, ce qui rend la protection inégale selon les secteurs.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -95,8 +95,8 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Indexation des pensions soumise à la règle d’or budgétaire et aux économies ; capitalisation / épargne retraite encouragée.",
-      "forYou": "Les pensions publiques peuvent être arbitrées ; l’épargne individuelle devient un filet complémentaire.",
+      "position": "L’indexation des pensions dépendrait de la règle d’or budgétaire et des objectifs d’économies, tandis que la capitalisation et l’épargne retraite seraient encouragées.",
+      "forYou": "Vos pensions publiques pourraient être arbitrées, et l’épargne individuelle deviendrait un complément.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -108,7 +108,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Indexation arbitrable + épargne. Les comptes publics priment ; le risque vieillesse bascule vers l’individu.",
+      "analysis": "Les pensions sont indexées sur les prix depuis les années 1990, et le COR montre que cette règle protège le pouvoir d’achat des retraités mais les fait décrocher du niveau de vie des actifs à long terme. Subordonner l’indexation aux comptes publics rendrait les pensions variables, alors que leur poids est de l’ordre de 14 % du PIB. Les retraités peuvent compenser par une épargne individuelle, mais les ménages modestes en disposent peu.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -122,7 +122,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Pas de plafond 1–20.",
+      "position": "Il n’y aurait pas de plafond sur l’écart entre la rémunération la plus haute et la plus basse d’une entreprise.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -140,7 +140,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Pas de plafond. Marché des dirigeants libre ; écarts comme signal de performance — contesté empiriquement au-delà d’un seuil.",
+      "analysis": "Les rémunérations des dirigeants resteraient fixées par les conseils d’administration et le marché, avec un argument de compétitivité pour attirer les talents. Les travaux de l’OCDE jugent cependant le lien avec la performance discutable au-delà d’un certain niveau. L’absence de plafond renforce les inégalités de revenu, que la fiscalité limiterait peu avec une ligne de non-hausse d’impôts.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -154,8 +154,8 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Mettre fin aux 35 h ; heures >35 h exonérées d’impôt et de cotisations salariales (incitation à travailler plus).",
-      "forYou": "Orientation claire : travailler davantage, avec allègement fiscal/social sur les heures au-delà de 35 h.",
+      "position": "Les 35 heures cesseraient d’être la référence, et les heures travaillées au-delà de 35 heures seraient exonérées d’impôt et de cotisations salariales.",
+      "forYou": "Vous seriez incité à travailler davantage, avec un allègement fiscal et social au-delà de 35 heures.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -163,7 +163,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Heures supplémentaires exonérées / flexibilité. Augmente l’offre de travail déclarée ; peut allonger les durées effectives sans hausse du taux horaire.",
+      "analysis": "Cette mesure est proche de la défiscalisation des heures supplémentaires de 2007, dont les évaluations de l’Insee et de l’OFCE ont relevé un impact limité sur l’emploi total, des effets d’aubaine et un coût de plusieurs milliards d’euros par an. L’exonération augmente la rémunération nette de ceux qui travaillent plus, mais profite peu aux salariés à temps partiel ou aux métiers où les heures sont contraintes. Elle réduit aussi les recettes de la Sécurité sociale.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -177,8 +177,8 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Aucun nouvel impôt ; −50 Md€ d’impôts de production ; heures >35 h exonérées ; donations familiales doublées 3 ans.",
-      "forYou": "Peu de redistribution directe pour les bas salaires ; gain surtout si vous faites des heures supplémentaires.",
+      "position": "Il n’y aurait aucun nouvel impôt, avec une baisse de 50 milliards d’euros des impôts de production, l’exonération des heures supplémentaires et le doublement temporaire des plafonds de donation.",
+      "forYou": "Peu de redistribution directe pour les bas salaires, avec un gain surtout si vous faites des heures supplémentaires.",
       "tone": "mixte",
       "exists": false,
       "exposes": [
@@ -188,7 +188,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Règle d’or et compression. Crédibilité dette vs capacité à investir et à stabiliser en récession (procyclicalité).",
+      "analysis": "Les impôts de production sont plus élevés en France que dans la plupart des pays voisins, et leur baisse vise la compétitivité de l’industrie (France Stratégie, Conseil d’analyse économique). Un tel allègement coûte cher dans un contexte de déficit élevé et ne se finance que par des économies équivalentes ou une croissance supplémentaire incertaine. La règle d’absence de nouvel impôt interdit aussi de compenser les baisses par des recettes ailleurs.",
       "benefitHints": {
         "helps": [
           "proprietaires",
@@ -207,9 +207,9 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers : ~150 Md€ d’économies (dont moitié sociale) ; règle d’or budgétaire par référendum ; capitalisation / épargne retraite.",
-      "analysis": "Ampleur des économies très élevée au regard des expériences passées (non-exécution, coût politique). Une règle d’or constitutionnelle contraint la politique contra-cyclique (Keynes) : utile contre le dérapage chronique, dangereuse en récession. Couper la moitié « sociale » touche les stabilisateurs automatiques et peut accroître inégalités et précarité — avec effets secondaires sur la cohésion et, in fine, sur la sécurité. La capitalisation complète le tableau d’un État plus « assureur minimum ».",
-      "forYou": "Financement par compression de la dépense et bascule vers l’épargne privée.",
+      "position": "Le programme prévoit environ 150 milliards d’euros d’économies, dont une moitié sur la dépense sociale, une règle d’or budgétaire soumise à référendum, et un recours accru à la capitalisation et à l’épargne retraite.",
+      "analysis": "Un tel effort représente environ cinq points de PIB, ce qui est sans précédent dans l’histoire récente, et la Cour des comptes rappelle que les économies annoncées sont rarement réalisées en totalité. Une règle d’or constitutionnelle protège contre les dérapages chroniques, mais elle réduit les marges de manœuvre en récession, ce que le FMI et l’OFCE ont souvent souligné. Couper dans la dépense sociale affecte aussi les stabilisateurs automatiques, qui amortissent les chocs économiques.",
+      "forYou": "Le financement passerait par la compression de la dépense publique et un basculement vers l’épargne privée.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -235,7 +235,7 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Départs anticipés possibles pour carrières longues / métiers pénibles dans une fourchette, mais cadre général poussé vers 65 ans.",
+      "position": "Des départs anticipés seraient possibles pour les carrières longues et les métiers pénibles dans une certaine fourchette, mais l’âge de référence serait relevé vers 65 ans.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -249,7 +249,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Départs anticipés limités dans un cadre d’âge relevé. Compromis étroit ; beaucoup d’usure non couverte.",
+      "analysis": "Les ouvriers vivent en moyenne plusieurs années de moins que les cadres, et moins longtemps en bonne santé (Insee, Drees). Un relèvement à 65 ans avec 45 annuités concerne donc plus durement ceux qui ont commencé tôt et exercé des métiers usants. L’efficacité du dispositif dépendra de la fourchette de départs anticipés retenue et de ses critères d’accès, aujourd’hui peu précisés.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -264,8 +264,8 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "250 000 fonctionnaires en moins, fusion/privatisation d’agences, chômage limité à 12 mois (−50 ans).",
-      "forYou": "Les ménages dépendant du service public et des prestations sont les plus exposés.",
+      "position": "Le programme prévoit 250 000 fonctionnaires de moins, la fusion ou la privatisation de certaines agences et une durée d’indemnisation du chômage limitée à 12 mois pour les moins de 50 ans.",
+      "forYou": "Les ménages qui dépendent des services publics et des prestations seraient les plus exposés.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -277,7 +277,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Économies dont sociales. Court terme budgétaire ; long terme : capital humain et cohésion.",
+      "analysis": "Les agents publics sont près de 5,7 millions selon l’Insee, et supprimer 250 000 postes suppose de choisir entre des départs à la retraite non remplacés, des transferts de missions et des abandons de service. Les économies sont réelles à court terme, mais la Cour des comptes et la Drees rappellent que les effets sur l’école, l’hôpital et la sécurité peuvent apparaître plus tard. Raccourcir les droits au chômage incite à reprendre un emploi, mais cela peut aussi accroître la précarité des chômeurs de longue durée.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -291,7 +291,7 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Coupes sur la dépense sociale : pression probable sur le reste à charge et l’offre publique.",
+      "position": "Les économies sur la dépense sociale pèseraient sur la santé, avec une pression probable sur le reste à charge et sur l’offre publique.",
       "tone": "defavorable",
       "exists": false,
       "exposes": [
@@ -302,7 +302,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Maîtrise et complémentarité privée. Reste à charge potentiellement plus élevé pour les soins hors panier.",
+      "analysis": "La Sécurité sociale finance environ 80 % des soins et les complémentaires une large part du reste (Drees). Réduire cette prise en charge reporte la charge sur les ménages ou sur les assureurs privés, avec un risque de renoncement aux soins chez les revenus modestes. Dans un système en tension, la difficulté vient autant du manque de médecins et des services d’urgence saturés que du niveau de remboursement.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -317,7 +317,7 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Priorité à l’équilibre budgétaire plutôt qu’à un grand plan redistributif école/culture ; allocation familiale unique évoquée par ailleurs (350 €).",
+      "position": "L’équilibre budgétaire est prioritaire sur un grand plan redistributif pour l’école et la culture, avec une allocation familiale unique de 350 euros évoquée par ailleurs.",
       "tone": "mixte",
       "exists": false,
       "exposes": [
@@ -328,7 +328,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Méritocratie et responsabilité individuelle. Sous-estime les effets de lieu et d’héritage culturel/économique.",
+      "analysis": "L’OCDE estime qu’il faut environ six générations en France pour qu’une famille modeste atteigne le revenu moyen, et les évaluations PISA montrent un poids marqué de l’origine sociale sur les résultats. Une logique de mérite et de responsabilité individuelle valorise l’effort mais ne corrige pas les écarts de départ liés au lieu de naissance et au capital culturel. L’effet d’une allocation unique dépendrait de son financement et du devenir des aides actuelles.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -337,13 +337,14 @@
       "orientationTags": [
         "selection",
         "equilibre"
-      ]
+      ],
+      "forYou": "Peu de moyens nouveaux pour l’école et la culture, avec une allocation familiale unique évoquée."
     },
     {
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Adaptation progressive, révision de normes, innovation ; austérité budgétaire en parallèle.",
+      "position": "Le programme prévoit une adaptation progressive, la révision de certaines normes et l’innovation, dans un cadre d’austérité budgétaire.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -354,7 +355,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Transition sous contrainte budgétaire. Risque d’investir trop peu trop tard ; coûts climatiques futurs.",
+      "analysis": "Les travaux de I4CE et de France Stratégie estiment qu’il faut investir plusieurs dizaines de milliards d’euros par an de plus pour tenir les objectifs climatiques, et ces dépenses se heurtent à une trajectoire de réduction du déficit. Assouplir les normes peut diminuer les coûts à court terme, mais repousser l’investissement augmente les dépenses d’adaptation et les dommages futurs. Le risque pèse surtout sur les générations plus jeunes.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -372,8 +373,8 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Plafonds de donation doublés pendant 3 ans (enfants et petits-enfants).",
-      "forYou": "Très favorable à la transmission rapide du vivant si vous avez descendants et patrimoine.",
+      "position": "Les plafonds de donation seraient doublés pendant trois ans, pour les enfants comme pour les petits-enfants.",
+      "forYou": "Très favorable à une transmission rapide de votre vivant si vous avez des descendants et un patrimoine.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -389,7 +390,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Pas de choc successoral. Préserve les stratégies patrimoniales familiales.",
+      "analysis": "Les abattements en ligne directe sont déjà parmi les plus protecteurs d’Europe pour les transmissions ordinaires. Un doublement temporaire des plafonds de donation accélère surtout les transferts des ménages déjà propriétaires, avec un coût budgétaire immédiat et un effet limité sur les inégalités de patrimoine (IPP). Sans contrepartie sur le haut du spectre, la mesure est clairement pro-transmission plutôt que redistributive.",
       "benefitHints": {
         "helps": [
           "heritiers",
@@ -405,8 +406,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Sécurité pragmatique d’élus locaux : moyens, autorité, efficacité opérationnelle, avec une rhétorique de résultats plutôt que de causes sociales profondes.",
-      "analysis": "Mise sur la capacité de l’État et des maires à « faire tenir » l’ordre. Peut améliorer la réponse courte si les indicateurs et le management suivent ; sous-estime souvent les leviers sociaux et scolaires qui déterminent la sécurité sur dix ans.",
+      "position": "La sécurité est abordée de façon pragmatique, par les élus locaux : moyens, autorité et efficacité opérationnelle plutôt que causes sociales profondes.",
+      "analysis": "Donner un rôle central aux maires permet une réponse plus rapide aux problèmes locaux, par exemple avec la police municipale et la vidéoprotection, mais crée des disparités entre communes selon leurs ressources. L’exigence de résultats suppose des indicateurs fiables, comme ceux des enquêtes de victimation de l’Insee. À dix ans, l’école, l’emploi et le logement pèsent toutefois sur la délinquance, et des économies budgétaires peuvent aussi affecter ces domaines.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -417,13 +418,6 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete",
         "equilibre"
@@ -433,7 +427,7 @@
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Europe de défense / atlantisme, réalisme budgétaire ; climat secondaire face à l’équilibre des comptes.",
+      "position": "La ligne est celle d’une Europe de la défense et de l’alliance atlantique, avec un réalisme budgétaire et un climat qui passe après l’équilibre des comptes.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -447,7 +441,7 @@
         "label": "Repère 2027 — Fiscalité / Horizons",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "analysis": "Pragmatisme d’exécutif / élus locaux. Stabilité opérationnelle ; peu de rupture doctrinale.",
+      "analysis": "L’atlantisme garantit la protection de l’OTAN mais place la sécurité européenne sous dépendance américaine. Une Europe de la défense crédible demande des dépenses supplémentaires et une meilleure coordination industrielle, ce qui s’accorde mal avec 150 milliards d’euros d’économies. Cette tension entre ambition stratégique et rigueur est le principal point d’incertitude de cette ligne.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -458,8 +452,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Contrôle, intégration, pragmatisme exécutif.",
-      "analysis": "Continuité centre-droit.",
+      "position": "Le programme privilégie le contrôle des flux, l’intégration et une gestion pragmatique par l’exécutif.",
+      "analysis": "La Cour des comptes constate que les obligations de quitter le territoire sont peu exécutées, ce qui limite l’effet d’un simple durcissement des règles. Le contrôle des flux demande des moyens administratifs et des accords avec les pays d’origine, alors que le programme prévoit des économies sur la dépense publique. Selon l’OCDE, l’emploi et la maîtrise de la langue sont les facteurs qui jouent le plus sur l’intégration.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -484,8 +478,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Fermeté républicaine.",
-      "analysis": "Peu de rupture.",
+      "position": "Le programme défend une fermeté républicaine en matière de laïcité.",
+      "analysis": "La laïcité est inscrite dans la loi de 1905, complétée par la loi de 2021 sur le respect des principes de la République, et l’enjeu porte surtout sur l’application, qui dépend des moyens des préfectures et de l’Éducation nationale. Les enquêtes de l’Insee et de l’Ined sur les discriminations montrent que le risque de stigmatisation est perçu différemment selon les groupes. Le programme apporte peu de précisions sur de nouvelles règles, ce qui suggère une continuité.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -496,11 +490,6 @@
         "label": "Repère 2027 — fiscalité",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "laicite_ferme"
       ]
@@ -509,8 +498,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "Stabilité, règle d’or, pas de VIe.",
-      "analysis": "Présidentialisme + discipline budgétaire.",
+      "position": "Les institutions restent stables, avec l’inscription d’une règle d’or budgétaire et sans VIe République.",
+      "analysis": "Constitutionnaliser une règle d’or lierait les mains de futurs gouvernements, avec un contrôle assuré par le Conseil constitutionnel ou un organisme indépendant, comme le Haut Conseil des finances publiques. Les expériences étrangères, comme le frein à l’endettement allemand, montrent que ces règles imposent de la discipline, mais ont dû être assouplies en cas de crise. Le programme laisse intacts le présidentialisme et les sources de défiance mesurées par le Cevipof.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -521,11 +510,6 @@
         "label": "Repère 2027 — fiscalité",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "equilibre"
       ]
@@ -534,8 +518,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "UE assumée, compétitivité.",
-      "analysis": "Ancrage marché.",
+      "position": "Le programme assume l’appartenance à l’Union européenne et en fait un levier de compétitivité.",
+      "analysis": "L’Union offre un marché de grande taille et un cadre financier stable, mais ses règles budgétaires, réformées en 2024, fixent des trajectoires de déficit et de dette que la France doit respecter. Une priorité à la compétitivité rejoint les recommandations du rapport Draghi, qui souligne le besoin d’investissement massif. L’alignement avec une rigueur budgétaire nationale facilite le dialogue avec les partenaires frugaux, mais limite l’ambition d’un budget commun.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -560,8 +544,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Offre, maires, densification.",
-      "analysis": "Localisme ; volumes.",
+      "position": "La priorité va à l’offre de logements, au rôle des maires et à la densification.",
+      "analysis": "Les mises en chantier ont nettement reculé depuis 2022 (SDES), en raison des taux d’intérêt, du coût de la construction et du manque de foncier. Donner la main aux maires accélère les permis lorsque les élus y sont favorables, mais il peut aussi bloquer les projets dans les communes tendues, d’où les débats sur les obligations de la loi SRU. Les économies budgétaires pourraient réduire les aides à la pierre et les aides personnelles, qui soutiennent aujourd’hui les ménages modestes.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -587,8 +571,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Effort de défense, alliances.",
-      "analysis": "Budget.",
+      "position": "Le programme prévoit un effort de défense soutenu et un maintien des alliances.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit déjà une remontée nette des crédits sur plusieurs années, et un effort supplémentaire concurrence les autres dépenses dans un cadre où le programme veut réduire la dépense publique de 150 milliards d’euros. La sécurité du continent reste liée à l’engagement américain dans l’OTAN, ce qui alimente le débat sur l’autonomie européenne. L’industrie de défense peut créer des emplois, mais ses délais de production et de recrutement sont longs.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -612,34 +596,30 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Continuité, développement.",
-      "analysis": "Peu de doctrine distinctive.",
+      "position": "Le programme prévoit la continuité et le développement des territoires d’outre-mer, sans mesure distinctive annoncée.",
+      "analysis": "Les écarts avec la métropole restent importants : pauvreté plus élevée, chômage supérieur et prix alimentaires plus chers (Insee). Dans un contexte de réduction de la dépense publique, les dotations et les dispositifs fiscaux spécifiques pourraient être touchés, alors qu’ils soutiennent l’activité locale. Les besoins en eau, en logement et en infrastructures, par exemple à Mayotte et en Guyane, sont documentés par la Cour des comptes.",
       "tone": "neutre",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "Repère 2027 — fiscalité",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "equilibre",
         "recentrage"
-      ]
+      ],
+      "forYou": "Peu de mesures concrètes pour l’outre-mer, donc un effet matériel neutre pour vous."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Efficacité, résultats, autorités locales.",
-      "analysis": "Management plus que causes.",
+      "position": "La justice pénale est abordée sous l’angle de l’efficacité, des résultats et du rôle des autorités locales.",
+      "analysis": "Une logique de « résultats » suppose des indicateurs fiables et des moyens de greffe, alors que les juridictions et les prisons restent sous tension (CEPEJ, administration pénitentiaire). L’échelle locale peut améliorer la coordination police–parquet–mairie, mais n’élimine pas les goulots nationaux (places, délais, aide juridictionnelle). Sans cela, l’affichage d’efficacité reste difficile à tenir.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -650,23 +630,41 @@
         "label": "Repère 2027 — fiscalité",
         "url": "https://repere2027.fr/programmes/fiscalite/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete_militaire"
-      ]
+      ],
+      "forYou": "Votre situation personnelle avec la justice détermine l’effet réel de ces mesures."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Le programme met en avant l’égalité des chances, le mérite et les outils existants contre les discriminations, sans doctrine spécifique sur les discriminations systémiques.",
+      "analysis": "Les tests de discrimination à l’embauche (Dares, France Stratégie) et les baromètres du Défenseur des droits montrent que l’origine et l’adresse continuent d’influencer l’accès à l’emploi et au logement. Les outils actuels sont peu utilisés, car peu de victimes saisissent la justice. Les écarts de salaire entre femmes et hommes, autour de 14 % en équivalent temps plein selon l’Insee, ne font pas l’objet d’une mesure nouvelle.",
+      "tone": "neutre",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "Repère 2027 — fiscalité",
+        "url": "https://repere2027.fr/programmes/fiscalite/"
+      },
+      "orientationTags": [
+        "statu_quo_egalite",
+        "equilibre"
+      ],
+      "forYou": "Peu de propositions nouvelles ciblées, donc un effet estimé neutre pour la plupart des profils."
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "150 Md€ d’économies, règle d’or.",
-      "analysis": "Cohérence par austérité — exécution historique difficile.",
+      "position": "Le programme prévoit 150 milliards d’euros d’économies et l’inscription d’une règle d’or budgétaire.",
+      "analysis": "Avec un déficit proche de 6 % du PIB et une dette supérieure à 110 %, le diagnostic est partagé par la Cour des comptes et le Haut Conseil des finances publiques. Mais la Cour souligne que les plans d’économies précédents n’ont été que partiellement exécutés, et l’ampleur de l’effort envisagé réduit la marge d’erreur. Les économies s’accompagnent de baisses d’impôts de production, ce qui accroît le besoin de coupes.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -692,8 +690,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Heures, compétitivité, seniors.",
-      "analysis": "Offre de travail.",
+      "position": "Le programme mise sur le temps de travail, la compétitivité des entreprises et l’emploi des seniors.",
+      "analysis": "La France a un nombre d’heures travaillées par habitant inférieur à plusieurs voisins et un taux d’emploi des seniors plus bas qu’en Allemagne (OCDE, Insee). Augmenter l’offre de travail est utile quand la demande suit, mais une réduction des dépenses publiques et sociales peut aussi freiner l’activité à court terme. Les effets sur l’emploi des heures exonérées restent discutés, car les évaluations passées montrent un impact limité.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,

@@ -8,17 +8,21 @@ import {
   profileFromSearchParams,
   profileToSearchParams,
 } from './lib/profileUrl'
+import { navigate, pathToRoute, type AppRoute } from './lib/route'
 import { ProfileForm } from './components/ProfileForm'
 import { ImpactColumns } from './components/ImpactColumns'
 import { Ranking } from './components/Ranking'
 import { Methodo } from './components/Methodo'
 import { FeasibilityAnnex } from './components/FeasibilityAnnex'
 import { PrioritiesPanel } from './components/PrioritiesPanel'
+import { VotesPanel } from './components/VotesPanel'
 import { Modal } from './components/Modal'
+import { MethodePage } from './pages/MethodePage'
+import { CartesBenefices } from './pages/CartesBenefices'
 import type { Profile } from './types'
 import './App.css'
 
-type OpenModal = 'priorities' | 'methodo' | 'feasibility' | null
+type OpenModal = 'priorities' | 'methodo' | 'feasibility' | 'votes' | null
 
 function initialState(): { profile: Profile; showAll: boolean } {
   if (typeof window === 'undefined') {
@@ -32,14 +36,54 @@ function initialState(): { profile: Profile; showAll: boolean } {
   )
 }
 
+const PROFILE_OPEN_KEY = 'pp-profile-open'
+
+function readProfileOpen(): boolean {
+  if (typeof window === 'undefined') return true
+  try {
+    const v = window.localStorage.getItem(PROFILE_OPEN_KEY)
+    if (v === '0') return false
+    if (v === '1') return true
+  } catch {
+    /* ignore */
+  }
+  return true
+}
+
+function useAppRoute(): AppRoute {
+  const [route, setRoute] = useState<AppRoute>(() =>
+    typeof window === 'undefined' ? 'home' : pathToRoute(window.location.pathname),
+  )
+  useEffect(() => {
+    const sync = () => setRoute(pathToRoute(window.location.pathname))
+    window.addEventListener('popstate', sync)
+    return () => window.removeEventListener('popstate', sync)
+  }, [])
+  return route
+}
+
 export default function App() {
+  const route = useAppRoute()
   const boot = initialState()
   const [profile, setProfile] = useState<Profile>(boot.profile)
   const [showAllParties, setShowAllParties] = useState(boot.showAll)
   const [copied, setCopied] = useState(false)
   const [openModal, setOpenModal] = useState<OpenModal>(null)
+  const [profileOpen, setProfileOpen] = useState(readProfileOpen)
 
   const closeModal = useCallback(() => setOpenModal(null), [])
+
+  const toggleProfile = useCallback(() => {
+    setProfileOpen((open) => {
+      const next = !open
+      try {
+        window.localStorage.setItem(PROFILE_OPEN_KEY, next ? '1' : '0')
+      } catch {
+        /* ignore */
+      }
+      return next
+    })
+  }, [])
 
   const impacts = useMemo(
     () => computeImpacts(profile, showAllParties),
@@ -48,10 +92,22 @@ export default function App() {
   const ranked = useMemo(() => rankParties(impacts), [impacts])
 
   useEffect(() => {
+    if (route !== 'home') return
     const qs = profileToSearchParams(profile, showAllParties)
     const url = `${window.location.pathname}?${qs}`
     window.history.replaceState(null, '', url)
-  }, [profile, showAllParties])
+  }, [profile, showAllParties, route])
+
+  useEffect(() => {
+    const docPage = route !== 'home'
+    document.body.style.overflow = docPage ? 'auto' : ''
+    document.documentElement.dataset.page = route
+    if (docPage) setOpenModal(null)
+    return () => {
+      document.body.style.overflow = ''
+      delete document.documentElement.dataset.page
+    }
+  }, [route])
 
   async function copyLink() {
     const url = window.location.href
@@ -63,6 +119,9 @@ export default function App() {
       setCopied(false)
     }
   }
+
+  if (route === 'methode') return <MethodePage />
+  if (route === 'cartes') return <CartesBenefices />
 
   return (
     <div className="app">
@@ -79,9 +138,25 @@ export default function App() {
           <button
             type="button"
             className="shareBtn shareBtnPrimary"
+            onClick={toggleProfile}
+            aria-expanded={profileOpen}
+            aria-controls="profile-sidebar"
+          >
+            {profileOpen ? 'Masquer le profil' : 'Afficher le profil'}
+          </button>
+          <button
+            type="button"
+            className="shareBtn"
             onClick={() => setOpenModal('priorities')}
           >
             Priorités & orientations
+          </button>
+          <button
+            type="button"
+            className="shareBtn"
+            onClick={() => setOpenModal('votes')}
+          >
+            Votes
           </button>
           <button
             type="button"
@@ -100,15 +175,19 @@ export default function App() {
         </div>
       </header>
 
-      <main className="workspace">
-        <aside className="sidebar">
-          <ProfileForm
-            profile={profile}
-            onChange={setProfile}
-            onCopyLink={copyLink}
-            linkCopied={copied}
-          />
-        </aside>
+      <main
+        className={`workspace${profileOpen ? '' : ' workspaceProfileClosed'}`}
+      >
+        {profileOpen ? (
+          <aside className="sidebar" id="profile-sidebar">
+            <ProfileForm
+              profile={profile}
+              onChange={setProfile}
+              onCopyLink={copyLink}
+              linkCopied={copied}
+            />
+          </aside>
+        ) : null}
         <div className="results">
           <Ranking ranked={ranked} />
           <ImpactColumns
@@ -117,6 +196,9 @@ export default function App() {
             onToggleShowAll={() => setShowAllParties((v) => !v)}
             isRetired={profile.activity === 'retraite'}
             priorities={profile.priorities}
+            profile={profile}
+            onProfileChange={setProfile}
+            onOpenVotes={() => setOpenModal('votes')}
           />
         </div>
       </main>
@@ -124,10 +206,28 @@ export default function App() {
       <footer className="footer">
         <p className="footerLead">
           <strong>Disclaimer.</strong> Outil citoyen indépendant. Estimations
-          déterministes à partir de programmes et d’un modèle fiscal simplifié —
-          pas un avis d’imposition ni une projection officielle. Votes =
-          sélection de scrutins (ligne de groupe). Panier soins et climat =
-          ordres de grandeur pédagogiques. Vérifiez les sources liées.
+          simplifiées à partir de programmes — pas un avis d’imposition ni une
+          projection officielle. Voir{' '}
+          <a
+            href="/methode"
+            onClick={(e) => {
+              e.preventDefault()
+              navigate('methode')
+            }}
+          >
+            méthode
+          </a>{' '}
+          et{' '}
+          <a
+            href="/cartes"
+            onClick={(e) => {
+              e.preventDefault()
+              navigate('cartes')
+            }}
+          >
+            cartes & bénéfices
+          </a>
+          . Vérifiez les sources liées.
         </p>
       </footer>
 
@@ -142,7 +242,7 @@ export default function App() {
 
       <Modal
         open={openModal === 'methodo'}
-        title="Méthode, indice et limites"
+        title="Méthode et limites"
         onClose={closeModal}
         size="lg"
       >
@@ -154,8 +254,18 @@ export default function App() {
         title="Coût / faisabilité / délai"
         onClose={closeModal}
         size="lg"
+        fillHeight
       >
         <FeasibilityAnnex />
+      </Modal>
+
+      <Modal
+        open={openModal === 'votes'}
+        title="Votes à l’Assemblée (par pôles)"
+        onClose={closeModal}
+        size="lg"
+      >
+        <VotesPanel profile={profile} impacts={impacts} />
       </Modal>
     </div>
   )

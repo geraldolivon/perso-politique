@@ -1,192 +1,174 @@
+import { navigate } from '../lib/route'
 import styles from './Methodo.module.css'
 
-export function Methodo() {
+type Props = {
+  /** Liens vers les pages dédiées (masqués si on est déjà sur /methode). */
+  showPageLinks?: boolean
+}
+
+export function Methodo({ showPageLinks = true }: Props) {
   return (
     <div className={styles.body} aria-label="Méthode et limites">
       <div className={styles.block}>
-        <h3>Ce que fait cet outil</h3>
+        <h3>À quoi sert cet outil ?</h3>
         <p>
-          C’est une <strong>boussole pédagogique</strong>, pas un simulateur
-          officiel ni un conseil de vote. Il traduit des mesures encodées et des
-          stances de programmes en impacts illustratifs sur un profil, avec des
-          sources. Les chiffres sont déterministes et simplifiés.
+          C’est une <strong>boussole</strong> pour comparer des programmes
+          politiques à votre situation. Ce n’est ni un conseil de vote, ni une
+          simulation officielle. Les chiffres sont simplifiés et toujours les
+          mêmes pour un même profil : ils servent à comprendre des ordres de
+          grandeur, pas à remplir votre déclaration d’impôts.
         </p>
         <p>
-          Au premier chargement, le <strong>profil type</strong> combine des
-          repères démographiques INSEE (âge médian, revenu d’ordre médian,
-          etc.) et un ordre de priorités inspiré de l’
-          <strong>Eurobaromètre Standard</strong> (Commission européenne) sur
-          les problèmes les plus importants en France — pas un média partisan.
-          Les orientations politiques restent vides par défaut.
+          Au premier chargement, le profil proposé s’appuie sur des repères
+          démographiques (âge, revenu…) et sur un ordre de priorités inspiré de
+          l’Eurobaromètre (ce que les Français citent le plus comme problèmes).
+          Les « orientations » politiques restent vides : à vous de les remplir
+          si vous voulez.
         </p>
       </div>
 
       <div className={styles.block}>
-        <h3>L’« indice » n’est pas un verdict</h3>
+        <h3>Comment lire le classement ?</h3>
         <p>
-          Le classement repose sur des <strong>points bruts</strong>{' '}
-          (heuristique), puis un <strong>indice relatif 0–100</strong> dans le
-          peloton affiché : le 1er = 100, le dernier = 0, les autres au prorata.
-          Ainsi un « +10 » brut face à un « +46 » apparaît bas (loin du 1er),
-          pas « plutôt favorable » juste parce qu’il est positif. Ce n’est ni un
-          bien-être mesuré ni un conseil de vote.
+          Chaque parti reçoit d’abord des <strong>points</strong> selon
+          l’écart avec « Aujourd’hui », l’effet sur votre poche, les cartes du
+          programme, les votes passés, puis deux signaux secondaires (chance
+          d’être au second tour, et facilité à mettre en œuvre). Ces points sont
+          ensuite transformés en un <strong>indice de 0 à 100</strong> : le
+          mieux placé pour <em>votre</em> profil vaut 100, le dernier vaut 0,
+          les autres sont entre les deux.
         </p>
         <p>
-          L’indice vise surtout le <strong>« mieux pour vous »</strong> (pas «
-          le programme a une case cochée »). Points bruts :
+          Un score positif en points bruts peut donc rester bas sur l’indice
+          s’il est loin derrière le premier. L’indice dit « mieux pour vous
+          dans ce peloton », pas « bon en absolu ».
         </p>
         <ul>
           <li>
-            <strong>écarts chiffrés</strong> vs « Aujourd’hui » (salaire,
-            pension, durée, âge, reste à charge) — poids principal ;
+            <strong>Chiffres</strong> (salaire, pension, temps de travail, âge
+            de départ, reste à charge soins) : le plus important.
           </li>
           <li>
-            <strong>fiscal</strong> : par défaut, gain mensuel estimé (CSG /
-            IR). Si vous choisissez l’orientation{' '}
-            <em>redistribuer / taxer le haut</em>, ce n’est plus le gain CSG
-            pour tous qui prime ;
+            <strong>Impôts et cotisations</strong> : estimation mensuelle sur
+            votre budget — indépendante de vos goûts fiscaux déclarés.
           </li>
           <li>
-            <strong>cartes signées</strong> : <code>benefitHints</code> (qui
-            gagne / perd) — signe −1 / 0 / +1, pas le seul « existe » ;
+            <strong>Cartes du programme</strong> : chaque thème dit si la
+            mesure est présente, et pour qui elle compte comme un plus ou un
+            moins. Les détails et la règle sont sur une page dédiée.
           </li>
           <li>
-            <strong>orientations</strong> (popup Priorités) : une ligne
-            politique par thème qui pèse sur le score ;
+            <strong>Votes passés</strong> : alignement avec des scrutins
+            choisis (ligne majoritaire du groupe à l’époque), pas le programme
+            2027 d’un candidat.
           </li>
           <li>
-            <strong>votes</strong> : alignement à <code>helpsProfileIf</code> ;
+            <strong>Second tour</strong> : estimation à partir de sondages —
+            seulement si le programme vous convient déjà. Ce n’est pas une
+            consigne de vote.
           </li>
           <li>
-            <strong>viabilité 2ᵉ tour</strong> : estimation sondages, seulement
-            si l’offre vous correspond déjà —{' '}
-            <strong>pas une consigne de vote</strong> ;
-          </li>
-          <li>
-            <strong>exécutabilité</strong> (popup Coût / faisabilité) : signal
-            secondaire.
+            <strong>Coût / faisabilité</strong> : signal secondaire, qualitatif
+            (popup dédié).
           </li>
         </ul>
         <p>
-          Le bouton <strong>Priorités & orientations</strong> ouvre le
-          réordonnancement (rang 1 ≈ ×3,2 ; dernier ≈ ×0,45) et les orientations
-          par thème. Chaque carte du classement montre l’indice 0–100, les
-          points bruts, la chance estimée de 2ᵉ tour, et la décomposition.
+          Le bouton <strong>Priorités & orientations</strong> change l’ordre
+          des thèmes (ceux en haut pèsent plus sur l’indice). Les orientations
+          choisies (loyers, accueil, etc.) servent à la lecture dans chaque
+          rubrique, pas au calcul de l’indice.
         </p>
-        <p className={styles.note}>
-          Ex. sans viabilité, un PS « haut » sur le pouvoir d’achat peut
-          masquer une offre de gauche plus souvent dans le duo de tête des
-          enquêtes. Les % 2ᵉ tour sont une heuristique datée, pas une prédiction
-          électorale.
-        </p>
-        <p className={styles.legendIntro}>
-          Couleurs = place dans le peloton (indice relatif) :
+      </div>
+
+      <div className={styles.block}>
+        <h3>Couleurs des cartes</h3>
+        <p>
+          <strong>Vert</strong> = la mesure est présente dans le programme
+          encodé. <strong>Rouge</strong> = absente ou en retrait. Ce n’est pas
+          « bien » ou « mal pour vous » : une mesure présente peut vous
+          défavoriser, et une absence peut vous laisser indifférent.
         </p>
         <ul className={styles.legend} aria-label="Légende de l’indice">
           <li className={styles.legendGood}>
-            <span className={styles.dot} aria-hidden />≥ 70 / 100 — proche du
-            mieux classé pour votre profil
+            <span className={styles.dot} aria-hidden />
+            Indice ≥ 70 — proche du mieux classé pour votre profil
           </li>
           <li className={styles.legendNeutral}>
             <span className={styles.dot} aria-hidden />
-            35–69 / 100 — milieu de peloton
+            35 à 69 — milieu de peloton
           </li>
           <li className={styles.legendBad}>
             <span className={styles.dot} aria-hidden />
-            &lt; 35 / 100 — nettement derrière le 1er
+            Moins de 35 — nettement derrière le premier
           </li>
         </ul>
       </div>
 
       <div className={styles.block}>
-        <h3>Vert / rouge = présence, pas « bien / mal pour vous »</h3>
-        <p>
-          Une carte verte signifie surtout qu’une orientation ou une mesure est{' '}
-          <strong>affichée dans le programme encodé</strong>. Elle peut vous
-          être défavorable. Une carte rouge signifie absence ou retrait relatif
-          — pas forcément une mauvaise nouvelle pour votre cas.
-        </p>
-      </div>
-
-      <div className={styles.block}>
-        <h3>Fiscalité, soins, climat</h3>
+        <h3>Ce qui est volontairement simplifié</h3>
         <ul>
           <li>
-            <strong>Fiscalité</strong> : barème IR + CSG indicative, règles
-            parti par parti très simplifiées — pas un avis d’imposition.
+            <strong>Fiscalité</strong> : barème simplifié, pas un avis
+            d’imposition.
           </li>
           <li>
-            <strong>Soins</strong> : panier mensuel illustratif × taux de prise
-            en charge — ordre de grandeur, pas votre mutuelle réelle.
+            <strong>Soins</strong> : panier mensuel illustratif, pas votre
+            mutuelle réelle.
           </li>
           <li>
-            <strong>Climat / géopolitique « monde des enfants »</strong> :
-            scénarios pédagogiques par parti (±°C, risque de conflit),{' '}
-            <em>non scientifiques au sens d’une attribution causale fine</em>.
+            <strong>Climat / monde des enfants</strong> : scénarios
+            pédagogiques par parti, pas une prévision scientifique fine.
+          </li>
+          <li>
+            <strong>Emploi ou dette nationale</strong> : pas de modèle
+            économique complet.
           </li>
         </ul>
-      </div>
-
-      <div className={styles.block}>
-        <h3>Chance d’accéder au 2ᵉ tour</h3>
-        <p>
-          Chaque carte du classement affiche une estimation (ex. « 2e tour ~52 %
-          · Plausible »). Elle repose sur les intentions de vote 1er tour
-          publiées fin 2026, traduites en probabilité pédagogique d’être dans le
-          duo qualifié. Dans l’indice, ce signal ne compte que si l’offre vous
-          est déjà favorable.
-        </p>
-      </div>
-
-      <div className={styles.block}>
-        <h3>Votes passés</h3>
-        <p>
-          Sélection limitée de scrutins emblématiques ; positions ={' '}
-          <strong>ligne majoritaire de groupe</strong> à la date du vote, pas le
-          programme 2027 d’un candidat. Pour l’indice, chaque scrutin a une
-          règle pédagogique (qui gagne si « pour » / « contre ») et une courte
-          rationale — interprétation assumée, pas une vérité unique.
-        </p>
-      </div>
-
-      <div className={styles.block}>
-        <h3>Périmètre actuel (inclus)</h3>
-        <p>
-          Salaire / indexations, durée du travail, retraite, Sécu / reste à
-          charge, fiscalité simplifiée, financement, héritage, services publics,
-          mobilité scolaire, écologie, sécurité, géopolitique / climat pour
-          descendants, plus les axes programmes : immigration, laïcité,
-          institutions / Ve République, Europe, logement, défense, outre-mer,
-          justice pénale, cohérence budgétaire (« qui paie »), emploi macro — et
-          une sélection de votes.
-        </p>
-        <p>
-          Partis (gauche → droite) : PCF, LFI, PS/PP, Écologistes, Ensemble,
-          Horizons, LR, RN (+ colonne « Aujourd’hui »).
-        </p>
-      </div>
-
-      <div className={styles.block}>
-        <h3>Limites restantes</h3>
-        <p>
-          Pas de chiffrage macro exhaustif ni de simulation d’emploi
-          économétrique ; pas de couverture de tous les scrutins ; les stances
-          restent des synthèses encodées. Voir aussi le popup{' '}
-          <strong>Coût / faisabilité</strong> (qualitatif, thèmes sélectionnés).
-        </p>
         <p className={styles.note}>
           L’absence d’un détail n’est pas un jugement : c’est une limite
-          d’encodage volontaire pour garder l’outil lisible.
+          d’encodage pour garder l’outil lisible.
         </p>
       </div>
 
       <div className={styles.block}>
-        <h3>Traçabilité</h3>
+        <h3>Où voir le détail des cartes ?</h3>
         <p>
-          Données dans le dépôt (<code>src/data/</code>) : programmes,
-          fiscal.json, votes.json, climat.json, feasibility.json, baseline,
-          secondRound.json. Sources liées sur chaque carte. Outil citoyen
-          indépendant, non affilié à un parti.
+          Pour chaque parti et chaque thème, une page liste la position, si la
+          mesure est retenue, à qui elle est attribuée comme un plus ou un
+          moins, et pourquoi — en langage clair.
+        </p>
+        {showPageLinks ? (
+          <div className={styles.links}>
+            <button
+              type="button"
+              className={styles.linkBtn}
+              onClick={() => navigate('cartes')}
+            >
+              Ouvrir la liste des cartes et des bénéfices
+            </button>
+            <button
+              type="button"
+              className={styles.linkBtnSecondary}
+              onClick={() => navigate('methode')}
+            >
+              Ouvrir cette méthode en page entière
+            </button>
+          </div>
+        ) : null}
+      </div>
+
+      <div className={styles.block}>
+        <h3>Partis et thèmes couverts</h3>
+        <p>
+          PCF, LFI, PS / Place publique, Écologistes, Ensemble, Horizons, LR,
+          RN, plus la colonne « Aujourd’hui ». Thèmes : salaires, retraites,
+          fiscalité, santé, logement, écologie, sécurité, immigration, laïcité,
+          discriminations, institutions, Europe, défense, outre-mer, justice,
+          emploi, et votes par grands pôles.
+        </p>
+        <p className={styles.note}>
+          Outil citoyen indépendant, non affilié à un parti. Vérifiez toujours
+          les sources indiquées sur les cartes.
         </p>
       </div>
     </div>

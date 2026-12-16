@@ -8,13 +8,6 @@ import type {
   StanceAxis,
 } from '../types'
 import { normalizePriorities, priorityWeight, PRIORITY_DEFS } from './priorities'
-import {
-  DIRECTION_OPPOSITES,
-  normalizeDirections,
-  scopeForAxis,
-  type DirectionId,
-  type PriorityDirections,
-} from './priorityDirections'
 import { penibiliteAtLeast, resolvePenibilite } from './penibilite'
 import baselineData from '../data/baseline.json'
 
@@ -39,6 +32,9 @@ export function profileBenefitGroups(profile: Profile): Set<ExposureGroup> {
   if (profile.age <= 30) set.add('jeunes')
   if (profile.activity === 'retraite') set.add('retraites')
   if (profile.propriete !== 'locataire') set.add('proprietaires')
+  if (profile.residence === 'outre_mer') set.add('ultramarins')
+  if (profile.gender === 'femme' || profile.gender === 'autre') set.add('femmes')
+  if (profile.discriminationExperience === 'oui') set.add('discrimine_apparence')
   if (PATRIMOINE_ORDER.indexOf(profile.patrimoine) >= PATRIMOINE_ORDER.indexOf('moyen')) {
     set.add('heritiers')
   }
@@ -50,6 +46,13 @@ function hits(groups: ExposureGroup[] | undefined, profile: Set<ExposureGroup>):
   return groups.some((g) => profile.has(g))
 }
 
+/**
+ * Convention : `helps` / `hurts` = effet SI la proposition est dans le programme.
+ * - exists:true  + helps → +1 ; + hurts → −1
+ * - exists:false + helps → −1 (protection / mesure utile absente)
+ * - exists:false + hurts → 0  (on ne compte plus « absence d’un mal » comme un gain
+ *   — trop de faux positifs ; une politique dure présente = exists:true + hurts)
+ */
 function benefitFromHints(
   exists: boolean,
   helps: ExposureGroup[] | undefined,
@@ -64,42 +67,15 @@ function benefitFromHints(
     if (hurt && !helped) return -1
     return 0
   }
+  // Mesure absente : seul le manque d’une aide compte (négatif).
   if (helped && !hurt) return -1
-  if (hurt && !helped) return 1
   return 0
 }
 
 /**
- * Alignement à la direction utilisateur (si définie) via orientationTags.
- * +1 si le parti porte votre orientation, −1 s’il porte surtout l’opposé.
- */
-function benefitFromDirection(
-  axis: StanceAxis,
-  exists: boolean,
-  tags: string[] | undefined,
-  directions: PriorityDirections,
-): BenefitSign | null {
-  const scope = scopeForAxis(axis)
-  if (!scope) return null
-  const wanted = directions[scope] as DirectionId | undefined
-  if (!wanted || !tags?.length) return null
-
-  const match = tags.includes(wanted)
-  const opposed = (DIRECTION_OPPOSITES[wanted] ?? []).some((t) =>
-    tags.includes(t),
-  )
-
-  // Les tags décrivent la ligne politique du parti (indépendamment du
-  // booléen « exists » de la carte, qui sert surtout à l’affichage vert/rouge).
-  void exists
-  if (match) return 1
-  if (opposed) return -1
-  return null
-}
-
-/**
- * Signe « mieux pour vous » : hints socio-économiques + direction utilisateur
- * (la direction prime quand elle est renseignée et que la stance a des tags).
+ * Signe « mieux pour vous » : uniquement les hints socio-économiques du
+ * programme vs le profil (revenus, pénibilité, famille…). Les orientations
+ * déclarées ne rentrent pas ici — elles restent une lecture séparée.
  */
 export function resolveBenefitForYou(
   stance: Pick<
@@ -107,18 +83,10 @@ export function resolveBenefitForYou(
     'exists' | 'benefitHints' | 'exposes' | 'tone' | 'orientationTags' | 'axis'
   >,
   profileGroups: Set<ExposureGroup>,
-  directions?: Profile['directions'],
+  _directions?: Profile['directions'],
 ): BenefitSign {
+  void _directions
   const exists = Boolean(stance.exists)
-  const dirs = normalizeDirections(directions)
-  const fromDir = benefitFromDirection(
-    stance.axis,
-    exists,
-    stance.orientationTags,
-    dirs,
-  )
-  if (fromDir !== null) return fromDir
-
   return benefitFromHints(
     exists,
     stance.benefitHints?.helps,

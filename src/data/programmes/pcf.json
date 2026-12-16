@@ -106,7 +106,7 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Indexation des salaires mise en avant avec la hausse du SMIC.",
+      "position": "Le PCF propose une forte hausse du SMIC, à 2 200 € brut par mois, et l’indexation des salaires.",
       "forYou": "Les salaires suivraient mieux les prix / le SMIC revalorisé.",
       "tone": "favorable",
       "exists": true,
@@ -119,7 +119,7 @@
         "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
         "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
       },
-      "analysis": "Indexation liée à la hausse du SMIC : protège le bas de l’échelle. Effet d’entraînement possible sur les grilles ; vigilance sur l’emploi peu qualifié et les très petites structures.",
+      "analysis": "Ce montant représente environ un cinquième de plus que le SMIC actuel, et la France a déjà l’un des salaires minimums les plus élevés de l’OCDE par rapport au salaire médian. Une telle hausse tirerait vers le haut les grilles de salaires de nombreuses branches, mais augmenterait fortement le coût du travail dans les petites entreprises et les secteurs à faible marge. L’effet sur l’emploi peu qualifié est le principal point d’incertitude et dépend d’éventuelles compensations.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -138,7 +138,7 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Pensions revalorisées et indexées dans une logique de salaire différé ; retraite à 60 ans pour toutes et tous.",
+      "position": "Le PCF propose de revaloriser et d’indexer les pensions, considérées comme un salaire différé, et de rétablir la retraite à 60 ans pour toutes et tous.",
       "forYou": "Niveau de pension et indexation présentés comme un droit lié au travail, pas comme une variable d’ajustement budgétaire.",
       "tone": "favorable",
       "exists": true,
@@ -151,7 +151,7 @@
         "label": "Fabien Roussel 2027 — Retraite à 60 ans",
         "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
       },
-      "analysis": "Pensions comme salaire différé indexé / revalorisé. Fortement protecteur pour les retraités ; exige un financement cotisations / capital productif à la hauteur.",
+      "analysis": "Considérer la pension comme un salaire différé conduit à la faire suivre l’évolution des revenus d’activité plutôt que de la traiter comme une variable d’ajustement, ce qui protège le niveau de vie des retraités. Le Conseil d’orientation des retraites (COR) rappelle toutefois qu’un départ plus précoce et des pensions plus élevées augmentent à la fois les dépenses et la durée de versement. Le financement repose alors sur la hausse des cotisations et sur la création d’emplois, ce qui rend la trajectoire sensible à la conjoncture.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -170,7 +170,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Orientation de compression des inégalités salariales ; pas toujours le plafond 1–20 formulé comme LFI.",
+      "position": "Le PCF veut réduire les inégalités salariales, sans retenir de plafond unique comme le rapport de 1 à 20 proposé par LFI.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -188,7 +188,7 @@
         "label": "Fabien Roussel 2027 — SMIC à 2 200 € brut",
         "url": "https://www.fabienroussel2027.fr/pages/7HZjytpL7f7QxpXnHWl7xL/smic-a-2-200-eur-brut-par-mois"
       },
-      "analysis": "Compression des inégalités sans toujours un plafond unique. Direction claire ; efficacité dépend des instruments concrets (grilles, fiscalité, gouvernance).",
+      "analysis": "Sans plafond, la réduction des écarts passe par des outils indirects : forte hausse du SMIC pour le bas de l’échelle, grilles de salaires, fiscalité et poids des salariés dans la gouvernance des entreprises. Chacun a ses limites : le SMIC resserre le bas de l’échelle sans toucher aux plus hauts salaires, et la fiscalité des hauts revenus n’agit qu’après coup. Pour les écarts femmes-hommes, qui restent de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, l’index d’égalité professionnelle existant en France montre qu’un outil de mesure seul ne suffit pas sans sanction.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -207,7 +207,7 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Semaine de 32 heures pour toutes et tous, sans diminution de salaire.",
+      "position": "Le PCF propose une semaine de 32 heures pour toutes et tous, sans baisse de salaire.",
       "forYou": "Volume hebdomadaire annoncé nettement inférieur à 35 h.",
       "tone": "favorable",
       "exists": true,
@@ -216,7 +216,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "32 h / réduction du temps : partage de la productivité. Gains emploi–santé potentiels si le coût est socialisé ; sinon report sur prix ou marges.",
+      "analysis": "Passer de 35 à 32 heures à salaire maintenu augmente d’environ 9 % le coût de chaque heure travaillée, soit davantage que les gains de productivité annuels habituels en France. Les évaluations des 35 heures de 1998-2002 (Dares, Insee) évoquent des créations d’emplois, mais avec une modération salariale et des allègements de cotisations qui n’auraient pas d’équivalent évident ici. Là où l’on recrute déjà difficilement, comme à l’hôpital ou dans l’industrie, la mesure pourrait aggraver les pénuries ou pousser à intensifier le travail.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -235,7 +235,7 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "ISF triplé, IR à 15 tranches, suppression progressive de la CSG, TVA baissée, PFU supprimé.",
+      "position": "Le PCF propose de tripler l’impôt sur la fortune, de passer à 15 tranches d’impôt sur le revenu, de supprimer progressivement la CSG, de baisser la TVA et de supprimer la taxe forfaitaire de 30 % sur les revenus du capital.",
       "forYou": "Effort fiscal recentré sur le patrimoine et les hauts revenus ; bas salaires plutôt protégés.",
       "tone": "favorable",
       "exists": true,
@@ -246,7 +246,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Taxation du capital et fin d’exonérations. Redistributif et finançant la Sécu ; fuite des bases et contentieux fiscaux sont les freins classiques.",
+      "analysis": "La CSG rapporte plus de 100 milliards d’euros par an, de sorte que sa suppression devrait être compensée par d’autres recettes comme les cotisations ou l’impôt sur le revenu, dont le détail compte beaucoup pour savoir qui y gagne. Baisser la TVA profite proportionnellement davantage aux ménages modestes, qui consacrent une plus grande part de leur revenu à la consommation, mais chaque point coûte plusieurs milliards d’euros et n’est pas toujours répercuté sur les prix. Supprimer le prélèvement forfaitaire unique ferait revenir les dividendes au barème progressif, alors que l’IPP montre que ces revenus sont très concentrés parmi les plus riches.",
       "benefitHints": {
         "helps": [
           "bas_revenus"
@@ -263,9 +263,9 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers : plus d’emplois et de salaires → plus de cotisations ; contribution des revenus financiers des entreprises ; fin d’exonérations ; taxation du capital.",
-      "analysis": "Schéma « croissance par la demande » : hausses salariales financent la Sécu si l’emploi tient. Contre-argument classique (élasticité travail/capital) : hausse du coût du travail peut réduire l’embauche ou accélérer l’automatisation. La contribution sur revenus financiers élargit l’assiette au-delà du salaire — pertinente face à la financiarisation — mais dépend de la traçabilité et de la mobilité des bases. Lecture sociologique : travail productif comme fondement de la solidarité, contre la rente.",
-      "forYou": "Financement par l’activité et le capital, pas par la baisse de vos droits sociaux.",
+      "position": "Le PCF finance ses mesures en créant des emplois et en augmentant les salaires pour élargir les cotisations, en faisant contribuer les revenus financiers des entreprises, en supprimant des exonérations et en taxant davantage le capital.",
+      "analysis": "Ce schéma de croissance par la demande suppose que l’emploi se maintienne malgré un coût du travail plus élevé, ce que contestent les économistes qui craignent moins d’embauches ou plus d’automatisation. Faire contribuer les revenus financiers des entreprises élargit l’assiette au-delà des salaires, mais la mobilité du capital et les possibilités d’optimisation en limitent le rendement. Supprimer des exonérations de cotisations, évaluées à de l’ordre de 70 milliards d’euros par an par la Cour des comptes, rapporterait beaucoup mais renchérirait les emplois proches du SMIC.",
+      "forYou": "Le financement viendrait surtout de l’activité et du capital, pas d’une baisse de vos droits sociaux.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -294,7 +294,7 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Retraite à 60 ans pour toutes et tous ; priorité affichée aux métiers pénibles et à l’espérance de vie en bonne santé.",
+      "position": "Le PCF veut la retraite à 60 ans pour toutes et tous, avec une priorité affichée aux métiers pénibles et à l’espérance de vie en bonne santé.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -308,7 +308,7 @@
         "label": "Fabien Roussel 2027 — Retraite à 60 ans",
         "url": "https://www.fabienroussel2027.fr/pages/6PvrviL8flP14wf1fPJglI/retraite-a-60-ans"
       },
-      "analysis": "60 ans pour tous + priorité pénibilité. Très favorable aux carrières longues/usées ; coût démographique élevé sans hausse d’activité ou de cotisations.",
+      "analysis": "Un départ à 60 ans pour tous bénéficie d’abord aux carrières longues et usantes, qui connaissent les plus faibles espérances de vie sans incapacité selon l’Insee et la Drees. Cet avantage est toutefois offert à l’ensemble des assurés, y compris ceux dont le métier est peu pénible, ce qui explique en partie le coût élevé : le gouvernement chiffrait la réforme de 2023 à environ 18 milliards d’euros d’économies par an en 2030. Sans hausse de l’emploi ou des cotisations, le ratio entre actifs et retraités rend la soutenabilité difficile.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -327,7 +327,7 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Renforcement du public et de la répartition ; pas de bascule vers le privé.",
+      "position": "Le PCF veut renforcer les services publics et le système de répartition, sans basculer vers le privé.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -337,7 +337,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Extension du public. Égalise l’accès si la qualité suit ; contrainte de recrutement et de financement public.",
+      "analysis": "Un service public élargi garantit une égalité d’accès et protège les ménages modestes des coûts privés, à condition d’en maintenir la qualité. L’effort suppose de recruter dans des métiers déjà en tension (enseignants, personnels hospitaliers, aides à domicile) et de financer durablement les emplois publics. Pour les retraites, la défense de la répartition signifie que les pensions restent financées par les cotisations des actifs, donc dépendantes de l’emploi et des salaires.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -357,7 +357,7 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Élargissement de l’assiette de cotisations (revenus financiers) au profit de la Sécu.",
+      "position": "Le PCF veut renforcer la Sécurité sociale en élargissant ses cotisations aux revenus financiers, afin de mieux prendre en charge les soins.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -367,7 +367,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Logique de socialisation des soins. Réduit le reste à charge ; tension offre / demande à anticiper.",
+      "analysis": "Les revenus financiers contribuent aujourd’hui à la Sécurité sociale surtout par la CSG et les prélèvements sociaux, alors que les cotisations ouvrent des droits et sont assises sur le travail, donc le changement de nature de la ressource est un enjeu en soi. Selon la Drees, les ménages paient environ 7 % des dépenses de santé en direct, et les complémentaires environ 12 % : réduire cette part exige une prise en charge publique plus large et donc un financement à la hauteur. Les tensions sur l’offre de soins, avec les déserts médicaux et les délais d’attente, ne disparaîtraient pas avec les seuls remboursements.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -386,7 +386,7 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Investissement dans les services publics éducatifs et culturels, salaires et emploi comme leviers d’ascension sociale.",
+      "position": "Le PCF veut investir dans l’école et la culture publiques et faire des salaires et de l’emploi des leviers d’ascension sociale.",
       "tone": "favorable",
       "exists": true,
       "exposes": [
@@ -397,7 +397,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "École et services comme ascenseur. Cohérent avec la sociologie de la reproduction (Bourdieu) : agir sur l’institution scolaire plus que sur le mérite individuel isolé.",
+      "analysis": "L’OCDE estime qu’il faudrait en France environ six générations à une famille modeste pour atteindre le revenu moyen, ce qui montre le poids de la reproduction sociale. L’approche du PCF agit à la fois sur l’institution scolaire et sur le marché du travail, plutôt que sur le seul mérite individuel. L’effet de l’école dépend de la qualité de l’enseignement et de la mixité des établissements, pas uniquement du budget, et il est lent à apparaître.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -416,7 +416,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Urgence climatique + reconquête industrielle publique ; ZFE avec aides.",
+      "position": "Le PCF place l’urgence climatique au centre et associe la transition à une reconquête industrielle publique, avec des zones à faibles émissions accompagnées d’aides.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -427,7 +427,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Écologie populaire / planification. Cherche à lier climat et justice sociale ; succès lié à la crédibilité industrielle de la reconversion.",
+      "analysis": "L’empreinte carbone de la France, qui inclut les produits importés, dépasse nettement ses émissions sur le territoire (Haut conseil pour le climat, SDES), donc relocaliser l’industrie peut réduire l’empreinte mondiale. En contrepartie, les émissions du territoire peuvent augmenter si cette industrie n’est pas elle-même décarbonée, ce qui suppose notamment une électricité abondante, comme l’analyse RTE dans ses scénarios à 2050. Les aides aux ménages sont décisives pour que les zones à faibles émissions ne pénalisent pas ceux qui ne peuvent pas changer de véhicule.",
       "benefitHints": {
         "helps": [
           "jeunes",
@@ -446,7 +446,7 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Progressivité forte des droits de succession, franchise (ordre de 170–200 k€ selon textes), effort sur les très hauts patrimoines.",
+      "position": "Le PCF veut des droits de succession beaucoup plus progressifs, avec une franchise de l’ordre de 170 000 à 200 000 € qui protège les petites transmissions et un effort accru sur les très gros patrimoines.",
       "forYou": "Transmissions modestes protégées ; gros patrimoines davantage taxés.",
       "tone": "mixte",
       "exists": true,
@@ -462,7 +462,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Droits relevés sur hauts patrimoines. Redistribution successorale ; mêmes limites d’évitement que toute fiscalité patrimoniale.",
+      "analysis": "La franchise annoncée est plus élevée que l’abattement actuel de 100 000 € par enfant et par parent, mais les textes ne précisent pas toujours si elle s’applique à l’ensemble de l’héritage ou à chaque héritier, ce qui change beaucoup le résultat pour les familles. La progressivité plus forte peut réduire la transmission des inégalités, mais ses effets dépendent du sort réservé à l’assurance-vie, aux pactes Dutreil et aux démembrements de propriété, qui permettent aujourd’hui d’alléger la taxation des plus gros patrimoines. Comme pour tout impôt patrimonial, le risque est un départ des patrimoines les plus mobiles et une assiette qui se réduit.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -480,8 +480,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Sécurité par le progrès social : services publics, emploi, école, justice de proximité — l’insécurité lue d’abord comme symptôme de relégation et de sous-investissement public.",
-      "analysis": "Proche de la criminologie sociale : traiter les causes (précarité, ségrégation). Efficace sur le long terme si les moyens suivent ; peut être jugé insuffisant face à l’urgence des faits violents si l’offre judiciaire et policière de terrain reste faible.",
+      "position": "Le PCF fait reposer la sécurité d’abord sur l’emploi, l’école, les services publics et une justice de proximité, plutôt que sur une seule logique répressive.",
+      "analysis": "Cette lecture rejoint la criminologie qui relie la délinquance à la précarité et à la ségrégation spatiale, et les enquêtes de victimation du ministère de l’Intérieur confirment la concentration des atteintes dans certains quartiers. Les effets de ces politiques sociales se mesurent sur le long terme et sont difficiles à isoler, alors que les attentes de réponse rapide face aux violences sont immédiates. Le programme sera jugé aussi sur la présence effective de la police et de la justice dans les territoires concernés.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -495,7 +495,6 @@
       },
       "benefitHints": {
         "helps": [
-          "tous",
           "familles",
           "bas_revenus"
         ]
@@ -509,7 +508,7 @@
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Paix, coopération internationale, critique de la logique de blocs.",
+      "position": "Le PCF défend la paix, la coopération internationale et une critique de la logique de blocs.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -523,7 +522,7 @@
         "label": "Fabien Roussel 2027 — Nos propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "analysis": "Paix et non-alignement critique. Réduit l’escalade militaire ; débat sur la capacité de dissuasion face aux conflits régionaux.",
+      "analysis": "Refuser la logique de blocs vise à réduire le risque d’escalade et à privilégier la négociation, ce qui rejoint une longue tradition diplomatique française. Cette approche est contestée depuis l’invasion de l’Ukraine en 2022, car elle pourrait être perçue comme affaiblissant la dissuasion collective face à un État qui recourt à la force. Son efficacité dépend de la possibilité de convaincre des partenaires hors de l’Union européenne, ce que le seul principe ne garantit pas.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -534,8 +533,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Droits, régularisation travail, égalité, opposition à la forteresse.",
-      "analysis": "Proche LFI ; capacité d’accueil et emploi déclarés.",
+      "position": "Le PCF défend l’égalité des droits des personnes immigrées, la régularisation par le travail et refuse une logique de « forteresse » européenne.",
+      "analysis": "Une régularisation fondée sur l’emploi s’appuie sur des critères comme l’ancienneté de séjour et le travail effectif, à l’image de la circulaire de 2012, et donne accès à des droits et à des cotisations. L’impact dépend du nombre de personnes concernées, qui se compte en centaines de milliers selon les estimations, et de leur capacité à trouver un emploi déclaré, notamment dans les métiers en tension recensés par la Dares. Le Pacte européen sur la migration et l’asile encadre ce que la France peut décider seule, et la capacité d’accueil en logement reste un point d’appui à dimensionner.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -561,8 +560,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Laïcité émancipatrice, école publique.",
-      "analysis": "Tradition républicaine de gauche.",
+      "position": "Le PCF défend une laïcité qui émancipe, appuyée sur l’école publique.",
+      "analysis": "Cette approche se rattache à la tradition républicaine de gauche, qui voit dans l’école laïque un espace commun garantissant l’égalité entre élèves quelle que soit leur origine. Elle laisse ouvertes des questions sur lesquelles les lectures divergent, notamment le financement public de l’enseignement privé sous contrat, qui scolarise plus d’un élève sur six, et l’application aux signes religieux. Les textes disponibles ne détaillent pas ces points, ce qui laisse une marge d’interprétation.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -572,11 +571,6 @@
       "source": {
         "label": "Fabien Roussel 2027 — propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
-      },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
       },
       "orientationTags": [
         "laicite_ferme"
@@ -586,8 +580,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "VIe / démocratie sociale, proportionnelle.",
-      "analysis": "Rupture institutionnelle.",
+      "position": "Le PCF veut passer à une VIe République fondée sur une démocratie sociale et introduire la proportionnelle.",
+      "analysis": "La démocratie sociale vise à donner plus de poids aux salariés et à leurs représentants dans les décisions, dans l’entreprise comme au niveau politique, ce qui suppose de définir précisément leurs nouveaux droits. Une réforme de cette ampleur exige une révision de la Constitution, qui passe soit par un référendum, soit par un vote à la majorité des trois cinquièmes du Congrès. La proportionnelle représenterait plus fidèlement les courants politiques, mais favoriserait des coalitions et des majorités moins stables.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -598,11 +592,6 @@
         "label": "Fabien Roussel 2027 — propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "souverainete"
       ]
@@ -611,8 +600,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "Europe sociale, non aux traités austéritaires.",
-      "analysis": "Conflit potentiel avec règles UE.",
+      "position": "Le PCF défend une Europe sociale et refuse les traités d’austérité.",
+      "analysis": "Les règles budgétaires européennes limitent déjà le déficit à 3 % du PIB et la dette à 60 %, et la France fait l’objet d’une procédure pour déficit excessif. Modifier les traités nécessite l’unanimité des États membres, ce qui rend la voie négociée lente et incertaine. Une application sélective des règles ouvrirait un conflit avec la Commission et pourrait coûter cher en taux d’emprunt, tout en élargissant la marge de manœuvre de la politique sociale.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -636,8 +625,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Construction publique, loyers, nationalisations ciblées possibles.",
-      "analysis": "Volumes vs financement.",
+      "position": "Le PCF veut développer la construction publique de logements, agir sur les loyers et n’exclut pas des nationalisations ciblées.",
+      "analysis": "Le logement social est déjà un levier important, financé en France par le Livret A et la Caisse des dépôts, mais la demande dépasse très largement le nombre de logements attribués chaque année. Les nationalisations évoquées auraient un coût d’indemnisation à préciser, et les textes ne disent pas toujours quels secteurs seraient concernés. Le principal obstacle reste la capacité à produire des logements là où la demande est forte, où le foncier est cher et où les contraintes locales d’urbanisme jouent.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -666,8 +655,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Paix, non-alignement critique, industrie.",
-      "analysis": "Comme LFI, arbitrage alliances.",
+      "position": "Le PCF met en avant la paix et un non-alignement critique, en s’appuyant sur l’industrie nationale.",
+      "analysis": "La défense française repose sur une industrie qui emploie de l’ordre de 200 000 personnes et dont une part du chiffre d’affaires dépend des exportations d’armement, ce qui crée un lien entre emploi et politique étrangère. Une posture non alignée donne plus d’autonomie de décision mais complique les opérations avec les alliés, et les engagements de l’OTAN pour 2025 portent à 3,5 % du PIB l’effort militaire de base. L’arbitrage porte donc sur l’autonomie stratégique face à la sécurité collective, avec un coût budgétaire élevé dans les deux cas.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -691,13 +680,13 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Égalité réelle, développement.",
-      "analysis": "Investissement lourd.",
+      "position": "Le PCF affiche un objectif d’égalité réelle et de développement pour les outre-mer.",
+      "analysis": "Les écarts sont considérables : le taux de chômage y est souvent le double de celui de l’Hexagone et la pauvreté bien plus fréquente, selon l’Insee, avec des situations extrêmes en Guyane et à Mayotte. Le développement local suppose de réduire la dépendance aux importations et de diversifier des économies souvent fondées sur l’emploi public et le commerce. La loi de 2017 sur l’égalité réelle outre-mer existe déjà, ce qui pose la question de la mise en œuvre plutôt que du seul affichage.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "Fabien Roussel 2027 — propositions",
@@ -705,20 +694,21 @@
       },
       "benefitHints": {
         "helps": [
-          "tous"
+          "ultramarins"
         ]
       },
       "orientationTags": [
         "egalite_territoires",
         "equilibre"
-      ]
+      ],
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Prévention, moyens, justice de classe dénoncée.",
-      "analysis": "Long terme vs urgence des faits.",
+      "position": "Le PCF privilégie la prévention, demande plus de moyens pour la justice et dénonce une justice qui traiterait différemment les milieux sociaux, une « justice de classe ».",
+      "analysis": "Les travaux de sociologie pénale, dont ceux du CESDIP, montrent que la prison touche surtout des milieux modestes, mais cela reflète aussi la nature des infractions les plus poursuivies, souvent de voie publique, plutôt qu’une seule inégalité de traitement. Les délits économiques et financiers sont plus complexes à instruire et à sanctionner, ce qui renvoie aux moyens des parquets spécialisés. Plus de prévention donnerait des résultats à long terme, tandis que les victimes attendent des réponses rapides, d’où l’enjeu d’une justice effectivement dotée en magistrats et en greffiers.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -729,23 +719,46 @@
         "label": "Fabien Roussel 2027 — propositions",
         "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "equilibre"
-      ]
+      ],
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Le PCF défend l’égalité des droits et la lutte contre les discriminations au travail et dans l’accès aux services, en donnant la priorité au collectif et à la justice sociale.",
+      "analysis": "Cette approche universaliste agit surtout par les services publics et le droit du travail, ce qui bénéficie à tous mais peut laisser de côté des discriminations qui ne se réduisent pas à la situation sociale. Les testings de la Dares et du Défenseur des droits montrent pourtant des écarts persistants selon l’origine ou le sexe, ce qui alimente le débat sur la nécessité d’outils plus ciblés. Prouver une discrimination reste difficile, et l’inspection du travail comme les juridictions manquent de moyens pour traiter les cas.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "Fabien Roussel 2027 — propositions",
+        "url": "https://www.fabienroussel2027.fr/pages/1rwsiNi7SAI0XvTGq0MO4N/nos-propositions"
+      },
+      "orientationTags": [
+        "anti_discrimination",
+        "equilibre"
+      ],
+      "benefitHints": {
+        "helps": [
+          "discrimine_apparence",
+          "femmes"
+        ]
+      }
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Cotisations, capital, fin d’exonérations.",
-      "analysis": "Sensibilité bases fiscales.",
+      "position": "Le PCF finance ses mesures par les cotisations, la taxation du capital et la fin d’exonérations.",
+      "analysis": "La synthèse disponible ne permet pas d’évaluer le solde global entre dépenses et recettes, ce qui limite la comparaison avec des budgets complètement chiffrés. Les recettes attendues dépendent beaucoup de la réaction des contribuables et des entreprises, que les évaluations de l’OFCE et de l’IPP traitent avec des hypothèses différentes. Avec une dette de plus de 110 % du PIB et environ 50 milliards d’euros d’intérêts par an, la trajectoire resterait très sensible aux taux d’emprunt.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -774,8 +787,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emploi industriel, 32 h, salaires.",
-      "analysis": "Demande + industrie ; coût du travail.",
+      "position": "Le PCF mise sur l’emploi industriel, la semaine de 32 heures et la hausse des salaires pour créer des emplois.",
+      "analysis": "L’industrie représente environ un emploi sur dix en France et le commerce extérieur de biens est durablement déficitaire, ce qui motive la priorité donnée à la réindustrialisation. Celle-ci bute sur le manque de main-d’œuvre qualifiée dans plusieurs filières, et la réduction du temps de travail diminuerait encore les heures disponibles dans ces métiers. La hausse des salaires soutiendrait la demande, mais une partie se reporterait sur des produits importés tant que l’appareil productif n’aurait pas été reconstitué.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,

@@ -1,13 +1,19 @@
 {
-  "asOf": "2026-12-01",
-  "note": "Sélection de scrutins publics emblématiques (Assemblée). Positions = ligne majoritaire du groupe à la date du vote. Le champ helpsProfileIf est une règle déclarative pédagogique (pas un jugement moral unique) : il dit pour quels profils un pour ou un contre est compté comme aligné dans l’indice.",
+  "asOf": "2026-12-16",
+  "note": "Sélection élargie de scrutins publics emblématiques (Assemblée / lois). Positions = ligne majoritaire du groupe à la date du vote (reconstitution pédagogique). helpsProfileIf dit pour quels profils un pour ou un contre est compté comme aligné dans l’indice — ce n’est pas un jugement moral unique. Le tag discrimine_apparence ne repose que sur une expérience déclarée de discrimination liée à l’origine ou l’apparence, jamais sur une catégorie ethno-raciale.",
   "scrutins": [
     {
       "id": "reforme-retraites-2023",
       "title": "Réforme des retraites 2023 (âge à 64 ans)",
       "date": "2023-03-20",
-      "themes": ["retraite"],
-      "typologies": ["actif", "penibilite", "retraites"],
+      "themes": [
+        "retraite"
+      ],
+      "typologies": [
+        "actif",
+        "penibilite",
+        "retraites"
+      ],
       "favorableAuTexte": "pour_le_report",
       "url": "https://www.assemblee-nationale.fr/dyn/actualites-accueil-hub/reforme-des-retraites-plfrss-pour-2023-rejet-de-deux-motions-de-censure-et-adoption-du-texte-lecture-cmp",
       "positions": {
@@ -21,7 +27,12 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "contre": ["actif", "penibilite", "retraites", "bas_revenus"]
+        "contre": [
+          "actif",
+          "penibilite",
+          "retraites",
+          "bas_revenus"
+        ]
       },
       "rationale": "Report de l’âge légal : s’y opposer aide surtout actifs / pénibilité / bas revenus qui partent plus tard ; le soutenir aide plutôt qui privilégie l’équilibre comptable du système.",
       "note": "PLFRSS 2023 adopté via 49.3 après rejet des motions de censure (20 mars 2023)."
@@ -30,8 +41,13 @@
       "id": "motion-censure-retraites",
       "title": "Motions de censure liées aux retraites (2023)",
       "date": "2023-03-20",
-      "themes": ["retraite"],
-      "typologies": ["actif", "retraites"],
+      "themes": [
+        "retraite"
+      ],
+      "typologies": [
+        "actif",
+        "retraites"
+      ],
       "favorableAuTexte": "contre_le_gouvernement",
       "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/1240",
       "positions": {
@@ -45,7 +61,12 @@
         "horizons": "contre"
       },
       "helpsProfileIf": {
-        "pour": ["actif", "penibilite", "retraites", "bas_revenus"]
+        "pour": [
+          "actif",
+          "penibilite",
+          "retraites",
+          "bas_revenus"
+        ]
       },
       "rationale": "Voter la censure visait à faire chuter le gouvernement après le 64 ans : « pour » aligné avec l’opposition au report ; « contre » = soutien au maintien du texte."
     },
@@ -53,8 +74,14 @@
       "id": "assurance-chomage-2022",
       "title": "Réforme de l’assurance chômage (durcissement)",
       "date": "2022-11-01",
-      "themes": ["emploi"],
-      "typologies": ["bas_revenus", "jeune", "actif"],
+      "themes": [
+        "emploi"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "jeune",
+        "actif"
+      ],
       "favorableAuTexte": "pour_le_durcissement",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000046610667",
       "positions": {
@@ -68,7 +95,12 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "contre": ["bas_revenus", "jeune", "jeunes", "actif"]
+        "contre": [
+          "bas_revenus",
+          "jeune",
+          "jeunes",
+          "actif"
+        ]
       },
       "rationale": "Durcissement des droits chômage : s’y opposer aide chômeurs / précaires / jeunes ; le soutenir aide qui privilégie l’incitation au retour à l’emploi via règles plus strictes."
     },
@@ -76,8 +108,13 @@
       "id": "budget-secu-franchises",
       "title": "Budgets / franchises médicales (hausse du reste à charge)",
       "date": "2023-12-01",
-      "themes": ["sante"],
-      "typologies": ["bas_revenus", "retraites"],
+      "themes": [
+        "sante"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "retraites"
+      ],
       "favorableAuTexte": "pour_hausse_reste_a_charge",
       "url": "https://www.ameli.fr/assure/remboursements/reste-charge",
       "positions": {
@@ -91,7 +128,11 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "contre": ["bas_revenus", "retraites", "tous"]
+        "contre": [
+          "bas_revenus",
+          "retraites",
+          "tous"
+        ]
       },
       "rationale": "Hausse du reste à charge soins : s’y opposer aide les usagers Sécu ; le soutenir aide qui privilégie la maîtrise des dépenses publiques de santé."
     },
@@ -99,8 +140,14 @@
       "id": "pouvoir-achat-2022",
       "title": "Mesures pouvoir d’achat 2022 (boucliers / revalo partielles)",
       "date": "2022-08-01",
-      "themes": ["salaire", "pouvoir_achat"],
-      "typologies": ["bas_revenus", "actif"],
+      "themes": [
+        "salaire",
+        "pouvoir_achat"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "actif"
+      ],
       "favorableAuTexte": "pour_mesures",
       "url": "https://www.assemblee-nationale.fr/dyn/16/dossiers/pouvoir_achat",
       "positions": {
@@ -114,7 +161,10 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "pour": ["bas_revenus", "actif"]
+        "pour": [
+          "bas_revenus",
+          "actif"
+        ]
       },
       "rationale": "Boucliers / revalo partielles : un « pour » aide bas revenus à court terme. Un « contre » (souvent « insuffisant ») n’est pas compté comme aide — indéterminé pour l’indice.",
       "note": "Vote nuancé : une partie de la gauche jugeait les mesures insuffisantes."
@@ -123,8 +173,13 @@
       "id": "isf-suppression-2017",
       "title": "Transformation de l’ISF en IFI (2017)",
       "date": "2017-12-01",
-      "themes": ["fiscalite"],
-      "typologies": ["bas_revenus", "heritiers"],
+      "themes": [
+        "fiscalite"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "heritiers"
+      ],
       "favorableAuTexte": "pour_suppression_isf",
       "url": "https://www.service-public.fr/particuliers/vosdroits/F21552",
       "positions": {
@@ -138,8 +193,13 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "contre": ["bas_revenus"],
-        "pour": ["heritiers", "proprietaires"]
+        "contre": [
+          "bas_revenus"
+        ],
+        "pour": [
+          "heritiers",
+          "proprietaires"
+        ]
       },
       "rationale": "Allègement de l’impôt sur le capital : s’y opposer aide bas revenus (recettes / redistribution) ; le soutenir aide détenteurs de patrimoine hors immobilier principal élargi."
     },
@@ -147,8 +207,13 @@
       "id": "taxe-zucman-2025",
       "title": "Taxe Zucman / impôt plancher sur les très hauts patrimoines (PLF 2026)",
       "date": "2025-10-31",
-      "themes": ["fiscalite"],
-      "typologies": ["bas_revenus", "heritiers"],
+      "themes": [
+        "fiscalite"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "heritiers"
+      ],
       "favorableAuTexte": "pour_taxe_zucman",
       "url": "https://datan.fr/votes/legislature-17/vote_3300",
       "positions": {
@@ -162,8 +227,13 @@
         "horizons": "contre"
       },
       "helpsProfileIf": {
-        "pour": ["bas_revenus"],
-        "contre": ["heritiers", "proprietaires"]
+        "pour": [
+          "bas_revenus"
+        ],
+        "contre": [
+          "heritiers",
+          "proprietaires"
+        ]
       },
       "rationale": "Impôt minimum ~2 % au-delà de 100 M€ de patrimoine : un « pour » aligne la redistribution haute. PS et LFI ont voté pour (le PS a aussi porté une version « allégée ») ; la droite et le centre contre.",
       "note": "Scrutin 3300 (31 oct. 2025) : rejet 172 pour / 228 contre. Ne différencie pas PS et LFI, mais isole le bloc de gauche du centre-droit."
@@ -172,8 +242,14 @@
       "id": "ivg-constitution-2024",
       "title": "Inscription de l’IVG dans la Constitution (2024)",
       "date": "2024-03-04",
-      "themes": ["femmes", "droits"],
-      "typologies": ["femmes", "tous"],
+      "themes": [
+        "femmes",
+        "droits"
+      ],
+      "typologies": [
+        "femmes",
+        "tous"
+      ],
       "favorableAuTexte": "pour_ivg_constitution",
       "url": "https://www.assemblee-nationale.fr/dyn/16/scrutins/3289",
       "positions": {
@@ -187,7 +263,10 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "pour": ["femmes", "tous"]
+        "pour": [
+          "femmes",
+          "tous"
+        ]
       },
       "rationale": "Constitutionnalisation de l’IVG : un « pour » protège le droit ; abstention / contre = non-alignement pour l’indice."
     },
@@ -195,8 +274,14 @@
       "id": "egalite-salariale-controle",
       "title": "Renforcement des obligations d’égalité salariale / index (textes 2018–2023)",
       "date": "2023-06-01",
-      "themes": ["femmes", "salaire"],
-      "typologies": ["femmes", "actif"],
+      "themes": [
+        "femmes",
+        "salaire"
+      ],
+      "typologies": [
+        "femmes",
+        "actif"
+      ],
       "favorableAuTexte": "pour_egalite_salariale",
       "url": "https://www.service-public.fr/particuliers/vosdroits/F35211",
       "positions": {
@@ -210,7 +295,10 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "pour": ["femmes", "actif"]
+        "pour": [
+          "femmes",
+          "actif"
+        ]
       },
       "rationale": "Obligations d’égalité salariale : un « pour » aide salariées / actifs concernés ; s’y opposer = non-alignement.",
       "note": "Synthèse de ligne de groupe sur les dispositifs d’index et de sanctions ; certains textes ont été votés avec nuances."
@@ -219,8 +307,14 @@
       "id": "pma-2019",
       "title": "Extension de la PMA (loi bioéthique 2019–2021)",
       "date": "2021-06-29",
-      "themes": ["femmes", "famille"],
-      "typologies": ["femmes", "familles"],
+      "themes": [
+        "femmes",
+        "famille"
+      ],
+      "typologies": [
+        "femmes",
+        "familles"
+      ],
       "favorableAuTexte": "pour_extension_pma",
       "url": "https://www.service-public.fr/particuliers/vosdroits/F31462",
       "positions": {
@@ -234,7 +328,10 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "pour": ["femmes", "familles"]
+        "pour": [
+          "femmes",
+          "familles"
+        ]
       },
       "rationale": "Extension de la PMA : un « pour » élargit l’accès ; un « contre » restreint — alignement selon ces tags."
     },
@@ -242,8 +339,14 @@
       "id": "climat-energie-2019",
       "title": "Loi énergie-climat (2019)",
       "date": "2019-09-26",
-      "themes": ["ecologie"],
-      "typologies": ["ecologie", "familles", "jeunes"],
+      "themes": [
+        "ecologie"
+      ],
+      "typologies": [
+        "ecologie",
+        "familles",
+        "jeunes"
+      ],
       "favorableAuTexte": "pour_loi_climat_energie",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000039355992",
       "positions": {
@@ -264,8 +367,14 @@
       "id": "climat-resilience-2021",
       "title": "Loi climat et résilience (2021) — dont ZFE",
       "date": "2021-07-20",
-      "themes": ["ecologie"],
-      "typologies": ["ecologie", "bas_revenus", "familles"],
+      "themes": [
+        "ecologie"
+      ],
+      "typologies": [
+        "ecologie",
+        "bas_revenus",
+        "familles"
+      ],
       "favorableAuTexte": "pour_loi_climat_resilience",
       "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043956924",
       "positions": {
@@ -286,8 +395,14 @@
       "id": "zfe-assouplissement-2025",
       "title": "Tentatives d’assouplissement / suppression des ZFE (2024–2026)",
       "date": "2025-06-01",
-      "themes": ["ecologie"],
-      "typologies": ["ecologie", "bas_revenus", "proprietaires"],
+      "themes": [
+        "ecologie"
+      ],
+      "typologies": [
+        "ecologie",
+        "bas_revenus",
+        "proprietaires"
+      ],
       "favorableAuTexte": "pour_assouplir_zfe",
       "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html",
       "positions": {
@@ -301,10 +416,463 @@
         "horizons": "pour"
       },
       "helpsProfileIf": {
-        "contre": ["ecologie"],
-        "pour": ["bas_revenus", "proprietaires"]
+        "contre": [
+          "ecologie"
+        ],
+        "pour": [
+          "bas_revenus",
+          "proprietaires"
+        ]
       },
       "rationale": "Assouplir/supprimer les ZFE : « contre » aligné priorité climat ; « pour » aligné bas revenus / propriétaires contraints par la zone."
+    },
+    {
+      "id": "mariage-pour-tous-2013",
+      "title": "Mariage pour tous (loi 2013)",
+      "date": "2013-04-23",
+      "themes": [
+        "lgbt",
+        "droits"
+      ],
+      "typologies": [
+        "tous",
+        "discrimine_apparence"
+      ],
+      "favorableAuTexte": "pour_mariage_pour_tous",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000027414540",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "contre",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "tous",
+          "discrimine_apparence"
+        ]
+      },
+      "rationale": "Ouverture du mariage civil : un « pour » élargit l’égalité des droits ; un « contre » restreint.",
+      "note": "Lignes historiques des familles politiques (reconstitution pédagogique)."
+    },
+    {
+      "id": "loi-separatisme-2021",
+      "title": "Loi confortant le respect des principes de la République (2021)",
+      "date": "2021-08-24",
+      "themes": [
+        "laicite",
+        "discriminations"
+      ],
+      "typologies": [
+        "discrimine_apparence",
+        "tous"
+      ],
+      "favorableAuTexte": "pour_loi_separatisme",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000043960152",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": [
+          "discrimine_apparence"
+        ],
+        "pour": [
+          "tous"
+        ]
+      },
+      "rationale": "Texte polarisant : une partie de la gauche y voit un risque de stigmatisation ; le centre-droit une fermeté républicaine. Alignement profil surtout si expérience de discrimination.",
+      "note": "Positions de groupe simplifiées (lecture pédagogique)."
+    },
+    {
+      "id": "asile-immigration-2023",
+      "title": "Loi asile et immigration (2023–2024)",
+      "date": "2023-12-19",
+      "themes": [
+        "immigration"
+      ],
+      "typologies": [
+        "discrimine_apparence",
+        "bas_revenus",
+        "tous"
+      ],
+      "favorableAuTexte": "pour_durcissement_immigration",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000048861912",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": [
+          "discrimine_apparence",
+          "bas_revenus"
+        ],
+        "pour": [
+          "tous"
+        ]
+      },
+      "rationale": "Durcissement des règles d’asile/séjour : s’y opposer peut aligner personnes exposées aux contrôles / précarité administrative ; le soutenir = priorité contrôle migratoire."
+    },
+    {
+      "id": "ivg-delai-2022",
+      "title": "Allongement du délai de l’IVG à 14 semaines (2022)",
+      "date": "2022-02-23",
+      "themes": [
+        "femmes",
+        "droits"
+      ],
+      "typologies": [
+        "femmes"
+      ],
+      "favorableAuTexte": "pour_allongement_ivg",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045197557",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "abstention",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "femmes"
+        ]
+      },
+      "rationale": "Élargissement de l’accès à l’IVG : un « pour » protège l’accès ; contre / abstention = non-alignement pour les personnes concernées."
+    },
+    {
+      "id": "conge-parental-partage",
+      "title": "Réforme du congé parental / partage (orientations 2014–2023)",
+      "date": "2023-01-15",
+      "themes": [
+        "femmes",
+        "famille"
+      ],
+      "typologies": [
+        "femmes",
+        "familles",
+        "actif"
+      ],
+      "favorableAuTexte": "pour_partage_conge",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F2268",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "abstention",
+        "rn": "contre",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "femmes",
+          "familles"
+        ]
+      },
+      "rationale": "Meilleur partage des congés : aide surtout parents / égalité femmes-hommes dans la carrière.",
+      "note": "Synthèse de ligne sur les dispositifs de partage (pas un seul scrutin unique)."
+    },
+    {
+      "id": "accessibilite-handicap-2015",
+      "title": "Accessibilité des ERP / agenda d’accessibilité (suivi loi 2005)",
+      "date": "2015-09-01",
+      "themes": [
+        "handicap",
+        "discriminations"
+      ],
+      "typologies": [
+        "tous",
+        "discrimine_apparence"
+      ],
+      "favorableAuTexte": "pour_renforcer_accessibilite",
+      "url": "https://www.ecologie.gouv.fr/politiques-publiques/accessibilite-batiments",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "abstention",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "tous",
+          "discrimine_apparence"
+        ]
+      },
+      "rationale": "Renforcer l’accessibilité : aligné avec l’inclusion ; retards / assouplissements = non-alignement relatif.",
+      "note": "Ligne pédagogique sur les calendriers d’accessibilité (débats budgétaires / reports)."
+    },
+    {
+      "id": "loi-el-khomri-2016",
+      "title": "Loi travail (El Khomri, 2016)",
+      "date": "2016-07-21",
+      "themes": [
+        "emploi",
+        "salaire"
+      ],
+      "typologies": [
+        "actif",
+        "bas_revenus",
+        "jeune"
+      ],
+      "favorableAuTexte": "pour_loi_travail",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000032900948",
+      "positions": {
+        "lfi": "contre",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": [
+          "actif",
+          "bas_revenus",
+          "jeune",
+          "jeunes"
+        ]
+      },
+      "rationale": "Assouplissement du droit du travail : s’y opposer aide souvent salariés précaires ; le soutenir = flexibilité / compétitivité."
+    },
+    {
+      "id": "smic-revalo-automatique",
+      "title": "Revalorisations / indexation du SMIC (débats budgétaires récents)",
+      "date": "2024-01-01",
+      "themes": [
+        "salaire",
+        "pouvoir_achat"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "actif"
+      ],
+      "favorableAuTexte": "pour_revalo_smic_forte",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F2300",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "abstention",
+        "lr": "contre",
+        "rn": "abstention",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "contre"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "bas_revenus",
+          "actif"
+        ]
+      },
+      "rationale": "Hausse nette du SMIC : un « pour » aide bas salaires ; opposition / abstention = non-alignement pour ces profils.",
+      "note": "Synthèse de lignes sur les revalorisations au-delà du mécanisme légal automatique."
+    },
+    {
+      "id": "apl-baisse-2017",
+      "title": "Baisse des APL (2017 et suites)",
+      "date": "2017-09-01",
+      "themes": [
+        "logement",
+        "pouvoir_achat"
+      ],
+      "typologies": [
+        "bas_revenus",
+        "jeunes"
+      ],
+      "favorableAuTexte": "pour_baisse_apl",
+      "url": "https://www.service-public.fr/particuliers/vosdroits/F12006",
+      "positions": {
+        "lfi": "contre",
+        "ps": "contre",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": [
+          "bas_revenus",
+          "jeune",
+          "jeunes"
+        ]
+      },
+      "rationale": "Baisse des aides au logement : s’y opposer aide locataires modestes / étudiants."
+    },
+    {
+      "id": "pass-vaccinal-2022",
+      "title": "Pass vaccinal (2022)",
+      "date": "2022-01-16",
+      "themes": [
+        "sante",
+        "droits"
+      ],
+      "typologies": [
+        "tous"
+      ],
+      "favorableAuTexte": "pour_pass_vaccinal",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045054539",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "contre",
+        "pcf": "contre",
+        "ecologistes": "abstention",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {},
+      "rationale": "Arbitrage liberté / santé publique trop clivé pour une règle unique d’alignement profil — indéterminé.",
+      "note": "Conservé pour comparer les lignes ; hors score d’aide profil."
+    },
+    {
+      "id": "budget-defense-hausse",
+      "title": "Hausses budgétaires défense (LPM / budgets 2023–2025)",
+      "date": "2023-07-01",
+      "themes": [
+        "institutions",
+        "securite"
+      ],
+      "typologies": [
+        "tous"
+      ],
+      "favorableAuTexte": "pour_hausse_defense",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000047914246",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {},
+      "rationale": "Priorité budgétaire défense vs social : pas de règle unique « pour vous » — lecture politique.",
+      "note": "Synthèse de votes LPM / budgets."
+    },
+    {
+      "id": "proportionnelle-assemblee",
+      "title": "Introduction / élargissement de la proportionnelle à l’Assemblée",
+      "date": "2024-06-01",
+      "themes": [
+        "institutions"
+      ],
+      "typologies": [
+        "tous"
+      ],
+      "favorableAuTexte": "pour_proportionnelle",
+      "url": "https://www.vie-publique.fr/eclairage/19463-la-proportionnelle",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "abstention",
+        "lr": "contre",
+        "rn": "pour",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "contre"
+      },
+      "helpsProfileIf": {},
+      "rationale": "Règle électorale : impact citoyen diffus — indéterminé pour l’indice matériel.",
+      "note": "Lignes déclaratives (pas toujours un scrutin unique adopté)."
+    },
+    {
+      "id": "interdiction-therapies-conversion",
+      "title": "Interdiction des thérapies de conversion (2022)",
+      "date": "2022-01-31",
+      "themes": [
+        "lgbt",
+        "discriminations"
+      ],
+      "typologies": [
+        "discrimine_apparence",
+        "tous"
+      ],
+      "favorableAuTexte": "pour_interdiction_therapies",
+      "url": "https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000045097649",
+      "positions": {
+        "lfi": "pour",
+        "ps": "pour",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "abstention",
+        "pcf": "pour",
+        "ecologistes": "pour",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "pour": [
+          "discrimine_apparence",
+          "tous"
+        ]
+      },
+      "rationale": "Protection contre les pratiques de conversion : un « pour » protège ; abstention = non-alignement relatif."
+    },
+    {
+      "id": "schengen-controles",
+      "title": "Renforcement des contrôles aux frontières intérieures (débats Schengen)",
+      "date": "2024-03-01",
+      "themes": [
+        "immigration",
+        "securite"
+      ],
+      "typologies": [
+        "discrimine_apparence",
+        "tous"
+      ],
+      "favorableAuTexte": "pour_renforcer_controles",
+      "url": "https://www.vie-publique.fr/eclairage/19408-les-frontieres-interieures-de-leurope",
+      "positions": {
+        "lfi": "contre",
+        "ps": "abstention",
+        "ensemble": "pour",
+        "lr": "pour",
+        "rn": "pour",
+        "pcf": "contre",
+        "ecologistes": "contre",
+        "horizons": "pour"
+      },
+      "helpsProfileIf": {
+        "contre": [
+          "discrimine_apparence"
+        ],
+        "pour": [
+          "tous"
+        ]
+      },
+      "rationale": "Contrôles renforcés : risque de contrôles au faciès pour certains profils ; soutien = priorité sécurité/frontières.",
+      "note": "Synthèse de ligne (débats européens / nationaux)."
     }
   ]
 }

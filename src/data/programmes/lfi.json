@@ -193,7 +193,7 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Indexation automatique des salaires (privé + public) sur l’inflation.",
+      "position": "LFI veut que les salaires du privé comme du public augmentent automatiquement avec l’inflation.",
       "forYou": "Le pouvoir d’achat salarial suivrait les prix sans attendre chaque négociation.",
       "tone": "favorable",
       "exists": true,
@@ -206,7 +206,7 @@
         "label": "L'Avenir en commun — Augmenter les salaires",
         "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
       },
-      "analysis": "L’indexation automatique protège le pouvoir d’achat salarial contre l’inflation sans attendre la négociation. Contrepartie macro : rigidité des coûts salariaux, risque d’effet second tour prix–salaires si les entreprises répercutent, et compression des marges des PME exposées à la concurrence. Efficace pour les bas salaires ; le SMIC indexé existe déjà partiellement, l’extension au-delà change surtout le milieu de la distribution.",
+      "analysis": "Le SMIC est déjà revalorisé par la loi quand les prix montent, donc la mesure change surtout la situation des salariés situés au-dessus du salaire minimum. La France a connu une « échelle mobile » jusqu’en 1982-1983, abandonnée notamment par crainte de la boucle prix-salaires : les entreprises relèvent leurs prix, ce qui déclenche de nouvelles hausses de salaires. Les petites entreprises exposées à la concurrence internationale auraient le plus de mal à absorber ce surcoût, et l’indexation des salaires publics pèserait directement sur le budget de l’État.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -225,7 +225,7 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Objectif d’indexation des retraites sur les salaires (plus protecteur que les seuls prix) ; le budget intermédiaire évoque aussi l’inflation.",
+      "position": "LFI vise une indexation des retraites sur l’évolution des salaires, plus favorable qu’une indexation sur les seuls prix, tout en évoquant l’inflation dans son budget intermédiaire.",
       "forYou": "Les pensions suivraient mieux la dynamique des revenus d’activité que la seule inflation.",
       "tone": "favorable",
       "exists": true,
@@ -238,7 +238,7 @@
         "label": "L'Avenir en commun — Garantir une retraite digne",
         "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
       },
-      "analysis": "Indexer les pensions sur les salaires (plutôt que les seuls prix) aligne le niveau de vie des retraités sur celui des actifs et réduit le décrochage relatif. Coût budgétaire plus élevé quand les salaires réels progressent ; soutenable seulement si l’assiette cotisations et la productivité suivent. Sinon, hausse de cotisations, impôts ou endettement.",
+      "analysis": "Quand les pensions suivent les prix, leur niveau relatif par rapport aux salaires baisse peu à peu, un décrochage que le Conseil d’orientation des retraites (COR) documente dans ses projections. Suivre les salaires évite ce glissement, mais coûte d’autant plus cher que les salaires réels progressent, ce qui exige davantage de cotisations, d’impôts ou de dette. Cette hausse de dépense s’ajoute au coût du retour de l’âge de départ à 60 ans, ce qui pose la question du financement d’ensemble du système.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -257,7 +257,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Écart plafonné de 1 à 20 dans une même entreprise ; métiers féminisés revalorisés.",
+      "position": "LFI propose de limiter à 1 pour 20 l’écart entre la plus haute et la plus basse rémunération d’une même entreprise, et de revaloriser les métiers majoritairement féminins.",
       "tone": "favorable",
       "highlight": true,
       "exposes": [
@@ -278,7 +278,7 @@
         "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/augmenter-les-salaires/"
       },
       "exists": true,
-      "analysis": "Le plafond 1–20 est un outil symbolique et redistributif interne aux entreprises. Effets attendus : compression des rémunérations extrêmes, possible contournement via filiales / stock-options / mobilité internationale des dirigeants. Peu d’impact sur les écarts inter-entreprises ou le patrimoine.",
+      "analysis": "Dans de nombreuses grandes entreprises cotées, l’écart entre le dirigeant et le salaire moyen dépasse très largement 20, donc la règle changerait réellement les pratiques. Elle pourrait toutefois être contournée par la sous-traitance des emplois les moins payés ou par des rémunérations versées en dehors du salaire, comme les actions gratuites. Elle ne réduit ni les écarts entre entreprises ni ceux de patrimoine, et l’écart de rémunération entre femmes et hommes, de l’ordre de 14 à 15 % en équivalent temps plein selon l’Insee, dépend surtout de la revalorisation effective des métiers féminisés.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -297,7 +297,7 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Rétablir les 35 h effectives (heures sup majorées) et passer à 32 h dans les métiers pénibles ou de nuit, avec généralisation possible par négociation.",
+      "position": "LFI veut faire respecter réellement les 35 heures, avec des heures supplémentaires mieux majorées, et passer à 32 heures dans les métiers pénibles ou de nuit, avec une extension possible par la négociation.",
       "forYou": "Orientation : travailler moins à salaire maintenu, surtout si votre métier est pénible (32 h).",
       "tone": "favorable",
       "exists": true,
@@ -310,7 +310,7 @@
         "label": "L'Avenir en commun — Réduction du temps de travail",
         "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/reduire-le-temps-de-travail-et-faire-naitre-une-societe-du-temps-choisi/"
       },
-      "analysis": "Réduire le temps de travail à salaire maintenu augmente le coût horaire du travail. Gains possibles : emploi (partage du travail) et santé si la productivité suit ; risques : heures non déclarées, intensité accrue, perte de compétitivité sectorielle. Les 32 h ciblées pénibilité sont plus ciblées et mieux justifiées épidémiologiquement que une baisse généralisée.",
+      "analysis": "Les évaluations de la Dares et de l’Insee attribuent plusieurs centaines de milliers d’emplois aux lois sur les 35 heures de 1998-2002, mais dans un contexte de modération salariale et d’allègements de cotisations. Une réduction à salaire maintenu augmente le coût de chaque heure travaillée, et les gains sont incertains là où les entreprises ne parviennent déjà pas à recruter ou où le travail est simplement plus intense. Cibler les métiers pénibles ou de nuit s’appuie sur des écarts d’espérance de vie et de santé bien établis, et limite le coût global par rapport à une baisse générale.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -329,7 +329,7 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Impôt sur le revenu à 14 tranches, taxation renforcée des hauts revenus / patrimoines (ligne « révolution fiscale »).",
+      "position": "LFI propose un impôt sur le revenu à 14 tranches et une taxation renforcée des hauts revenus et des gros patrimoines, dans le cadre d’une « révolution fiscale ».",
       "forYou": "Orientation : faire porter l'effort sur les plus aisés plutôt que sur les bas salaires.",
       "tone": "favorable",
       "exposes": [
@@ -341,7 +341,7 @@
         "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
       },
       "exists": true,
-      "analysis": "La progressivité renforcée (tranches, hauts revenus/patrimoines) est redistributive si l’assiette tient. Elasticité de l’offre de travail et mobilité du capital limitent le rendement marginal aux très hauts niveaux — d’où l’importance du contrôle et de la coopération fiscale. Incidence réelle : une part peut être répercutée sur l’emploi ou les prix.",
+      "analysis": "Moins d’un foyer fiscal sur deux paie aujourd’hui l’impôt sur le revenu, et les revenus du capital sont très concentrés en haut de la distribution, ce qui explique le choix de viser ces catégories. Les rendements dépendent de la réaction des contribuables : expatriation, optimisation, baisse de l’activité déclarée, que les travaux de l’Institut des politiques publiques (IPP) mesurent de façon variable selon les impôts. Une partie de la charge peut aussi être répercutée sur les salaires ou les prix, si bien que le bénéfice réel pour les bas revenus est moins direct que ne le laisse penser le taux affiché.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -359,8 +359,8 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers effectifs annoncés : hausse du SMIC et des salaires → élargissement de l’assiette cotisations ; dividendes / revenus du capital mieux soumis à cotisation ; fiscalité progressive sur hauts revenus et patrimoines ; réduction d’exonérations jugées inefficaces.",
-      "analysis": "Sur le plan macro, le schéma suppose une faible fuite des bases (capital, hauts revenus) et une élasticité de l’emploi à la taxation du travail limitée. Les hausses de SMIC/cotisations améliorent le financement social à court terme mais peuvent freiner l’emploi peu qualifié si non compensées (productivité, demande). La taxationsuccessorale / patrimoniale est redistributive mais son rendement dépend de l’évasion et de l’assiette réelle (travaux type Zucman / IPP). Risque : sous-estimer les délais de mise en œuvre et les contraintes européennes (aides d’État, mobilité du capital).",
+      "position": "LFI finance ses mesures sociales par la hausse des salaires, qui élargit les cotisations, par une meilleure contribution des dividendes et des revenus du capital, par une fiscalité plus progressive et par la réduction d’exonérations jugées inefficaces.",
+      "analysis": "Le schéma suppose que les bases taxées restent en France et que l’emploi supporte la hausse du coût du travail, deux hypothèses qui ont fait l’objet de nombreuses évaluations contradictoires. Supprimer des exonérations de cotisations, qui représentent de l’ordre de 70 milliards d’euros par an selon la Cour des comptes, rapporterait beaucoup mais renchérirait le travail près du SMIC, où ces allègements ont été conçus pour soutenir l’emploi. Le rendement des taxes sur les patrimoines dépend de l’évasion et de la capacité de contrôle, et les règles européennes sur la concurrence et les mouvements de capitaux limitent la marge d’action nationale.",
       "forYou": "Les hausses sociales sont présentées comme financées surtout par l’assiette et les plus aisés, pas par une baisse de vos droits.",
       "tone": "favorable",
       "exists": true,
@@ -391,7 +391,7 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Retraite anticipée via le retour à 60 ans / 40 annuités ; métiers pénibles mieux reconnus dans la logique du programme.",
+      "position": "LFI veut rétablir la retraite à 60 ans avec 40 annuités et mieux reconnaître la pénibilité de certains métiers.",
       "forYou": "Avec une pénibilité marquée, l'âge de départ annoncé est nettement plus tôt qu'aujourd'hui.",
       "tone": "favorable",
       "highlight": true,
@@ -406,7 +406,7 @@
         "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/garantir-une-retraite-digne/"
       },
       "exists": true,
-      "analysis": "Anticiper l’âge de départ pour carrières pénibles reconnaît l’inégalité d’espérance de vie en bonne santé (données Drees / Insee). Coût : plus d’années de pension pour ces cohortes. Efficacité dépend de critères objectifs (métiers, expositions) pour éviter l’arbitraire et les effets d’aubaine.",
+      "analysis": "L’écart d’espérance de vie entre cadres et ouvriers dépasse six ans pour les hommes à 35 ans selon l’Insee, et l’écart est plus grand encore pour l’espérance de vie sans incapacité, ce qui fonde l’argument d’équité. Mais un retour à 60 ans bénéficie à tous les assurés et pas seulement aux métiers pénibles, et il coûte cher : le gouvernement chiffrait l’économie de la réforme de 2023 à environ 18 milliards d’euros par an à l’horizon 2030. Le dispositif actuel de prévention de la pénibilité a été restreint en 2017, et tout système ciblé exige des critères d’exposition vérifiables pour éviter les contestations et les effets d’aubaine.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -425,7 +425,7 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Renforcement du public (école, santé, crèches) plutôt que transfert vers le privé.",
+      "position": "LFI veut renforcer les services publics, notamment l’école, la santé et les crèches, plutôt que de transférer leurs missions au secteur privé.",
       "forYou": "Moins de pression pour payer de votre poche ce que le service public prendrait en charge.",
       "tone": "favorable",
       "exposes": [
@@ -437,7 +437,7 @@
         "url": "https://www.lavenirencommun.org/programme/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/disposer-d-une-communaute-educative-complete-et-solide/"
       },
       "exists": true,
-      "analysis": "Renforcer le public réduit le reste à charge privé (école, santé, crèches) et peut améliorer l’égalité des chances. Condition : capacité de recrutement, qualité de service et financement pérenne — sinon files d’attente et report vers le privé pour ceux qui peuvent payer.",
+      "analysis": "Un service public plus étendu réduit ce que les ménages paient de leur poche et peut améliorer l’égalité des chances, à condition que la qualité suive. Le principal obstacle est la difficulté à recruter : les concours d’enseignants, les postes hospitaliers et les places en crèche souffrent déjà de pénuries de personnel, qui ne se règlent pas seulement par des budgets. Quand l’offre publique reste saturée, les ménages qui en ont les moyens se tournent vers le privé, ce qui peut accroître les inégalités que la mesure cherche à réduire.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -457,7 +457,7 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "100 % Sécu : réduction du reste à charge sur les soins.",
+      "position": "LFI propose un « 100 % Sécu » où l’assurance maladie rembourse l’intégralité des soins, afin de supprimer le reste à charge.",
       "forYou": "Sur un panier de soins de base, votre reste à charge baisserait fortement.",
       "tone": "favorable",
       "highlight": true,
@@ -469,7 +469,7 @@
         "url": "https://www.lavenirencommun.org/programme/mettre-en-securite-sociale/construire-la-securite-sociale-integrale/"
       },
       "exists": true,
-      "analysis": "Le « 100 % Sécu » baisse le reste à charge et l’effet de la mutuelle sur les bas revenus. Coût : transfert massif vers l’assurance maladie. Risques : demande induite de soins, tension sur l’offre (déserts médicaux) si les moyens humains ne suivent pas. Gains d’équité documentés sur l’accès financier.",
+      "analysis": "Selon la Drees, la Sécurité sociale finance près de 80 % des dépenses de santé, les complémentaires environ 12 % et les ménages environ 7 % directement. Le gain serait important pour les ménages modestes et pour ceux qui ne sont pas couverts par une mutuelle, mais il suppose de transférer à l’assurance maladie des dépenses aujourd’hui payées par les cotisations des mutuelles, soit un besoin de financement public élevé. Les dépassements d’honoraires, les délais d’attente et les déserts médicaux ne disparaîtraient pas par le seul remboursement, et la demande de soins pourrait augmenter plus vite que l’offre.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -488,7 +488,7 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Investissement massif dans l'école publique, la culture et la garantie d'autonomie.",
+      "position": "LFI veut investir massivement dans l’école publique et la culture, et instaurer une garantie d’autonomie pour les jeunes.",
       "forYou": "Orientation favorable à l'ascenseur social via le service public plutôt que des frais privés.",
       "tone": "favorable",
       "exposes": [
@@ -501,7 +501,7 @@
         "url": "https://www.lavenirencommun.org/programme/le-gout-du-futur-aux-nouvelles-frontieres-de-l-humanite/disposer-d-une-communaute-educative-complete-et-solide/"
       },
       "exists": true,
-      "analysis": "Investir dans l’école et la culture vise l’ascenseur social via le capital humain. La littérature (économie de l’éducation) montre des rendements élevés précoces, mais l’effet dépend de la qualité pédagogique et du ciblage, pas seulement du budget global.",
+      "analysis": "L’enquête PISA de l’OCDE place la France parmi les pays où l’origine sociale pèse le plus sur les résultats scolaires, ce qui justifie une action précoce et ciblée. Les évaluations de la Depp sur le dédoublement des classes en éducation prioritaire montrent que les effets dépendent des méthodes pédagogiques et de la formation des enseignants, pas seulement du nombre d’élèves par classe. Pour la culture, la gratuité ou l’offre accrue ne suffisent pas toujours à élargir les publics, comme le montrent les enquêtes du ministère de la Culture sur les pratiques culturelles.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -520,7 +520,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Planification écologique rapide, sobriété, sortie accélérée des fossiles ; ZFE maintenues avec aides.",
+      "position": "LFI veut une planification écologique rapide, une sobriété des consommations et une sortie accélérée des énergies fossiles, avec des zones à faibles émissions maintenues et accompagnées d’aides.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -533,7 +533,7 @@
         "label": "L'Avenir en commun — Bifurcation écologique",
         "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/"
       },
-      "analysis": "Planification et sortie accélérée des fossiles réduisent le risque climatique systémique. Coûts de transition inégalement répartis (emploi fossile, mobilité périurbaine) : sans compensation, acceptabilité et justice sociale chutent. Efficacité carbone liée à la crédibilité des calendriers et au prix implicite du carbone.",
+      "analysis": "Le Haut conseil pour le climat juge régulièrement que le rythme actuel de baisse des émissions reste insuffisant pour atteindre les objectifs de 2030, ce qui donne du poids à l’idée d’accélérer. Les coûts de la transition pèsent d’abord sur les ménages modestes des zones périurbaines, dépendants de la voiture, et sur les salariés des secteurs fossiles : sans compensation, l’acceptation sociale s’effondre, comme l’ont montré les « gilets jaunes ». Quant aux zones à faibles émissions, elles répondent à un enjeu sanitaire majeur (de l’ordre de 40 000 décès par an liés aux particules fines selon Santé publique France), mais leur efficacité dépend du montant et de l’accessibilité des aides.",
       "benefitHints": {
         "helps": [
           "jeunes",
@@ -552,8 +552,8 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "Cumul vie entière des dons/héritages ; droits relevés sur les très hauts patrimoines (objectif redistributif ~20 Md€ annoncés).",
-      "forYou": "Si vous avez un patrimoine élevé à transmettre : fiscalité plus lourde. Si patrimoine faible/moyen : peu d’impact, logique de justice successorale.",
+      "position": "LFI veut taxer sur la totalité de la vie ce que chacun reçoit en dons et héritages, et relever les droits sur les très gros patrimoines, pour un rendement annoncé d’environ 20 milliards d’euros.",
+      "forYou": "Si vous avez un gros patrimoine à transmettre, la fiscalité serait plus lourde, sinon l’effet resterait limité.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -568,7 +568,7 @@
         "label": "L'Avenir en commun — Révolution fiscale",
         "url": "https://www.lavenirencommun.org/programme/une-economie-au-service-des-besoins/faire-la-revolution-fiscale/"
       },
-      "analysis": "Taxer plus les transmissions élevées réduit la reproduction successorale des inégalités (Piketty / Zucman). Contournements (démembrement, expatriation) et coût politique sont les freins principaux. Impact faible sur les transmissions modestes si les abattements tiennent.",
+      "analysis": "Le patrimoine est très concentré, les 10 % les plus aisés en détenant près de la moitié selon l’Insee, et l’héritage entretient une part de cette inégalité. Le taux effectif des gros patrimoines est aujourd’hui allégé par l’assurance-vie, les pactes Dutreil sur les entreprises familiales et les démembrements de propriété, que le nouveau barème devrait aussi viser pour rapporter ce qui est annoncé. Cumuler dons et héritages sur la vie entière suppose un suivi administratif fiable, et le risque de départ à l’étranger des patrimoines les plus mobiles réduirait le produit attendu.",
       "benefitHints": {
         "helps": [
           "bas_revenus",
@@ -586,8 +586,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Priorité à la prévention sociale (école, emploi, logement), police de proximité / municipalisée selon territoires, justice rapide et égalitaire, lutte contre les discriminations — plutôt qu’une logique purement quantitative d’effectifs.",
-      "analysis": "La sécurité est définie comme capacité à vivre sans crainte au quotidien : accès à des services, confiance dans la justice, réduction des inégalités qui nourrissent les tensions. La littérature montre qu’une escalade répressive mal calibrée peut accroître les conflits police–population sans baisser durablement les victimisations ; LFI mise sur les causes structurelles, au prix d’un débat sur l’efficacité à court terme face aux faits violents.",
+      "position": "LFI donne la priorité à la prévention sociale par l’école, l’emploi et le logement, à une police de proximité et à une justice rapide et égalitaire, plutôt qu’à la seule augmentation des effectifs.",
+      "analysis": "Les enquêtes de victimation du service statistique du ministère de l’Intérieur montrent que les atteintes aux personnes se concentrent dans certains quartiers et touchent surtout les ménages modestes, ce qui justifie une approche territoriale. La police de proximité créée en 1998 a été supprimée en 2003 avant qu’on puisse l’évaluer sur la durée, de sorte que les preuves françaises sont minces, et l’effet de la prévention sociale n’apparaît qu’à moyen terme. Face à des faits violents ou au trafic de stupéfiants, la question reste de savoir si ces moyens suffisent à court terme sans réponse policière et judiciaire plus ferme.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -601,7 +601,6 @@
       },
       "benefitHints": {
         "helps": [
-          "tous",
           "familles",
           "bas_revenus"
         ]
@@ -614,7 +613,7 @@
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Non-alignement critique, priorité à la paix et à la justice climatique internationale.",
+      "position": "LFI prône un non-alignement critique de la France sur les grandes puissances, en donnant la priorité à la paix et à la justice climatique internationale.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -629,7 +628,7 @@
         "label": "L'Avenir en commun — Bifurcation écologique & internationale",
         "url": "https://www.lavenirencommun.org/programme/pour-une-bifurcation-ecologique-et-sociale/"
       },
-      "analysis": "Non-alignement et priorité à la paix réduisent le risque d’escalade pour les générations futures, mais peuvent affaiblir la dissuasion collective (OTAN/UE) face à des acteurs révisionnistes. Arbitrage entre autonomie stratégique et sécurité des alliances.",
+      "analysis": "Une politique non alignée donne plus de marge de manœuvre diplomatique et réduit le risque d’être entraîné dans une escalade, notamment avec la Russie ou en Asie. Elle peut en contrepartie affaiblir la cohésion avec les partenaires européens et américains, dont dépend la dissuasion collective, surtout depuis l’invasion de l’Ukraine en 2022. Les effets concrets dépendent des dossiers : un même principe peut conduire à des choix très différents selon qu’il s’applique à l’Ukraine, au Proche-Orient ou aux relations avec l’Afrique.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -640,8 +639,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Régularisation des travailleurs sans papiers, accueil digne, opposition aux centres fermés de masse ; priorité droits et intégration par le travail/logement.",
-      "analysis": "Augmente la population éligible aux droits et à l’emploi déclaré ; tensions politiques et capacité d’accueil territoriale à dimensionner.",
+      "position": "LFI propose de régulariser les travailleurs sans papiers, d’assurer un accueil digne et de s’opposer aux centres de rétention de grande ampleur, en misant sur l’intégration par le travail et le logement.",
+      "analysis": "Les personnes en situation irrégulière, estimées à plusieurs centaines de milliers, pourraient déclarer leur emploi et cotiser, mais l’effet sur les finances publiques dépend de leur insertion réelle. Les études internationales sur les régularisations passées, en Espagne ou en Italie par exemple, sont partagées sur le risque d’« appel d’air » pour de nouvelles arrivées. La capacité d’accueil en logement et les délais des préfectures sont déjà critiqués par le Défenseur des droits, et le Pacte européen sur la migration et l’asile limite la marge de manœuvre nationale.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -667,8 +666,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Laïcité stricte de l’État et des services publics, liberté de conscience ; opposition aux instrumentalisation xénophobes de la laïcité.",
-      "analysis": "Cadre républicain classique ; le débat porte surtout sur l’application scolaire et l’espace public.",
+      "position": "LFI défend une laïcité stricte de l’État et des services publics, la liberté de conscience, et refuse que la laïcité serve à stigmatiser certaines populations.",
+      "analysis": "Le cadre juridique repose sur la loi de 1905, complétée notamment par la loi de 2004 sur les signes religieux à l’école et celle de 2021 sur le respect des principes de la République. Les désaccords portent moins sur le principe que sur son application : tenues à l’école, accompagnatrices de sorties scolaires, usages dans l’espace public. La Commission nationale consultative des droits de l’homme (CNCDH) alerte régulièrement sur le risque de discrimination perçue, tandis que d’autres acteurs jugent que l’État n’est pas assez ferme, et la définition de ce qui est une « instrumentalisation » est elle-même contestée.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -678,11 +677,6 @@
       "source": {
         "label": "L'Avenir en commun",
         "url": "https://www.lavenirencommun.org/"
-      },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
       },
       "orientationTags": [
         "ouverte"
@@ -692,8 +686,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "VIe République / assemblée constituante, proportionnelle, référendum d’initiative citoyenne.",
-      "analysis": "Réduit le présidentialisme ; coût de transition institutionnelle et incertitude constitutionnelle élevés.",
+      "position": "LFI veut passer à une VIe République par une assemblée constituante, introduire la proportionnelle et créer un référendum d’initiative citoyenne.",
+      "analysis": "La proportionnelle représenterait plus fidèlement les courants politiques mais rend les coalitions plus nécessaires, avec un risque de négociations longues. Le référendum d’initiative citoyenne existe sous diverses formes en Suisse, où il bloque parfois les réformes, et son encadrement (seuils de signatures, domaines exclus) est décisif. Le processus constituant est lui-même risqué : au Chili, deux projets successifs de constitution ont été rejetés par référendum en 2022 et 2023.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -704,11 +698,6 @@
         "label": "L'Avenir en commun",
         "url": "https://www.lavenirencommun.org/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "souverainete"
       ]
@@ -717,8 +706,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "Europe des peuples, non-alignement critique, conditionnalité sociale/écologique ; remise en cause de règles budgétaires jugées austéritaires.",
-      "analysis": "Autonomie vs isolation : gains de marge nationale, risques de conflit avec règles UE et marchés.",
+      "position": "LFI défend une « Europe des peuples », avec des conditions sociales et écologiques aux politiques européennes et une remise en cause des règles budgétaires jugées austéritaires.",
+      "analysis": "Le pacte de stabilité réformé en 2024 limite toujours le déficit à 3 % du PIB et la dette à 60 %, et la France est déjà sous procédure pour déficit excessif. Modifier les traités exige l’unanimité des 27 États, ce qui rend la voie négociée longue et incertaine. Ne pas appliquer les règles unilatéralement exposerait à des sanctions et à des taux d’emprunt plus élevés sur les marchés, mais élargirait la marge budgétaire nationale.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -742,8 +731,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Encadrement des loyers, construction publique massive, réquisition des logements vacants, isolation planifiée.",
-      "analysis": "Répond à la crise du logement ; capacité de production BTP et financement public sont le goulot.",
+      "position": "LFI propose d’encadrer les loyers, de lancer un grand programme de construction publique, de réquisitionner les logements vacants et de planifier l’isolation des bâtiments.",
+      "analysis": "Les études internationales sur l’encadrement des loyers montrent en général une baisse des loyers pour les logements concernés, mais parfois aussi une baisse de l’offre locative ou de l’entretien. Les 3 millions de logements vacants recensés par l’Insee sont en grande partie inutilisables rapidement (travaux, zones peu tendues, blocages de succession), si bien que la réquisition ne résoudrait qu’une part limitée de la pénurie dans les grandes villes. Le goulot principal reste la capacité de construction, le coût du foncier et le financement du logement social, tandis que la rénovation touche environ cinq millions de logements classés F ou G.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -773,8 +762,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Dissuasion maintenue, sortie progressive de commandements perçus comme trop atlantistes, priorité paix.",
-      "analysis": "Arbitrage autonomie / alliances ; coût d’une posture non alignée face aux menaces régionales.",
+      "position": "LFI maintient la dissuasion nucléaire, veut sortir progressivement des commandements militaires jugés trop alignés sur l’OTAN et fait de la paix une priorité.",
+      "analysis": "Rester hors de certaines structures de l’OTAN renforcerait l’autonomie de décision, mais compliquerait les opérations conjointes avec les alliés, qui reposent sur une forte interopérabilité des moyens. Les pays de l’OTAN se sont engagés en 2025 à porter leur effort de défense vers 3,5 % du PIB pour les dépenses militaires de base, et un non-alignement ne dispense pas d’un effort budgétaire important pour rester crédible. L’arbitrage est donc entre autonomie stratégique et sécurité collective, avec un coût qui dépend des menaces régionales.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -798,13 +787,13 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Égalité réelle, planification écologique adaptée, fin des inégalités de prix et de services.",
-      "analysis": "Investissements lourds ; gouvernance locale et contraintes géographiques.",
+      "position": "LFI veut une égalité réelle entre les outre-mer et l’Hexagone, avec une planification écologique adaptée à chaque territoire et la fin des écarts de prix et de services.",
+      "analysis": "Selon l’Insee, les prix alimentaires dépassent souvent de 30 à 40 % ceux de l’Hexagone dans les départements d’outre-mer, et les taux de pauvreté y sont très supérieurs, avec des situations extrêmes en Guyane et à Mayotte. Les causes sont structurelles : éloignement, petite taille des marchés, importations concentrées entre quelques opérateurs que surveille l’Autorité de la concurrence. Les chantiers sanitaires et environnementaux (eau en Guadeloupe, pollution au chlordécone) nécessitent des investissements lourds et une gouvernance locale efficace, que la seule hausse des crédits ne garantit pas.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "L'Avenir en commun",
@@ -812,19 +801,20 @@
       },
       "benefitHints": {
         "helps": [
-          "tous"
+          "ultramarins"
         ]
       },
       "orientationTags": [
         "egalite_territoires"
-      ]
+      ],
+      "forYou": "Si vous vivez en outre-mer, c’est l’un des axes qui vous concerne le plus, sinon l’effet direct est faible."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Justice de proximité, moyens aux greffes, alternatives à la prison pour non-violents, lutte contre les discriminations.",
-      "analysis": "Baisse possible de la récidive long terme si moyens suivent ; débat sur la réponse aux faits graves.",
+      "position": "LFI veut une justice de proximité dotée de plus de moyens, des alternatives à la prison pour les auteurs non violents et une lutte contre les discriminations.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne et bien plus dans les maisons d’arrêt, et les études du ministère de la Justice montrent que les sorties sans aménagement de peine s’accompagnent d’une récidive plus fréquente. La Commission européenne pour l’efficacité de la justice (CEPEJ) place la France sous la médiane européenne pour le nombre de magistrats par habitant, ce qui nourrit les délais de jugement. L’effet sur la récidive dépend de la mise en œuvre réelle des alternatives, et la réponse aux faits les plus graves reste un point de débat.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -835,23 +825,45 @@
         "label": "L'Avenir en commun",
         "url": "https://www.lavenirencommun.org/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "diplomatie"
-      ]
+      ],
+      "forYou": "L’effet pour vous dépend de votre rapport concret à la justice, donc il n’est pas calculé."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "LFI propose un plan d’égalité réelle contre le racisme, le sexisme, les LGBTIphobies et le validisme, avec un Défenseur des droits renforcé et des sanctions accrues.",
+      "analysis": "Les opérations de testing menées par la Dares et le Défenseur des droits montrent des écarts de réponse à l’embauche selon l’origine supposée du candidat, tandis que l’enquête Trajectoires et Origines de l’Insee et de l’Ined documente des discriminations dans le logement et l’emploi. La principale difficulté est de prouver la discrimination et d’inciter les victimes à saisir la justice, car peu de cas aboutissent aujourd’hui à une sanction. Renforcer les sanctions n’a de portée que si les moyens de contrôle suivent, et l’adhésion dépend de la clarté des outils retenus (testing, statistiques, quotas ou non).",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "L'Avenir en commun",
+        "url": "https://www.lavenirencommun.org/"
+      },
+      "orientationTags": [
+        "anti_discrimination"
+      ],
+      "benefitHints": {
+        "helps": [
+          "discrimine_apparence",
+          "femmes"
+        ]
+      }
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Budget 2027 chiffré avec recettes (ISF, niches, cotisations) vs dépenses ; logique de partage des richesses.",
-      "analysis": "Chiffrage partisan ; sensibilité forte à l’élasticité des bases fiscales et à la fuite de capital.",
+      "position": "LFI présente un budget 2027 chiffré qui finance ses dépenses par des recettes nouvelles, comme l’impôt sur la fortune, la réduction des niches fiscales et des cotisations.",
+      "analysis": "Les chiffrages indépendants de l’OFCE, de l’IPP ou de la Cour des comptes divergent souvent des chiffrages partisans, surtout sur le rendement des nouvelles taxes et sur l’effet des mesures sur l’activité. Le contexte est contraignant : la dette dépasse 110 % du PIB et la charge d’intérêts, de l’ordre de 50 milliards d’euros par an, limite la marge de manœuvre. Le programme accepte une part de déficit d’investissement, ce qui est cohérent s’il est productif mais expose à une hausse des taux si les marchés doutent de la trajectoire.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -881,8 +893,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emploi par hausse des salaires, RTT, planification industrielle écologique.",
-      "analysis": "Hypothèse keynésienne + offre verte ; risque d’effet coût du travail si productivité ne suit pas.",
+      "position": "LFI veut créer des emplois par la hausse des salaires, la réduction du temps de travail et la planification industrielle écologique.",
+      "analysis": "Soutenir les salaires soutient la demande, mais en économie très ouverte une partie de cette demande se reporte sur des produits importés, ce qui limite l’effet sur l’emploi national. Plusieurs secteurs ont déjà du mal à recruter (Dares), ce qui suggère que le manque de main-d’œuvre qualifiée pèse autant que la demande. Les emplois de la transition écologique, par exemple dans la rénovation des bâtiments et les énergies renouvelables, sont réels, mais ils exigent des formations et ne se situent pas toujours là où disparaissent les emplois fossiles.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,

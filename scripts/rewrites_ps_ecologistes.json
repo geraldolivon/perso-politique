@@ -1,0 +1,206 @@
+{
+  "ps": {
+    "indexation_salaires": {
+      "position": "Le PS ne propose pas d’indexer automatiquement tous les salaires sur les prix. Il mise sur la revalorisation du SMIC et sur la négociation, notamment une conférence salariale.",
+      "analysis": "Le SMIC est déjà indexé par la loi, alors que les salaires situés au-dessus suivent surtout les accords de branche et d’entreprise, avec de fortes disparités selon les secteurs (Dares). Lors du pic d’inflation de 2022-2023, le salaire moyen de base a perdu du pouvoir d’achat avant un rattrapage partiel, ce qui illustre la limite d’un système sans mécanisme automatique. Une conférence salariale peut coordonner les branches mais n’a pas de force contraignante, tandis qu’une indexation généralisée fait craindre à ses détracteurs une spirale prix-salaires."
+    },
+    "indexation_pensions": {
+      "position": "Le PS veut maintenir l’indexation des pensions sur les prix. Il refuse de faire de la capitalisation le pilier principal des retraites.",
+      "analysis": "Une indexation sur les prix protège le pouvoir d’achat des retraités, mais elle les fait mécaniquement décrocher du niveau de vie des actifs lorsque les salaires réels progressent, comme le montrent les projections du COR sur longue période. Son coût dépend de l’inflation: les revalorisations de 2022-2023 ont pesé fortement sur les comptes de l’assurance vieillesse. Le refus de la capitalisation préserve la solidarité entre générations, mais l’équilibre repose alors sur la croissance, l’emploi et les prélèvements."
+    },
+    "ecart_salaires": {
+      "position": "Le PS soutient une réduction des écarts de rémunération dans les entreprises. Il reprend l’idée d’un rapport de 1 à 20 entre hauts et bas salaires, défendue à gauche.",
+      "analysis": "La difficulté principale est de définir ce qui est plafonné: salaire fixe, primes, actions gratuites ou rémunération différée. La loi Pacte oblige déjà les sociétés cotées à publier un ratio d’équité, mais sans plafond contraignant, et un plafond légal poserait des questions constitutionnelles (liberté d’entreprendre). Conditionner les aides publiques ou l’accès aux marchés publics à un ratio maximal serait plus simple à appliquer, au prix d’un effet limité aux entreprises concernées. L’effet sur les bas salaires reste incertain, car réduire le haut de l’échelle ne suffit pas à relever le bas."
+    },
+    "duree_travail": {
+      "position": "Le PS soutient des expérimentations de semaine de quatre jours et de réduction du temps de travail. Il ne fixe pas de nouvelle durée légale nationale.",
+      "analysis": "Les expériences menées en France et à l’étranger, comme celle du Royaume-Uni en 2022, signalent surtout des gains de bien-être et peu de perte de productivité, mais auprès d’entreprises volontaires et donc peu généralisables. Les 35 heures de 2000 ont été associées à des créations d’emplois selon la Dares et l’Insee, à un coût élevé pour les finances publiques et avec une intensification du travail. Une approche par la négociation est moins coûteuse mais produira des effets inégaux selon les branches et les qualifications."
+    },
+    "fiscalite": {
+      "position": "Le PS propose de baisser la CSG en la finançant par une hausse des droits de succession sur les très gros héritages. Il ne prévoit pas de refonte d’ensemble de l’impôt sur le patrimoine de type ISF.",
+      "analysis": "Un point de CSG représente de l’ordre de 20 milliards d’euros, alors que les droits de succession rapportent environ 15 milliards d’euros au total: une hausse ciblée sur les plus gros héritages ne suffirait sans doute pas à financer une baisse significative de la CSG. Comme cette contribution est proportionnelle, sa baisse profite davantage en valeur absolue aux revenus élevés, sauf si elle est ciblée sur les bas et moyens revenus (IPP). Le rendement des successions dépend aussi de l’optimisation permise par l’assurance-vie, les donations et les pactes Dutreil."
+    },
+    "financement": {
+      "position": "Le PS veut financer la protection sociale par une fiscalité plus progressive, une contribution sur les richesses liées à l’intelligence artificielle et un pilotage paritaire des retraites. Il exclut une capitalisation individuelle obligatoire.",
+      "analysis": "La taxe sur l’IA reste à définir: assiette, localisation des profits et effet sur l’innovation sont des inconnues, et sans chiffrage le risque est un financement reporté sur la dette. Le refus de la capitalisation maintient la logique de répartition, mais le COR projette un besoin de financement modéré et persistant selon les scénarios de productivité et d’emploi. Le paritarisme donne un rôle aux partenaires sociaux dans la gestion, sans créer de ressources nouvelles, ce qui renvoie à des arbitrages entre cotisations, impôts et âge de départ."
+    },
+    "penibilite": {
+      "position": "Le PS veut mieux prendre en compte la pénibilité et les carrières hachées dans les règles de départ à la retraite.",
+      "analysis": "Le compte pénibilité de 2015, puis le C2P de 2017 qui a retiré quatre facteurs de risque, ont montré la difficulté de mesurer l’exposition réelle et le coût administratif pour les employeurs. Les écarts d’espérance de vie entre ouvriers et cadres, de plusieurs années selon l’Insee, justifient une prise en compte, mais le coût dépend des seuils retenus. Les carrières hachées concernent surtout les femmes et les emplois précaires, ce qui élargit le public potentiellement bénéficiaire au-delà des métiers physiques."
+    },
+    "services_publics": {
+      "position": "Le PS défend le service public et la retraite par répartition. Il refuse de confier la gestion des droits sociaux au secteur privé.",
+      "analysis": "L’enjeu tient moins au principe qu’aux capacités: recrutement dans les hôpitaux et les écoles, accès dans les territoires ruraux, déserts médicaux et fermetures de classes (Drees, DEPP). Avec une dépense publique d’environ 57 % du PIB et un déficit supérieur à 5 %, toute montée en charge doit être arbitrée avec la trajectoire budgétaire. Le bénéfice d’équité dépend donc de l’amélioration concrète de l’accès, pas seulement des moyens affichés."
+    },
+    "sante": {
+      "position": "Le PS veut consolider la Sécurité sociale et la protection contre les dépenses de santé. Il refuse d’ouvrir le système au privé.",
+      "analysis": "La Sécurité sociale finance environ 80 % de la consommation de soins et les ménages gardent moins de 10 % à leur charge (Drees), le reste revenant aux complémentaires. Réduire encore le reste à charge sans passer à un système intégralement public suppose de renforcer le panier remboursé, avec un coût pour les comptes publics. Le financement ne règle pas à lui seul les difficultés d’accès liées aux déserts médicaux et aux délais de rendez-vous."
+    },
+    "mobilite": {
+      "position": "Le PS veut investir dans l’école publique et réduire les inégalités de parcours pour favoriser l’ascension sociale.",
+      "analysis": "Les évaluations PISA et celles de la DEPP montrent un lien plus fort entre origine sociale et résultats en France que dans la moyenne de l’OCDE. Les leviers les mieux évalués, comme le dédoublement des classes en éducation prioritaire, la mixité sociale ou la formation des enseignants, produisent leurs effets sur plusieurs années, difficiles à juger sur un seul mandat. Des moyens supplémentaires ne suffisent pas si l’attractivité du métier d’enseignant ne s’améliore pas."
+    },
+    "ecologie": {
+      "position": "Le PS défend une transition écologique juste, un Green Deal européen renforcé et le maintien des zones à faibles émissions avec un accompagnement des ménages.",
+      "analysis": "Le Haut conseil pour le climat estime que le rythme actuel de baisse des émissions doit encore s’accélérer pour atteindre les objectifs de 2030. L’accompagnement financier améliore l’acceptabilité, notamment pour les ménages modestes et périurbains les plus touchés par les ZFE, mais il alourdit la facture publique: le rapport Pisani-Mahfouz (2023) évalue les besoins d’investissement supplémentaires de l’ordre de 60 à 70 milliards d’euros par an. Une fiscalité carbone prudente rend la transition plus supportable, au risque de la ralentir."
+    },
+    "heritage": {
+      "position": "Le PS veut augmenter les droits de succession sur les gros héritages, notamment pour financer une baisse de la CSG. Il entend préserver les transmissions modestes.",
+      "analysis": "Les droits de succession combinent un abattement de 100 000 euros par enfant et un taux marginal pouvant atteindre 45 % en ligne directe, si bien qu’une minorité de successions seulement donne lieu à des droits. Les dispositifs d’optimisation (assurance-vie, démembrement, pactes Dutreil) abaissent le taux effectif des plus grands patrimoines, ce qui limite l’effet d’une simple hausse des taux. Une réforme progressive réduit le risque d’exil fiscal et de blocage de la transmission d’entreprises familiales, mais son rendement redistributif immédiat reste modeste."
+    },
+    "securite": {
+      "position": "Le PS associe police de proximité, prévention éducative et sociale, moyens pour la justice et lutte contre les violences, notamment sexistes.",
+      "analysis": "L’efficacité de la police de proximité reste débattue: l’expérience de 1998-2002 n’a pas fait l’objet d’une évaluation consensuelle, et les travaux du CESDIP soulignent la difficulté d’isoler l’effet de la présence policière. Les enquêtes de victimation de l’Insee et du SSMSI mesurent davantage de violences intrafamiliales que les plaintes, ce qui montre que la lutte contre les violences sexistes dépend aussi de la capacité de la justice à traiter les dossiers. La prévention éducative produit surtout des effets à long terme, peu visibles dans un horizon électoral."
+    },
+    "geopolitique": {
+      "position": "Le PS défend le multilatéralisme, une Europe sociale et écologique et la coopération internationale sur le climat.",
+      "analysis": "Le multilatéralisme offre un cadre de règles, mais son efficacité est limitée quand le Conseil de sécurité est paralysé, comme face à l’Ukraine ou à Gaza, et quand de grandes puissances s’en désengagent. Les engagements des COP climat ne sont pas contraignants et dépendent de rapports de force économiques. La capacité de l’Union européenne à parler d’une voix reste freinée par la règle de l’unanimité en politique étrangère."
+    },
+    "immigration": {
+      "position": "Le PS veut un accueil régulé, avec des voies légales d’immigration, un effort d’intégration et une coopération européenne. Il refuse à la fois l’ouverture sans règle et la fermeture totale.",
+      "analysis": "L’exécution des obligations de quitter le territoire reste faible, car elle dépend des laissez-passer consulaires délivrés par les pays d’origine, d’où l’importance d’une coopération européenne et diplomatique. Les délais d’instruction à l’Ofpra et à la CNDA conditionnent à la fois la protection des demandeurs et la crédibilité du système. Les travaux de l’OCDE soulignent que l’intégration par la langue et l’emploi est déterminante pour les finances publiques et la cohésion. Ce compromis est critiqué à la fois comme trop souple et comme insuffisamment ouvert."
+    },
+    "laicite": {
+      "position": "Le PS défend la laïcité républicaine et l’école publique. Il veut combattre les séparatismes sans stigmatiser les croyants.",
+      "analysis": "La loi de 1905 garantit la liberté de conscience et la neutralité de l’État, mais les débats portent sur le périmètre des restrictions, comme les lois de 2004, de 2010 et de 2021. Les outils contre les séparatismes, tels que la dissolution d’associations ou le contrôle des financements, exposent à des contentieux et, selon la CNCDH, à un risque de stigmatisation. L’équilibre entre fermeté et cohésion est difficile à mesurer, même si les signalements à l’école recensés par le ministère de l’Éducation nationale donnent un indicateur partiel."
+    },
+    "institutions": {
+      "position": "Le PS propose des réformes du Parlement et une part de proportionnelle. Il écarte une rupture constituante.",
+      "analysis": "Une proportionnelle partielle améliore la représentativité, mais elle peut aussi multiplier les groupes politiques dans une Assemblée déjà fragmentée en trois blocs depuis 2022 et 2024. Ses effets dépendent du dosage retenu (part de sièges, taille des circonscriptions). Elle ne modifie pas à elle seule le présidentialisme ni l’usage de l’article 49.3, et la défiance mesurée par le baromètre du Cevipof peut ne pas reculer."
+    },
+    "europe": {
+      "position": "Le PS veut ancrer la France dans l’Union européenne et construire une Europe sociale et verte. Il défend un fédéralisme prudent.",
+      "analysis": "Les compétences sociales restent largement nationales et la fiscalité exige l’unanimité, si bien que les avancées récentes, comme la directive sur les salaires minimaux de 2022, sont modestes. L’emprunt commun de NextGenerationEU a créé un précédent, mais les règles budgétaires réformées en 2024 limitent encore les marges d’investissement national. Un fédéralisme prudent suppose des transferts de souveraineté limités, ce qui réduit l’ambition mais facilite l’obtention d’un compromis à vingt-sept."
+    },
+    "logement": {
+      "position": "Le PS veut construire plus de logements sociaux, encadrer les loyers de façon ciblée et aider la rénovation énergétique.",
+      "analysis": "Près de 2,7 millions de ménages attendent un logement social et la construction a nettement reculé depuis 2022, ce qui rend le rattrapage coûteux et lent. Les évaluations de l’encadrement des loyers, à Paris ou à Lille, indiquent une modération des loyers dans le parc concerné, mais il ne crée pas d’offre nouvelle. Plusieurs millions de logements sont classés F ou G au diagnostic de performance énergétique, et leur rénovation se heurte au coût, à la disponibilité des artisans et au foncier."
+    },
+    "defense": {
+      "position": "Le PS reste attaché à l’OTAN et à l’Union européenne, et soutient un effort de défense européen.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit environ 413 milliards d’euros, et toute hausse supplémentaire doit être financée par la dette, l’impôt ou des économies ailleurs. La coopération européenne vise à réduire la fragmentation des équipements, mais elle se heurte aux intérêts industriels nationaux. La France reste dépendante de ses alliés, notamment américains, pour certaines capacités de renseignement et de soutien, tandis que la dissuasion nucléaire demeure strictement nationale."
+    },
+    "outre_mer": {
+      "position": "Le PS promet une continuité républicaine dans les outre-mer et un rattrapage social.",
+      "analysis": "Les écarts avec l’Hexagone sont documentés par l’Insee: prix alimentaires supérieurs de l’ordre de 30 à 40 % dans plusieurs territoires, chômage plus élevé et, à Mayotte, une majorité de la population sous le seuil de pauvreté national. Le rattrapage suppose des investissements en eau, en logement et en santé, mais la Cour des comptes a relevé des difficultés d’ingénierie locale et de consommation des crédits. Les situations très différentes entre territoires limitent l’efficacité de dispositifs uniformes."
+    },
+    "justice_penale": {
+      "position": "Le PS veut donner plus de moyens à la justice, développer la prévention et rester ferme face aux violences.",
+      "analysis": "Le principal goulot d’étranglement reste le délai de traitement, lié au nombre de magistrats et de greffiers, plus faible en France que dans la moyenne européenne selon la CEPEJ. La surpopulation carcérale, avec des établissements très au-dessus de leur capacité, limite la fermeté effective et les possibilités de réinsertion. Les travaux de l’administration pénitentiaire suggèrent une moindre récidive après une peine aménagée qu’après une sortie sans accompagnement, ce qui plaide pour associer sanction et suivi."
+    },
+    "discriminations": {
+      "position": "Le PS veut renforcer les outils existants pour l’égalité entre femmes et hommes, contre les discriminations et contre le harcèlement, sans changement institutionnel.",
+      "analysis": "L’index d’égalité professionnelle de 2019 a accru la transparence, mais ses notes élevées et sa méthode partielle sont critiquées, alors que l’écart de salaire entre femmes et hommes reste d’environ 14 % à temps de travail équivalent (Insee). Les tests de discrimination (Dares, Défenseur des droits) montrent des inégalités persistantes à l’embauche et dans le logement, mais le contentieux reste rare, car la preuve est difficile à apporter. L’efficacité dépendra donc des moyens des contrôles et des sanctions plus que de la création de nouveaux textes."
+    },
+    "coherence_budgetaire": {
+      "position": "Le PS prévoit un financement progressif de ses mesures, sans bouleversement brutal, avec une vigilance sur la dette.",
+      "analysis": "Avec une dette supérieure à 110 % du PIB, un déficit supérieur à 5 % et une procédure européenne de déficit excessif, chaque engagement nouveau, de la baisse de CSG à la défense en passant par le climat, doit être financé. Les recettes annoncées, comme les successions ou la contribution sur l’IA, ont un rendement incertain tant qu’elles ne sont pas chiffrées par des organismes indépendants (Cour des comptes, OFCE, IPP). La crédibilité se jouera aussi sur le coût de la dette, qui dépend de la confiance des marchés dans le calendrier."
+    },
+    "emploi_macro": {
+      "position": "Le PS mise sur la croissance, la formation et la transition écologique pour soutenir l’emploi.",
+      "analysis": "Le chômage est proche de ses plus bas niveaux depuis des décennies selon l’Insee, mais l’emploi reste sensible à la conjoncture et la productivité progresse peu. Les évaluations de la Dares sur la formation des demandeurs d’emploi montrent des effets réels mais modérés, surtout pour les moins qualifiés. La transition écologique crée et détruit des emplois selon les secteurs, avec un solde net jugé modeste par plusieurs études, et les difficultés de recrutement persistent dans certains métiers."
+    }
+  },
+  "ecologistes": {
+    "indexation_salaires": {
+      "position": "Les Écologistes veulent indexer le point d’indice de la fonction publique sur l’inflation. Ils n’annoncent pas d’indexation automatique des salaires du privé.",
+      "analysis": "Le gel du point d’indice entre 2010 et 2016, puis des hausses inférieures à l’inflation, ont réduit le pouvoir d’achat des agents publics. Chaque point d’indice coûte environ 2 milliards d’euros par an à l’ensemble des employeurs publics (État, collectivités, hôpitaux). Dans le privé, les salaires restent déterminés par la négociation et le SMIC, ce qui creuse une dualité de protection entre public et privé, avec un possible effet d’entraînement des hausses publiques sur les rémunérations proches du minimum."
+    },
+    "indexation_pensions": {
+      "position": "Les Écologistes veulent maintenir, voire renforcer, l’indexation des pensions. Ils la combinent avec un âge de départ à 62 ans et des critères de pénibilité.",
+      "analysis": "La réforme de 2023 devait rapporter environ 17 milliards d’euros par an en 2030 selon le gouvernement, si bien que revenir sur ses effets exige des recettes de remplacement, que le parti cherche dans la fiscalité patrimoniale et la CSG. Le COR montre que le niveau de vie moyen des retraités est aujourd’hui proche de celui des actifs, ce qui nourrit le débat sur la place des pensions dans l’effort de redressement. Le rendement des recettes proposées reste incertain."
+    },
+    "ecart_salaires": {
+      "position": "Les Écologistes veulent limiter à 1 pour 20 l’écart entre la rémunération des dirigeants et le salaire médian de l’entreprise.",
+      "analysis": "Se référer au salaire médian est plus exigeant qu’un ratio à la moyenne, et les ratios publiés par les grandes sociétés cotées dépassent souvent nettement ce seuil. Les mécanismes de contournement possibles sont l’externalisation des postes les moins bien payés, le recours à des formes de rémunération différée et la localisation des dirigeants dans d’autres entités du groupe. Un plafond légal soulève aussi des questions de constitutionnalité et son effet sur les bas salaires n’est pas démontré."
+    },
+    "duree_travail": {
+      "position": "Les Écologistes proposent 32 heures hebdomadaires sans perte de salaire dans les métiers pénibles ou de nuit. Ils ajoutent un congé climatique de cinq jours par an.",
+      "analysis": "Le travail de nuit est classé probablement cancérogène par le CIRC depuis 2019, ce qui fonde une réduction ciblée du temps de travail, mais les embauches compensatoires sont difficiles dans les secteurs en tension comme l’hôpital. La définition d’un métier pénible créerait des effets de seuil et des contentieux entre branches. Le congé climatique n’a pas d’équivalent établi à l’étranger, et son coût pour les employeurs, en particulier les petites entreprises, dépendrait de son financement."
+    },
+    "fiscalite": {
+      "position": "Les Écologistes veulent une fiscalité plus progressive et plus verte, avec une taxe Zucman de 2 % sur les patrimoines de plus de 100 millions d’euros. Ils proposent aussi un ISF vert, une tranche d’impôt sur le revenu à 60 % au-delà de 250 000 euros, un allègement pour les bas revenus, une TVA verte et une CSG progressive.",
+      "analysis": "Les promoteurs de la taxe Zucman estiment son rendement entre 15 et 25 milliards d’euros par an, mais ses critiques pointent l’évaluation des actifs non cotés, le risque d’exil fiscal et sa solidité constitutionnelle. Une CSG progressive suppose de l’asseoir sur le revenu individuel ou sur le foyer, ce qui complexifie sa gestion. Sans compensation, une fiscalité verte pèse plus lourd sur les ménages modestes et périurbains, comme l’ont montré les travaux de l’IPP et de l’OFCE sur la taxe carbone."
+    },
+    "financement": {
+      "position": "Les Écologistes veulent financer leur programme par une taxation des très hauts patrimoines et des grandes entreprises, une CSG progressive, la réduction des niches fiscales et une fiscalité écologique.",
+      "analysis": "La base taxable des plus hauts patrimoines est mobile, et le rendement dépend de la coopération internationale, comme les discussions du G20 sur la taxation des milliardaires ou le taux minimum de 15 % de l’OCDE pour les entreprises. Les niches fiscales et sociales coûtent de l’ordre de 80 milliards d’euros par an, mais beaucoup protègent des publics nombreux (emplois à domicile, recherche), ce qui complique leur suppression. Une fiscalité écologique voit mécaniquement ses recettes diminuer si elle réussit à changer les comportements, ce qui la rend peu adaptée au financement durable de dépenses pérennes."
+    },
+    "penibilite": {
+      "position": "Les Écologistes veulent rétablir les critères de pénibilité et permettre un départ anticipé, avec un objectif de 60 ans pour les carrières précoces et pénibles.",
+      "analysis": "L’enquête Sumer de la Dares montre une exposition aux contraintes physiques très concentrée chez les ouvriers, mais le retrait de quatre critères en 2017 illustre la difficulté de mesurer l’exposition. Avec un taux d’emploi des 60-64 ans encore inférieur à 40 %, un départ anticipé élargi réduirait l’activité des seniors, ce qui pèserait sur le financement des régimes. La question de l’équité entre professions dépendra de la fiabilité des critères médicaux et professionnels retenus."
+    },
+    "services_publics": {
+      "position": "Les Écologistes veulent renforcer l’école et la santé, relever les APL de 10 %, ouvrir le RSA dès 18 ans à 50 % du SMIC et augmenter l’AAH de 250 euros.",
+      "analysis": "Les travaux sur les aides au logement montrent qu’une part des APL est captée par les loyers, ce qui limite l’effet d’une revalorisation en l’absence d’encadrement. Étendre le RSA aux moins de 25 ans réduirait la pauvreté des jeunes, que les minima sociaux ne couvrent pas aujourd’hui, mais soulève la question du risque de désincitation à l’emploi, que les évaluations de la Drees et de la Dares ne tranchent pas. Ces transferts améliorent vite les revenus, sans remplacer l’investissement dans les services eux-mêmes, et ils s’ajoutent aux dépenses déjà élevées."
+    },
+    "sante": {
+      "position": "Les Écologistes veulent rééquilibrer le financement de la Sécurité sociale par une CSG progressive. Ils ne prévoient pas de privatisation des soins de base.",
+      "analysis": "Une CSG progressive rendrait le financement plus redistributif, mais l’enjeu de la dépense de santé dépasse son mode de financement: les déserts médicaux et les délais d’accès touchent d’abord les territoires fragiles. La prévention, cœur de la doctrine écologiste, représente une part faible de la dépense courante de santé (Drees), et ses bénéfices, liés à la pollution, à l’alimentation et aux conditions de travail, ne se mesurent que sur de longues périodes. Le gain sanitaire est donc réel mais peu visible dans un horizon de mandat."
+    },
+    "mobilite": {
+      "position": "Les Écologistes veulent faire de l’école et de la transition écologique des leviers de promotion sociale, avec une sécurité sociale professionnelle pour faciliter les reconversions.",
+      "analysis": "Une sécurité sociale professionnelle maintiendrait des droits (revenu, formation) entre deux emplois, dans une logique proche de la flexisécurité, mais elle suppose un financement important en complément du compte personnel de formation et de l’assurance chômage. Les évaluations de la Dares indiquent que la formation des demandeurs d’emploi améliore le retour à l’emploi surtout à moyen terme. Côté école, les inégalités sociales de résultats mesurées par la DEPP et PISA demandent des moyens ciblés sur les territoires défavorisés plutôt que sur les métropoles aisées."
+    },
+    "ecologie": {
+      "position": "Les Écologistes font de l’écologie la priorité, avec des normes plus strictes, un Green Deal renforcé, la rénovation thermique et le développement de l’agriculture biologique.",
+      "analysis": "Selon le Haut conseil pour le climat, la baisse des émissions doit encore s’accélérer pour atteindre les objectifs de 2030, et les normes contraignantes donnent plus de visibilité aux acteurs économiques que le seul prix du carbone. Les rénovations d’ampleur restent très en deçà du rythme nécessaire, et la filière biologique connaît des difficultés de débouchés depuis 2022 malgré l’objectif de hausse des surfaces. La contestation agricole de 2024 montre que l’acceptabilité des normes dépend de leur accompagnement financier."
+    },
+    "heritage": {
+      "position": "Les Écologistes veulent ajouter deux tranches au barème des droits de succession et faire davantage contribuer les hauts patrimoines, via un ISF vert et la taxe Zucman.",
+      "analysis": "L’héritage joue un rôle croissant dans la concentration du patrimoine en France, ce qui fonde l’argument d’équité, mais il pèse sur une minorité de successions. L’efficacité des nouvelles tranches dépend du traitement des dispositifs qui réduisent la base taxable (assurance-vie, pactes Dutreil, donations). La transmission d’entreprises familiales pose un dilemme entre redistribution et maintien de l’emploi local, tandis que l’exil fiscal limite le rendement à défaut de coopération internationale."
+    },
+    "securite": {
+      "position": "Les Écologistes définissent la sécurité de façon large, climatique, sanitaire, alimentaire et sociale. Ils privilégient la prévention, la justice de proximité et la justice restaurative plutôt que la surenchère carcérale.",
+      "analysis": "Cette approche s’inspire du concept de sécurité humaine formulé par le PNUD en 1994 et permet de traiter les causes de long terme de la vulnérabilité. En revanche, les enquêtes de victimation de l’Insee et du SSMSI montrent une demande persistante de protection face aux cambriolages, aux violences et aux trafics, auxquels une politique de prévention répond lentement. Les évaluations de la justice restaurative en France sont encore limitées, avec des effets positifs sur la satisfaction des victimes mais peu de preuves sur la récidive."
+    },
+    "geopolitique": {
+      "position": "Les Écologistes défendent une diplomatie du climat, une Europe verte et une sécurité humaine plutôt que le surarmement.",
+      "analysis": "Le lien entre dérèglement climatique et conflits, par les ressources et les migrations, est documenté par le GIEC, mais le retour de la guerre conventionnelle en Europe renforce le poids de la dissuasion dans les politiques de sécurité. Les accords des COP restent non contraignants, et l’influence diplomatique dépend de leviers concrets comme le mécanisme d’ajustement carbone aux frontières. Une posture de moindre armement se heurte aux attentes des alliés, notamment à l’Est de l’Europe."
+    },
+    "immigration": {
+      "position": "Les Écologistes défendent l’accueil, le sauvetage en mer, des voies légales d’immigration et une politique européenne solidaire.",
+      "analysis": "La capacité d’accueil est contrainte par la saturation des hébergements pour demandeurs d’asile et par les délais d’instruction. L’expérience des quotas de répartition européens de 2015 montre que la solidarité entre États reste difficile à obtenir, malgré le pacte asile-migration de 2024. Les études sur l’impact budgétaire net de l’immigration (OCDE, France Stratégie) concluent à un effet globalement modeste, qui varie selon l’âge et l’emploi des arrivants, tandis que celles sur un éventuel effet d’appel d’air du sauvetage en mer donnent des résultats contestés."
+    },
+    "laicite": {
+      "position": "Les Écologistes défendent une laïcité inclusive, associée à la lutte contre les discriminations.",
+      "analysis": "Cette lecture s’appuie sur la liberté de conscience de la loi de 1905 et sur les analyses de la CNCDH, mais elle remet en cause l’extension des restrictions, comme celles de 2004, de 2010 et de 2021. Ses partisans soutiennent que certaines interdictions touchent surtout les femmes musulmanes, tandis que ses critiques y voient un affaiblissement de la neutralité de l’espace public. L’enquête Trajectoires et origines de l’Ined et de l’Insee documente des expériences de discrimination liées à la religion, mais l’arbitrage reste politique."
+    },
+    "institutions": {
+      "position": "Les Écologistes proposent la proportionnelle, plus de démocratie participative et, le cas échéant, une VIe République.",
+      "analysis": "La proportionnelle rendrait l’Assemblée plus représentative, mais elle suppose une culture de coalition et peut compliquer la formation d’un gouvernement stable, comme on l’observe dans d’autres pays européens. L’exemple de la Convention citoyenne pour le climat de 2019, dont une partie des propositions n’a pas été reprise, montre que la participation citoyenne ne produit pas d’effet sans lien contraignant avec la décision. Un changement de République exige un processus constituant long et une majorité solide, au risque d’une période d’instabilité."
+    },
+    "europe": {
+      "position": "Les Écologistes veulent une Union européenne plus intégrée, plus écologique et plus sociale.",
+      "analysis": "L’unanimité requise en matière fiscale et sociale limite les avancées, et le budget de l’Union, de l’ordre de 1 % du revenu national brut, reste modeste face aux besoins d’investissement. Le Green Deal a connu un reflux avec l’assouplissement de plusieurs textes en 2024 et les débats sur le calendrier d’interdiction des moteurs thermiques. L’extension du marché carbone aux transports et au chauffage, prévue avec un fonds social pour le climat, illustre l’arbitrage entre ambition climatique et acceptabilité."
+    },
+    "logement": {
+      "position": "Les Écologistes proposent une rénovation thermique massive, une densification douce et un encadrement des loyers.",
+      "analysis": "Une rénovation globale coûte plusieurs dizaines de milliers d’euros par logement, avec un reste à charge élevé pour les ménages modestes et une filière du bâtiment qui manque d’artisans qualifiés. La densification douce répond à l’objectif de limiter l’artificialisation des sols, mais se heurte au prix du foncier et à l’acceptabilité locale. L’encadrement des loyers modère les prix mais ne crée pas d’offre, et l’interdiction progressive de louer les passoires thermiques peut réduire temporairement le parc locatif."
+    },
+    "defense": {
+      "position": "Les Écologistes veulent une Europe de la défense, une sobriété stratégique et la non-prolifération nucléaire.",
+      "analysis": "Une défense européenne plus intégrée pourrait réduire les duplications industrielles, mais elle implique de partager des décisions sensibles, et la dissuasion française reste nationale. La notion de sobriété stratégique n’est pas précisément définie et pourrait concerner le nucléaire, les exportations d’armes ou le niveau des budgets, dans un contexte où la loi de programmation militaire 2024-2030 prévoit environ 413 milliards d’euros. L’industrie de défense représente aussi plusieurs centaines de milliers d’emplois directs et indirects, ce qui pose la question de la reconversion."
+    },
+    "outre_mer": {
+      "position": "Les Écologistes veulent protéger la biodiversité ultramarine, garantir l’égalité réelle et adapter les territoires au changement climatique.",
+      "analysis": "Les outre-mer abritent l’essentiel de la biodiversité française selon l’Office français de la biodiversité, et ils sont exposés aux cyclones, à la montée des eaux et à des pollutions durables comme le chlordécone. L’égalité réelle, déjà inscrite dans une loi de 2017, se heurte à des écarts persistants de prix, d’emploi et d’accès à l’eau. La protection des milieux peut entrer en tension avec le développement économique, comme le montre le cas du nickel en Nouvelle-Calédonie."
+    },
+    "justice_penale": {
+      "position": "Les Écologistes veulent une justice restaurative, de la prévention et la prison en dernier recours.",
+      "analysis": "La surpopulation carcérale, avec une densité d’occupation supérieure à 120 % dans plusieurs établissements, justifie le recours à des alternatives, et les sorties aménagées sont associées à moins de récidive que les sorties sans accompagnement. Ces peines alternatives demandent toutefois des juges d’application des peines et des conseillers d’insertion et de probation en nombre suffisant, ce qui n’est pas le cas aujourd’hui. L’acceptabilité face aux faits les plus graves, qui touchent aux attentes des victimes, constitue la principale limite politique de cette approche."
+    },
+    "discriminations": {
+      "position": "Les Écologistes veulent lutter contre les discriminations liées au genre, à l’origine, à l’orientation sexuelle et au handicap, en lien avec la justice sociale et écologique.",
+      "analysis": "Les tests de discrimination, les baromètres du Défenseur des droits et l’enquête Trajectoires et origines de l’Ined et de l’Insee documentent des inégalités persistantes à l’embauche et dans le logement. Le droit existe déjà, mais la preuve est difficile à apporter et dépend des moyens du Défenseur des droits et de l’inspection du travail. L’interdiction des statistiques ethniques limite la mesure, et cette approche, plus attentive aux discriminations systémiques, s’oppose à une lecture républicaine universaliste."
+    },
+    "coherence_budgetaire": {
+      "position": "Les Écologistes comptent sur la taxe Zucman, la réduction des niches fiscales et une fiscalité carbone compensée pour financer leur programme.",
+      "analysis": "Avec une dette supérieure à 110 % du PIB et un déficit supérieur à 5 %, la crédibilité repose sur le rendement de la taxe Zucman, dont les estimations sont contestées, et sur la capacité à supprimer des niches utiles à de nombreux ménages. Les dépenses annoncées (APL, RSA jeune, AAH, 32 heures dans les métiers pénibles, rénovation) s’ajoutent à un besoin d’investissement climatique élevé, tandis que la compensation de la fiscalité carbone réduit ses recettes nettes. Seul un chiffrage indépendant complet (IPP, OFCE, Cour des comptes) permettrait de trancher."
+    },
+    "emploi_macro": {
+      "position": "Les Écologistes misent sur les emplois verts, la bifurcation écologique et la formation pour soutenir l’emploi.",
+      "analysis": "Les études disponibles, comme celles de France Stratégie ou de l’Ademe, prévoient des créations d’emplois nettes plutôt modestes dans la transition, avec des destructions concentrées dans certains secteurs comme l’automobile thermique ou les énergies fossiles. La réussite dépend de reconversions localisées et de formations aux métiers de la rénovation et de l’énergie, déjà en pénurie de main-d’œuvre. L’effet global sur l’emploi dépendra aussi de la conjoncture et du financement des investissements, car la productivité du travail progresse peu."
+    }
+  }
+}

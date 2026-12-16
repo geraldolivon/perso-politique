@@ -20,6 +20,28 @@ export type PatrimoineTier =
 
 export type ProprieteStatus = 'locataire' | 'proprio_rp' | 'proprio_plus'
 
+/** Résidence déclarée : impact outre-mer seulement si ultramarin. */
+export type ResidenceTerritory = 'hexagone' | 'outre_mer'
+
+/**
+ * Religion déclarée (optionnelle) — sert surtout à personnaliser
+ * l’impact de la rubrique Laïcité (ex. ligne RN).
+ */
+export type Religion =
+  | 'nsp'
+  | 'aucune'
+  | 'catholique'
+  | 'protestant'
+  | 'musulman'
+  | 'juif'
+  | 'autre'
+
+/**
+ * Expérience déclarée de discrimination liée à l’origine ou l’apparence
+ * (pas une catégorie ethno-raciale).
+ */
+export type DiscriminationExperience = 'oui' | 'non' | 'nsp'
+
 export interface FamilySituation {
   parentsACharge: boolean
   partenaire: boolean
@@ -43,6 +65,7 @@ export type PriorityId =
   | 'outre_mer'
   | 'defense_justice'
   | 'budget'
+  | 'egalite_discriminations'
 
 /** Directions optionnelles sur les priorités (scopes étendus). */
 export type PriorityDirections = Partial<Record<string, string>>
@@ -59,6 +82,15 @@ export interface Profile {
   penibiliteOverride: PenibiliteLevel | null
   patrimoine: PatrimoineTier
   propriete: ProprieteStatus
+  /** Hexagone vs outre-mer (personnalise l’impact « Outre-mer »). */
+  residence: ResidenceTerritory
+  /** Religion / conviction (optionnelle) — impact Laïcité. */
+  religion: Religion
+  /**
+   * Expérience de discrimination (origine / apparence) —
+   * impact Discriminations & égalités + votes.
+   */
+  discriminationExperience: DiscriminationExperience
   family: FamilySituation
   /** Ordre des priorités (1er = pèse le plus sur l’indice). */
   priorities: PriorityId[]
@@ -143,6 +175,7 @@ export type MeasureTheme =
   | 'defense'
   | 'outre_mer'
   | 'justice_penale'
+  | 'discriminations'
   | 'autre'
 
 export interface AppliesIf {
@@ -223,6 +256,7 @@ export type StanceAxis =
   | 'justice_penale'
   | 'coherence_budgetaire'
   | 'emploi_macro'
+  | 'discriminations'
 
 export type StanceTone = 'favorable' | 'neutre' | 'defavorable' | 'mixte'
 
@@ -235,6 +269,9 @@ export type ExposureGroup =
   | 'retraites'
   | 'proprietaires'
   | 'heritiers'
+  | 'ultramarins'
+  | 'femmes'
+  | 'discrimine_apparence'
   | 'tous'
 
 /** Qui gagne / perd si la proposition existe (pour l’indice « mieux pour vous »). */
@@ -359,7 +396,10 @@ export interface ScoreBreakdown {
   metrics: number
   fiscal: number
   stances: number
-  /** Alignement aux orientations choisies (logement, écolo…). */
+  /**
+   * Toujours 0 : les orientations déclarées sont hors indice
+   * (lecture UI seulement).
+   */
   directions: number
   votes: number
   /**

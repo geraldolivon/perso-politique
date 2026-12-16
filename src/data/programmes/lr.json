@@ -68,8 +68,8 @@
       "id": "index-sal",
       "axis": "indexation_salaires",
       "axisLabel": "Indexation des salaires",
-      "position": "Pas d’indexation salariale automatique ; priorité à l’équilibre des comptes et au travail plus long.",
-      "forYou": "Pas de garantie que votre salaire suive les prix sans négociation.",
+      "position": "Les Républicains refusent toute indexation automatique des salaires sur les prix et privilégient la négociation, avec la priorité donnée à l’équilibre des comptes publics.",
+      "forYou": "Votre salaire ne suivrait les prix que si votre employeur ou votre branche le négocie.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -80,11 +80,13 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "analysis": "Refus d’index automatique : priorité à l’équilibre et à la négociation. Protège la compétitivité-coût ; laisse le risque inflation aux salariés hors SMIC.",
+      "analysis": "Sans mécanisme d’indexation, la protection contre l’inflation repose sur les négociations de branche et d’entreprise, ainsi que sur la revalorisation légale du Smic, seul salaire indexé. Les travaux de l’Insee montrent que les salaires moyens rattrapent l’inflation avec retard, ce qui pénalise surtout les salariés proches du Smic ou peu couverts par la négociation. L’avantage invoqué est la maîtrise du coût du travail et le risque limité de boucle prix-salaires.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
-          "penibilite"
+          "penibilite",
+          "jeunes",
+          "familles"
         ]
       },
       "orientationTags": [
@@ -96,8 +98,8 @@
       "id": "index-pen",
       "axis": "indexation_pensions",
       "axisLabel": "Indexation des pensions",
-      "position": "Indexation sur les prix non garantie comme intangible face aux économies budgétaires ; place croissante à l’épargne / capitalisation privée.",
-      "forYou": "Le niveau de vie à la retraite dépendrait plus de l’épargne individuelle et moins d’une indexation publique généreuse.",
+      "position": "L’indexation des pensions sur les prix n’est pas présentée comme intangible face aux économies budgétaires. Une part de capitalisation est prévue pour les nouveaux entrants.",
+      "forYou": "Votre niveau de vie à la retraite dépendrait davantage de votre épargne et moins d’une indexation publique garantie.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -109,9 +111,9 @@
         "label": "election.fr — Attal vs Retailleau",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "analysis": "Indexation publique non garantie face aux économies + bascule épargne. Les bas pensions sans capacité d’épargne sont les plus exposés à un décrochage du niveau de vie.",
+      "analysis": "Les pensions du régime général sont aujourd’hui revalorisées sur l’inflation, et leur gel ou leur sous-indexation constitue l’un des leviers d’économies les plus rapides identifiés par le COR et la Cour des comptes. Le niveau de vie des retraités modestes, qui ont peu de capacité d’épargne, serait alors le plus exposé à un décrochage progressif. La capitalisation suppose pour sa part de financer la transition, car les cotisations des actifs paient simultanément les pensions actuelles et l’épargne future.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
           "penibilite"
         ]
@@ -124,7 +126,7 @@
       "id": "ecart",
       "axis": "ecart_salaires",
       "axisLabel": "Écart de rémunération",
-      "position": "Pas de plafond d'écart 1–20.",
+      "position": "Aucun plafonnement de l’écart de rémunération au sein des entreprises n’est envisagé, notamment pas le ratio de 1 à 20.",
       "tone": "neutre",
       "highlight": true,
       "appliesIf": {
@@ -142,11 +144,13 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Pas de plafond : liberté de rémunération des dirigeants. Signal « attractivité » ; coût en acceptabilité sociale des écarts extrêmes.",
+      "analysis": "La rémunération des dirigeants reste fixée par les conseils d’administration et, pour les sociétés cotées, soumise au vote consultatif des actionnaires. Les partisans de cette liberté invoquent l’attractivité des talents et la concurrence internationale, alors que les critiques, appuyés sur des travaux de l’OCDE et de l’Institut des politiques publiques, soulignent l’acceptabilité sociale des écarts extrêmes. Un plafond légal se heurterait par ailleurs à des risques de contournement par des filiales ou des revenus du capital.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
-          "penibilite"
+          "penibilite",
+          "jeunes",
+          "familles"
         ]
       },
       "orientationTags": [
@@ -157,10 +161,10 @@
       "id": "duree",
       "axis": "duree_travail",
       "axisLabel": "Réduction du temps de travail",
-      "position": "Sortir des 35 h : la durée serait fixée par accord, avec un référentiel annuel (ex. ~1 623 h/an évoqué) — orientation vers plus de flexibilité / potentiellement plus d’heures.",
-      "forYou": "Risque de travailler plus qu’aujourd’hui si votre branche négocie au-delà de 35 h.",
+      "position": "Les Républicains veulent sortir du cadre unique des 35 heures et laisser la durée du travail se fixer par accord collectif. Un référentiel annuel d’environ 1 623 heures est évoqué.",
+      "forYou": "Votre durée de travail pourrait dépasser 35 heures si votre branche ou votre entreprise le négocie.",
       "tone": "defavorable",
-      "exists": false,
+      "exists": true,
       "highlight": true,
       "exposes": [
         "bas_revenus",
@@ -171,7 +175,7 @@
         "label": "Isoloir 2027 — Temps de travail",
         "url": "https://isoloir2027.fr/positions/temps-travail"
       },
-      "analysis": "Travailler plus longtemps / plus d’heures comme levier. Hausse de l’offre de travail et des cotisations, mais fatigue, chômage des seniors et qualité de l’emploi à surveiller.",
+      "analysis": "Ce volume est proche de la durée légale annuelle de 1 607 heures, de sorte que l’effet dépendra des accords conclus branche par branche plutôt que de la règle elle-même. La Dares observe déjà que les salariés à temps complet travaillent en moyenne davantage que 35 heures hebdomadaires, notamment les cadres. Plus d’heures augmentent l’offre de travail et les cotisations, mais soulèvent des questions de santé au travail, de rémunération des heures supplémentaires et de rapport de forces entre salariés et employeurs selon les secteurs.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -186,8 +190,8 @@
       "id": "fiscalite",
       "axis": "fiscalite",
       "axisLabel": "Fiscalité",
-      "position": "Ligne de baisse de la dépense publique et d'incitation à l'épargne retraite privée.",
-      "forYou": "Moins de redistribution via la dépense ; davantage d'incitation à constituer une épargne individuelle.",
+      "position": "La ligne fiscale repose sur la baisse de la dépense publique et sur l’incitation à l’épargne retraite privée.",
+      "forYou": "Vous bénéficieriez de moins de redistribution publique et d’incitations à constituer une épargne individuelle.",
       "tone": "mixte",
       "exposes": [
         "bas_revenus"
@@ -197,7 +201,7 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Baisse de la dépense et fiscalité orientée offre. Peut soutenir l’investissement ; incidence distributive souvent régressive sans compensation.",
+      "analysis": "Une politique centrée sur l’offre vise à soutenir l’investissement et l’emploi en allégeant les prélèvements, au prix d’un moindre financement de la redistribution. Les études de l’Insee et de l’Institut des politiques publiques indiquent que les baisses d’impôts non compensées bénéficient plus aux ménages aisés, tandis que les économies de dépenses touchent davantage les ménages modestes. Le rendement dépend de la capacité à réaliser réellement les économies annoncées.",
       "benefitHints": {
         "helps": [
           "heritiers",
@@ -215,11 +219,11 @@
       "id": "financement",
       "axis": "financement",
       "axisLabel": "Financement",
-      "position": "Leviers : ~40 Md€ d’économies cumulées / 5 ans ; travail plus longtemps (63–65 ans) ; capitalisation pour les nouveaux entrants (25–30 % de pension à terme).",
-      "analysis": "Les économies de dépense sociale réduisent le déficit si elles sont tenues politiquement — historiquement difficile — et peuvent contracter la demande des ménages modestes. Travailler plus longtemps est le levier démographique le plus classique, mais son rendement baisse si le chômage des seniors ou l’invalidité progressent. La capitalisation transfère le risque vers les ménages : favorable aux carrières stables et hauts revenus, défavorable aux bas salaires (capacité d’épargne). Lecture : financement par effort individuel plus que par redistribution.",
-      "forYou": "Le financement passe surtout par travailler plus longtemps et par une part privée de retraite.",
+      "position": "Le financement repose sur environ 40 milliards d’euros d’économies en cinq ans, sur un travail plus long entre 63 et 65 ans et sur une part de capitalisation pour les nouveaux entrants, de 25 à 30 % de la pension à terme.",
+      "analysis": "Le report de l’âge est le levier le plus rentable à court terme selon le COR, mais son rendement diminue si le chômage des seniors, l’invalidité ou l’inaptitude augmentent. Les économies de dépense sociale réduisent le déficit à condition d’être effectivement votées, ce qui a été historiquement difficile, et peuvent peser sur la demande des ménages modestes. La capitalisation transfère le risque de marché vers les ménages et profite surtout aux carrières stables et aux revenus élevés.",
+      "forYou": "Le financement passe surtout par un départ plus tardif et par une part privée de la retraite.",
       "tone": "defavorable",
-      "exists": false,
+      "exists": true,
       "highlight": true,
       "exposes": [
         "bas_revenus",
@@ -245,8 +249,8 @@
       "id": "penibilite",
       "axis": "penibilite",
       "axisLabel": "Pénibilité",
-      "position": "Âge minimal 63 ans, taux plein 65 ans (évolutif) ; carrières longues à 63 ans si complètes.",
-      "forYou": "La pénibilité n'efface pas le cadre 63–65 : partir tôt coûte cher (décote 7 %/an).",
+      "position": "Les Républicains proposent un âge minimal de 63 ans avec un taux plein à 65 ans, évolutif, et un départ à 63 ans pour les carrières longues complètes.",
+      "forYou": "Partir avant 65 ans coûterait cher en décote, même dans un métier pénible.",
       "tone": "defavorable",
       "highlight": true,
       "exposes": [
@@ -259,8 +263,8 @@
         "label": "election.fr — Attal vs Retailleau",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "exists": false,
-      "analysis": "Cadre d’âge élevé (63–65) avec décote. Peu de compensation pour l’usure professionnelle ; cohérent budgétairement, inégal en santé.",
+      "exists": true,
+      "analysis": "Le programme ne prévoit pas de compensation spécifique de l’usure professionnelle au-delà des carrières longues. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers que chez les cadres, de sorte que le recul de l’âge pèse davantage sur les métiers physiques. La décote prévue, de 7 % par année manquante, renchérit fortement un départ avant le taux plein.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -275,8 +279,8 @@
       "id": "services",
       "axis": "services_publics",
       "axisLabel": "Services publics",
-      "position": "Réduction de la dépense sociale ; place croissante à la capitalisation / privé pour la retraite.",
-      "forYou": "Les ménages à faible revenu, peu capables d'épargner, sont les plus exposés si le public se contracte.",
+      "position": "Les Républicains veulent réduire la dépense sociale et accorder une place croissante à la capitalisation privée pour la retraite.",
+      "forYou": "Si vous avez de faibles revenus et peu d’épargne, vous seriez plus exposé à une contraction des services publics.",
       "tone": "defavorable",
       "highlight": true,
       "exposes": [
@@ -286,8 +290,8 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "exists": false,
-      "analysis": "Réduction / recentrage de la dépense publique. Maîtrise budgétaire vs accessibilité des services pour les territoires et bas revenus.",
+      "exists": true,
+      "analysis": "Le recentrage de la dépense publique vise à diminuer le poids des prélèvements obligatoires, qui figurent parmi les plus élevés de l’OCDE. Le programme ne précise pas encore quels services seraient concernés, ce qui limite l’évaluation de leur effet territorial. Les rapports de la Cour des comptes soulignent qu’une baisse de la dépense affecte l’accessibilité des services dans les territoires peu denses et pour les ménages modestes, sauf gains d’efficience démontrés.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -303,8 +307,8 @@
       "id": "sante",
       "axis": "sante",
       "axisLabel": "Santé / Sécu",
-      "position": "Logique d'économies sur la protection sociale ; pas de 100 % Sécu.",
-      "forYou": "Risque : une part plus grande de votre salaire pour des soins de base aujourd'hui mieux couverts.",
+      "position": "Les Républicains prévoient des économies sur la protection sociale et écartent un remboursement intégral par l’Assurance maladie.",
+      "forYou": "La part de vos dépenses de santé à votre charge pourrait augmenter.",
       "tone": "defavorable",
       "exposes": [
         "bas_revenus",
@@ -314,8 +318,8 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "exists": false,
-      "analysis": "Place croissante au privé / complémentaires. Transfère le risque financier vers les ménages ; peut rationner les soins pour les plus modestes.",
+      "exists": true,
+      "analysis": "Les complémentaires santé prennent déjà en charge environ 12 % de la dépense de soins selon la Drees, et un recul de la Sécurité sociale accroîtrait leur rôle ainsi que les primes. Cette évolution déplace le risque financier vers les ménages et peut conduire au renoncement aux soins des plus modestes. Les partisans d’une maîtrise de la dépense mettent en avant la nécessité de contenir le déficit de l’Assurance maladie.",
       "benefitHints": {
         "hurts": [
           "bas_revenus",
@@ -331,8 +335,8 @@
       "id": "mobilite",
       "axis": "mobilite",
       "axisLabel": "Éducation & culture",
-      "position": "Ascension sociale davantage via le travail long et l'épargne qu'via un grand plan culture/école redistributif.",
-      "forYou": "Sans capacité d'épargne, l'ascenseur social se resserre si les filets publics diminuent.",
+      "position": "L’ascension sociale est surtout conçue par le travail prolongé et l’épargne plutôt que par un grand plan éducatif ou culturel redistributif.",
+      "forYou": "Sans capacité d’épargne, l’ascension sociale serait plus difficile si les protections publiques diminuent.",
       "tone": "defavorable",
       "exposes": [
         "bas_revenus",
@@ -343,9 +347,9 @@
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
       "exists": false,
-      "analysis": "Ascension par le travail long et l’épargne. Sous-estime les freins structurels (école ségréguée, réseau) documentés en sociologie.",
+      "analysis": "Les études de l’Insee et de l’OCDE sur la mobilité intergénérationnelle montrent que l’origine sociale reste fortement liée au niveau de diplôme et de revenu en France. Cette approche mise sur la responsabilité individuelle, mais ne traite pas directement les inégalités scolaires et territoriales. Elle repose aussi sur le maintien de filets sociaux pour les ménages sans capacité d’épargne.",
       "benefitHints": {
-        "hurts": [
+        "helps": [
           "bas_revenus",
           "penibilite"
         ]
@@ -358,7 +362,7 @@
       "id": "ecologie",
       "axis": "ecologie",
       "axisLabel": "Climat & écologie",
-      "position": "Adaptation progressive, suppression des ZFE, remise en cause forte du Green Deal ; nucléaire.",
+      "position": "Les Républicains défendent une adaptation progressive, la suppression des zones à faibles émissions, une remise en cause forte du Pacte vert européen et le recours au nucléaire.",
       "tone": "defavorable",
       "exists": false,
       "highlight": true,
@@ -370,7 +374,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Priorité compétitivité / contrainte allégée. Risque de retard climatique et de coûts futurs plus élevés (adaptation, dommages).",
+      "analysis": "Les zones à faibles émissions visent à réduire les particules fines, dont l’exposition est associée à plusieurs dizaines de milliers de décès prématurés par an selon Santé publique France, mais elles pèsent sur les ménages qui ne peuvent pas renouveler leur véhicule. Le nucléaire contribue à une électricité très peu carbonée, alors que la neutralité climatique suppose aussi de réduire les émissions des transports et des bâtiments, ce que le Haut Conseil pour le climat juge insuffisant au rythme actuel. L’allègement des contraintes réduit le coût immédiat mais accroît les coûts d’adaptation futurs.",
       "benefitHints": {
         "helps": [
           "proprietaires",
@@ -389,8 +393,8 @@
       "id": "heritage",
       "axis": "heritage",
       "axisLabel": "Transmission / héritage",
-      "position": "« Choc de transmission » : dons exonérés jusqu’à 150 000 € avant 30 ans / 100 000 € avant 40 ans ; baisse des droits promise.",
-      "forYou": "Très favorable si vous voulez transmettre tôt à enfants/petits-enfants (surtout jeunes héritiers).",
+      "position": "Un « choc de transmission » exonérerait les dons jusqu’à 150 000 euros avant 30 ans et 100 000 euros avant 40 ans, et une baisse des droits de succession est promise.",
+      "forYou": "Cette mesure est surtout favorable si vous souhaitez transmettre tôt à vos enfants ou petits-enfants.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -406,7 +410,7 @@
         "label": "NokxiHub — Héritage / succession 2027",
         "url": "https://www.nokxihub.com/presidentielle-2027/heritage-succession/"
       },
-      "analysis": "Protection de la transmission patrimoniale. Favorise la continuité familiale du capital ; amplifie les inégalités de départ entre enfants.",
+      "analysis": "Les patrimoines sont très concentrés et l’héritage représente une part croissante du patrimoine des ménages selon l’Insee et le Conseil d’analyse économique. Alléger les droits favorise la transmission précoce et le maintien du capital dans les familles, mais accroît l’écart de départ entre ceux qui reçoivent et ceux qui ne reçoivent pas. La mesure réduit les recettes de l’État, dont l’ampleur dépend du seuil et du nombre de ménages concernés.",
       "benefitHints": {
         "helps": [
           "heritiers",
@@ -422,8 +426,8 @@
       "id": "securite",
       "axis": "securite",
       "axisLabel": "Sécurité des citoyens",
-      "position": "Sécurité pensée d’abord comme autorité de l’État : fermeté pénale, immigration–sécurité liées, soutien aux forces — la protection du citoyen via la dissuasion et le contrôle.",
-      "analysis": "Hypothèse : l’insécurité vient surtout d’un déficit d’autorité et de frontières. Cela peut rassurer une partie de l’opinion et traiter certains faits, mais néglige les déterminants sociaux documentés (ségrégation urbaine, échec scolaire). Sans justice rapide et sans politiques de cohésion, la fermeté affiche un signal plus qu’elle ne construit une sécurité vécue durable.",
+      "position": "La sécurité est pensée d’abord comme l’autorité de l’État, avec fermeté pénale, soutien aux forces de l’ordre et lien établi entre immigration et sécurité.",
+      "analysis": "La criminologie, notamment les travaux du CESDIP, indique que la certitude et la rapidité de la sanction dissuadent davantage que la sévérité des peines. L’efficacité dépend donc des moyens de la police et de la justice autant que du niveau des peines. Les facteurs sociaux, comme l’échec scolaire, la ségrégation urbaine ou les violences intrafamiliales, interviennent aussi dans la délinquance, ce que les politiques de prévention visent à traiter.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -434,22 +438,16 @@
         "label": "Les Échos — Retraites : propositions des candidats",
         "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete"
-      ]
+      ],
+      "forYou": "Effet « pour vous » non chiffré : la doctrine lie autorité, peines et immigration–sécurité ; ce n’est pas un surplus de sécurité démontré pour un profil donné."
     },
     {
       "id": "geo",
       "axis": "geopolitique",
       "axisLabel": "Géopolitique & paix",
-      "position": "Souveraineté nationale, réalisme stratégique, moindre intégration climatique européenne.",
+      "position": "Les Républicains défendent la souveraineté nationale et le réalisme stratégique, avec une moindre intégration européenne sur le climat.",
       "tone": "mixte",
       "exists": false,
       "highlight": true,
@@ -463,7 +461,7 @@
         "label": "Présidentielle 2027 — thème écologie",
         "url": "https://sondages-presidentielle2027.fr/themes/ecologie-presidentielle-2027.html"
       },
-      "analysis": "Souveraineté et fermeté stratégique. Peut renforcer la dissuasion nationale ; tension avec l’intégration européenne selon les dossiers.",
+      "analysis": "Une posture de souveraineté peut renforcer la liberté d’action de la France, notamment sur la dissuasion nucléaire et la diplomatie. Elle peut en revanche limiter le poids collectif de l’Union européenne face à d’autres puissances, qui repose sur des positions communes. Le dosage dépend des dossiers, entre défense, commerce, énergie et climat.",
       "benefitHints": {
         "helps": [
           "tous"
@@ -474,8 +472,8 @@
       "id": "immigration",
       "axis": "immigration",
       "axisLabel": "Immigration",
-      "position": "Réduction des flux, asile restreint, priorité nationale sur certaines prestations, expulsion accélérée.",
-      "analysis": "Baisse potentielle de la dépense sociale ; effets économiques et juridiques (UE) incertains.",
+      "position": "Les Républicains veulent réduire les flux migratoires, restreindre l’asile, réserver certaines prestations aux nationaux et accélérer les expulsions.",
+      "analysis": "Les effets budgétaires de l’immigration sont estimés de façon contrastée par l’OCDE et France Stratégie, avec un solde proche de zéro en moyenne et des écarts selon l’âge, le niveau d’emploi et la durée de présence. La priorité nationale, même atténuée, se heurte au principe constitutionnel d’égalité et au droit de l’Union européenne, ce qui conditionne sa faisabilité sans révision. Les expulsions dépendent aussi de la coopération des pays d’origine, comme le montrent les faibles taux d’exécution des obligations de quitter le territoire.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -502,8 +500,8 @@
       "id": "laicite",
       "axis": "laicite",
       "axisLabel": "Laïcité",
-      "position": "Laïcité + autorité, fermeté scolaire.",
-      "analysis": "Peut se conjuguer à un discours identitaire — débat sur la frontière.",
+      "position": "Les Républicains associent la laïcité à l’autorité de l’État, avec une fermeté particulière dans le cadre scolaire.",
+      "analysis": "Le cadre légal actuel combine la loi de 1905, la loi de 2004 sur les signes religieux à l’école et la loi de 2021 confortant le respect des principes de la République. Une extension des règles de neutralité suppose de respecter la liberté de conscience protégée par la Constitution et la Convention européenne des droits de l’homme. Le débat porte sur la frontière entre la neutralité de l’État et la régulation des pratiques privées.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -514,11 +512,6 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "laicite_ferme"
       ]
@@ -527,8 +520,8 @@
       "id": "institutions",
       "axis": "institutions",
       "axisLabel": "Institutions / Ve République",
-      "position": "Autorité de l’État, pas de proportionnelle intégrale.",
-      "analysis": "Présidentialisme renforcé en pratique.",
+      "position": "Les Républicains défendent l’autorité de l’État et s’opposent à une proportionnelle intégrale.",
+      "analysis": "Le scrutin majoritaire à deux tours favorise des majorités de gouvernement stables, mais produit des écarts entre voix et sièges. La proportionnelle accroît la représentativité, mais impose des coalitions et peut ralentir la décision. Le maintien du régime actuel conserve le poids de l’exécutif sous la Ve République.",
       "tone": "neutre",
       "exists": false,
       "highlight": true,
@@ -539,11 +532,6 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "souverainete"
       ]
@@ -552,8 +540,8 @@
       "id": "europe",
       "axis": "europe",
       "axisLabel": "Europe",
-      "position": "Europe des nations, moins de normes, pas de fédéralisme.",
-      "analysis": "Marge nationale vs accès marché unique.",
+      "position": "Les Républicains défendent une Europe des nations avec moins de normes, sans fédéralisme.",
+      "analysis": "Une plus grande marge nationale permet d’adapter certaines règles, mais la majorité des normes du marché unique relève du droit européen, dont la dérogation suppose une négociation ou une renégociation des traités. L’accès au marché unique, qui concentre une large part du commerce extérieur français, suppose de respecter ses règles. La contribution nette de la France au budget européen reste un autre point d’arbitrage.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -578,8 +566,8 @@
       "id": "logement",
       "axis": "logement",
       "axisLabel": "Logement",
-      "position": "Libérer la construction, moins de normes, accession.",
-      "analysis": "Offre possible ; risque social si aides ciblées baissent.",
+      "position": "Les Républicains veulent libérer la construction en allégeant les normes et faciliter l’accession à la propriété.",
+      "analysis": "Une réduction des normes peut abaisser le coût et les délais de construction, mais son effet sur les prix dépend surtout du foncier et de la demande dans les zones tendues. Les études de l’Insee et de la Cour des comptes indiquent que les aides personnelles et le logement social jouent un rôle majeur pour les ménages modestes. Une baisse de ces aides, si elle était prévue, réduirait leur solvabilité même avec une offre plus abondante.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -609,8 +597,8 @@
       "id": "defense",
       "axis": "defense",
       "axisLabel": "Défense",
-      "position": "Effort de défense, souveraineté, OTAN.",
-      "analysis": "Arbitrages budgétaires vs social.",
+      "position": "Les Républicains veulent un effort de défense accru, la préservation de la souveraineté et le maintien dans l’OTAN.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. Financer cet effort suppose des arbitrages avec les autres dépenses ou des recettes nouvelles, d’autant que le programme prévoit par ailleurs de réduire la dépense publique. Il reste aussi à préciser la part des équipements produits nationalement ou en coopération européenne.",
       "tone": "favorable",
       "exists": true,
       "highlight": true,
@@ -634,34 +622,30 @@
       "id": "outre_mer",
       "axis": "outre_mer",
       "axisLabel": "Outre-mer",
-      "position": "Ordre républicain, développement économique.",
-      "analysis": "Sécurité vs investissement social.",
+      "position": "Les Républicains mettent en avant l’ordre républicain et le développement économique des territoires ultramarins.",
+      "analysis": "Les territoires d’outre-mer cumulent un taux de pauvreté élevé, un chômage supérieur à la moyenne et un coût de la vie plus haut selon l’Insee. Le renforcement de la sécurité traite une partie des attentes, mais l’investissement social, éducatif et en équipements est un autre levier important. Les mesures concrètes pour ces territoires sont peu détaillées dans les sources relevées.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
       "exposes": [
-        "tous"
+        "ultramarins"
       ],
       "source": {
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous"
-        ]
-      },
       "orientationTags": [
         "equilibre",
         "recentrage"
-      ]
+      ],
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
     },
     {
       "id": "justice_penale",
       "axis": "justice_penale",
       "axisLabel": "Justice pénale",
-      "position": "Peines effectives, places de prison, exécution des peines.",
-      "analysis": "Dissuasion affirmée ; coût carcéral et récidive sans réinsertion.",
+      "position": "Les Républicains veulent des peines effectivement exécutées, davantage de places de prison et une exécution plus stricte des peines.",
+      "analysis": "La densité carcérale dépasse 120 % en moyenne selon l’administration pénitentiaire, ce qui rend la construction de places au centre du dispositif. Les travaux de criminologie indiquent que l’effet dissuasif repose davantage sur la probabilité d’être sanctionné que sur la durée de la peine, et que les sorties sans accompagnement augmentent le risque de récidive. Le coût des places et le recrutement de personnel pénitentiaire en sont les principales contraintes.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -672,23 +656,45 @@
         "label": "election.fr — positions 2027",
         "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
       },
-      "benefitHints": {
-        "helps": [
-          "tous",
-          "familles",
-          "bas_revenus"
-        ]
-      },
       "orientationTags": [
         "fermete_militaire"
-      ]
+      ],
+      "forYou": "Impact personnalisé non calculé : sans connaître vos liens concrets avec la justice (victime, mis en cause, proche détenu, litige…), un « positif / négatif pour vous » serait arbitraire. L’orientation politique reste comparable ; l’effet matériel, non."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Les Républicains défendent l’égalité républicaine et l’assimilation, avec une méfiance envers les approches communautaires ou intersectionnelles.",
+      "analysis": "L’universalisme garantit l’égalité formelle des citoyens devant la loi, mais la mesure des discriminations est limitée en France par l’interdiction des statistiques ethniques. Les enquêtes du Défenseur des droits, de l’Insee et les études de testing documentent pourtant des écarts à l’embauche, au logement et dans les contrôles d’identité. Les politiques ciblées sont ainsi moins développées dans cette approche, au profit de règles générales.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "election.fr — positions 2027",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      },
+      "orientationTags": [
+        "statu_quo_egalite",
+        "equilibre"
+      ],
+      "benefitHints": {
+        "hurts": [
+          "discrimine_apparence"
+        ]
+      }
     },
     {
       "id": "coherence_budgetaire",
       "axis": "coherence_budgetaire",
       "axisLabel": "Cohérence budgétaire",
-      "position": "Économies, travail plus long, baisse de la dépense.",
-      "analysis": "Cohérence par compression — incidence sociale forte.",
+      "position": "Le programme repose sur des économies, un travail plus long et une baisse de la dépense publique.",
+      "analysis": "L’équilibre dépend de la réalisation d’économies d’ampleur, dont la Cour des comptes rappelle qu’elles sont difficiles à obtenir sans réformes structurelles précises. Les effets récessifs d’une consolidation rapide, mesurés par l’OFCE, peuvent réduire les recettes et ralentir le désendettement. La cohérence dépend donc du calendrier et de la composition des économies.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,
@@ -717,8 +723,8 @@
       "id": "emploi_macro",
       "axis": "emploi_macro",
       "axisLabel": "Emploi (macro)",
-      "position": "Emploi par offre de travail et compétitivité.",
-      "analysis": "Classique côté offre ; demande intérieure peut souffrir.",
+      "position": "Les Républicains veulent soutenir l’emploi par l’offre de travail et la compétitivité des entreprises.",
+      "analysis": "Cette approche vise à relever le taux d’emploi, notamment des seniors, plus faible en France que dans la moyenne de l’OCDE. Elle repose sur l’hypothèse que l’offre de travail crée sa propre demande, ce que l’OFCE nuance en période de faible activité. La baisse de la dépense publique peut aussi réduire la demande intérieure à court terme.",
       "tone": "mixte",
       "exists": true,
       "highlight": true,

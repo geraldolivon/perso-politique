@@ -101,8 +101,9 @@
   display: flex;
   flex-direction: column;
   align-items: flex-end;
-  gap: 0.1rem;
+  gap: 0.18rem;
   flex-shrink: 0;
+  min-width: 4.6rem;
 }
 
 .score {
@@ -118,6 +119,33 @@
   font-weight: 650;
   margin-left: 0.1rem;
   opacity: 0.75;
+}
+
+.barTrack {
+  width: 100%;
+  height: 0.38rem;
+  border-radius: 999px;
+  background: color-mix(in srgb, var(--border) 85%, transparent);
+  overflow: hidden;
+}
+
+.barFill {
+  display: block;
+  height: 100%;
+  border-radius: inherit;
+  min-width: 0.3rem;
+}
+
+.bar_good {
+  background: #2f8f55;
+}
+
+.bar_neutral {
+  background: #c4892a;
+}
+
+.bar_bad {
+  background: #c04a4a;
 }
 
 .rawScore {
@@ -220,6 +248,12 @@
 
   .name {
     font-size: 0.78rem;
+  }
+
+  .scoreBlock {
+    grid-column: 2;
+    align-items: flex-start;
+    min-width: 5rem;
   }
 
   .score {

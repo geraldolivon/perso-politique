@@ -16,6 +16,7 @@ export type DirectionScope =
   | 'laicite'
   | 'outre_mer'
   | 'defense_justice'
+  | 'egalite_discriminations'
 
 export type DirectionId =
   | 'loyers'
@@ -51,6 +52,8 @@ export type DirectionId =
   | 'egalite_territoires'
   | 'autonomie_locale'
   | 'recentrage'
+  | 'anti_discrimination'
+  | 'statu_quo_egalite'
 
 export interface DirectionOption {
   id: DirectionId
@@ -102,6 +105,8 @@ export const DIRECTION_OPPOSITES: Record<string, string[]> = {
   egalite_territoires: ['recentrage'],
   autonomie_locale: ['recentrage'],
   recentrage: ['egalite_territoires', 'autonomie_locale'],
+  anti_discrimination: ['statu_quo_egalite'],
+  statu_quo_egalite: ['anti_discrimination'],
 }
 
 export const DIRECTION_SCOPES: DirectionScopeDef[] = [
@@ -439,6 +444,29 @@ export const DIRECTION_SCOPES: DirectionScopeDef[] = [
         id: 'fermete_militaire',
         label: 'Fermeté militaire / pénale',
         hint: 'Budgets défense, peines dures',
+      },
+    ],
+  },
+  {
+    scope: 'egalite_discriminations',
+    priorityIds: ['egalite_discriminations'],
+    label: 'Orientation',
+    axes: ['discriminations'],
+    options: [
+      {
+        id: 'anti_discrimination',
+        label: 'Lutte active contre les discriminations',
+        hint: 'Droits, sanctions, égalité réelle',
+      },
+      {
+        id: 'equilibre',
+        label: 'Égalité formelle / républicaine',
+        hint: 'Cadre existant, ajustements limités',
+      },
+      {
+        id: 'statu_quo_egalite',
+        label: 'Statu quo / priorité ailleurs',
+        hint: 'Peu de nouvelles mesures ciblées',
       },
     ],
   },

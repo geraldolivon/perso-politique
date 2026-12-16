@@ -1,5 +1,4 @@
 import {
-  Fragment,
   useCallback,
   useEffect,
   useRef,
@@ -11,25 +10,37 @@ import type {
   CareImpact,
   MetricValue,
   PartyImpact,
+  Profile,
   ResolvedStance,
   StanceAxis,
-  VoteRow,
   WorldForKids,
 } from '../types'
 import { formatEuros } from '../lib/format'
-import { listScrutins, votesDisclaimer } from '../lib/votes'
+import { scrutinCount, votesDisclaimer } from '../lib/votes'
 import {
   normalizePriorities,
   sectionPriorityRank,
 } from '../lib/priorities'
 import type { PriorityId } from '../types'
+import {
+  DIRECTION_SCOPES,
+  type DirectionId,
+  type DirectionScope,
+} from '../lib/priorityDirections'
+import {
+  directionDefForAxes,
+  directionDefForSection,
+  orientationMatchForAxes,
+  type DirMatchStatus,
+} from '../lib/rankingViews'
+import {
+  noteTone,
+  orientationImpactNote,
+  sectionImpactLabel,
+  sectionImpactSign,
+  type SectionImpactSign,
+} from '../lib/sectionImpact'
 import styles from './ImpactColumns.module.css'
-
-const VOTE_LABEL: Record<VoteRow['position'], string> = {
-  pour: 'pour',
-  contre: 'contre',
-  abstention: 'abst.',
-}
 
 interface Props {
   impacts: PartyImpact[]
@@ -38,6 +49,9 @@ interface Props {
   /** Profil retraité : afficher la rubrique Retraite en premier. */
   isRetired?: boolean
   priorities?: PriorityId[]
+  profile: Profile
+  onProfileChange: (next: Profile) => void
+  onOpenVotes?: () => void
 }
 
 const SECTION_AXES: Record<string, StanceAxis[]> = {
@@ -63,6 +77,7 @@ const SECTION_AXES: Record<string, StanceAxis[]> = {
   mobilite: ['mobilite'],
   ecologie: ['ecologie'],
   geopolitique: ['geopolitique'],
+  discriminations: ['discriminations'],
 }
 
 const CONFLICT_LABEL: Record<WorldForKids['conflictRisk'], string> = {
@@ -99,22 +114,22 @@ function Metric({
 function StanceCard({ stance }: { stance: ResolvedStance }) {
   return (
     <article
-      className={`${styles.card} ${stance.exists ? styles.cardYes : styles.cardNo}`}
+      className={`${styles.prop} ${stance.exists ? styles.propYes : styles.propNo}`}
     >
-      <div className={styles.cardHead}>
-        <span className={styles.cardVerdict}>
+      <div className={styles.propHead}>
+        <span className={styles.propVerdict}>
           {stance.exists ? 'Existe' : 'N’existe pas'}
         </span>
-        <span className={styles.cardAxis}>{stance.axisLabel}</span>
+        <span className={styles.propAxis}>{stance.axisLabel}</span>
       </div>
-      <p className={styles.cardText}>{stance.position}</p>
+      <p className={styles.propText}>{stance.position}</p>
+      {stance.forYou ? <p className={styles.propForYou}>{stance.forYou}</p> : null}
       {stance.analysis ? (
-        <details className={styles.cardAnalysis}>
-          <summary className={styles.cardAnalysisLabel}>Analyse détaillée</summary>
-          <p className={styles.cardAnalysisBody}>{stance.analysis}</p>
+        <details className={styles.propAnalysis}>
+          <summary>Analyse</summary>
+          <p>{stance.analysis}</p>
         </details>
       ) : null}
-      {stance.forYou ? <p className={styles.cardForYou}>{stance.forYou}</p> : null}
       <a
         href={stance.source.url}
         target="_blank"
@@ -134,7 +149,7 @@ function stancesFor(stances: ResolvedStance[], axes: StanceAxis[]) {
 function StanceCards({ stances }: { stances: ResolvedStance[] }) {
   if (stances.length === 0) return null
   return (
-    <div className={styles.cardStack}>
+    <div className={styles.propStack}>
       {stances.map((s) => (
         <StanceCard
           key={`${s.axis}-${s.axisLabel}-${s.position.slice(0, 24)}`}
@@ -149,34 +164,24 @@ function EmptyCell() {
   return <p className={styles.empty}>—</p>
 }
 
-function VoteBlock({ vote }: { vote: VoteRow }) {
-  return (
-    <div className={styles.voteOnly}>
-      <span
-        className={`${styles.votePos} ${styles[`vote_${vote.position}`]}`}
-      >
-        {VOTE_LABEL[vote.position]}
-      </span>
-    </div>
-  )
-}
-
 function WorldBlock({ world }: { world: WorldForKids }) {
   const betterClimate = world.warming2100C <= 2.1
   return (
-    <div className={`${styles.world} ${betterClimate ? styles.cardYes : styles.cardNo}`}>
-      <p className={styles.careMain}>
+    <div
+      className={`${styles.figure} ${betterClimate ? styles.propYes : styles.propNo}`}
+    >
+      <p className={styles.figureLead}>
         Réchauffement indicatif ≈ <strong>+{world.warming2050C} °C</strong> en
         2050 · <strong>+{world.warming2100C} °C</strong> en 2100
       </p>
       <p className={styles.metricNote}>{CONFLICT_LABEL[world.conflictRisk]}</p>
-      <p className={styles.cardText}>
+      <p className={styles.propText}>
         <strong>Climat :</strong> {world.climateLabel}
       </p>
-      <p className={styles.cardText}>
+      <p className={styles.propText}>
         <strong>Géopolitique :</strong> {world.geopoliticsLabel}
       </p>
-      <p className={styles.cardForYou}>{world.summary}</p>
+      <p className={styles.propForYou}>{world.summary}</p>
       <p className={styles.metricNote}>{world.note}</p>
     </div>
   )
@@ -198,11 +203,11 @@ function CareBlock({ care, isBaseline }: { care: CareImpact; isBaseline?: boolea
 
   return (
     <div
-      className={`${styles.care} ${
-        isBaseline ? '' : better ? styles.cardYes : worse ? styles.cardNo : ''
+      className={`${styles.figure} ${
+        isBaseline ? '' : better ? styles.propYes : worse ? styles.propNo : ''
       }`}
     >
-      <p className={styles.careMain}>
+      <p className={styles.figureLead}>
         Reste à charge ≈ <strong>{formatEuros(care.restACharge)}</strong>/mois
         {care.shareOfIncome !== null ? (
           <>
@@ -235,17 +240,18 @@ function FiscalBlock({ col }: { col: PartyImpact }) {
   if (!col.fiscal) return null
   return (
     <div
-      className={`${styles.care} ${
+      className={`${styles.figure} ${
         col.isBaseline
           ? ''
           : col.fiscal.deltaMonthly > 5
-            ? styles.cardYes
+            ? styles.propYes
             : col.fiscal.deltaMonthly < -5
-              ? styles.cardNo
+              ? styles.propNo
               : ''
       }`}
     >
-      <p className={styles.careMain}>
+      <p className={styles.metricLabel}>{col.fiscal.label}</p>
+      <p className={styles.figureLead}>
         <strong>{col.fiscal.display}</strong>
       </p>
       <p className={styles.metricNote}>{col.fiscal.note}</p>
@@ -276,6 +282,7 @@ function PartyHead({ col }: { col: PartyImpact }) {
 type SectionDef = {
   id: string
   title: string
+  axes: StanceAxis[]
   hasContent: (col: PartyImpact) => boolean
   render: (col: PartyImpact) => ReactNode
 }
@@ -288,6 +295,7 @@ function stanceSection(
   return {
     id,
     title,
+    axes,
     hasContent: (col) => stancesFor(col.stances, axes).length > 0,
     render: (col) => {
       const stances = stancesFor(col.stances, axes)
@@ -295,6 +303,136 @@ function stanceSection(
       return <StanceCards stances={stances} />
     },
   }
+}
+
+function OrientMatchBadge({
+  status,
+  wantedLabel,
+}: {
+  status: DirMatchStatus
+  wantedLabel: string
+}) {
+  const text =
+    status === 'match'
+      ? 'Alignée'
+      : status === 'oppose'
+        ? 'Opposée'
+        : 'Neutre'
+  const detail =
+    status === 'match'
+      ? `Aligné avec « ${wantedLabel} »`
+      : status === 'oppose'
+        ? `Opposé à « ${wantedLabel} »`
+        : `Pas de lien net avec « ${wantedLabel} »`
+  return (
+    <span
+      className={`${styles.chip} ${styles[`chipOrient_${status}`]}`}
+      title={detail}
+    >
+      <span className={styles.chipMark} aria-hidden>
+        {status === 'match' ? '✓' : status === 'oppose' ? '✗' : '·'}
+      </span>
+      {text}
+    </span>
+  )
+}
+
+/** Barre compacte : orientation (+ impact hors Aujourd’hui). */
+function StatusStrip({
+  isBaseline,
+  dirDef,
+  value,
+  match,
+  showImpact,
+  impact,
+  onChange,
+}: {
+  isBaseline: boolean
+  dirDef: ReturnType<typeof directionDefForSection>
+  value: string
+  match: { status: DirMatchStatus; wantedLabel: string } | null
+  showImpact: boolean
+  impact: SectionImpactSign
+  onChange: (scope: DirectionScope, id: DirectionId | '') => void
+}) {
+  // Aujourd’hui : pas d’impact (référence) → toute la place pour l’orientation.
+  const impactVisible = showImpact && !isBaseline
+  if (!dirDef && !impactVisible) {
+    return <div className={styles.statusStrip} aria-hidden />
+  }
+  const scopeDef = dirDef
+    ? DIRECTION_SCOPES.find((d) => d.scope === dirDef.scope)
+    : null
+
+  return (
+    <div
+      className={`${styles.statusStrip} ${isBaseline ? styles.statusStripBaseline : ''}`}
+    >
+      {dirDef && scopeDef ? (
+        <div className={styles.statusItem}>
+          <span className={styles.statusLabel}>Orientation</span>
+          {isBaseline ? (
+            <div className={styles.statusSelectWrap}>
+              <select
+                className={styles.statusSelect}
+                value={value}
+                aria-label={`Orientation — ${dirDef.label}`}
+                onChange={(e) =>
+                  onChange(dirDef.scope, e.target.value as DirectionId | '')
+                }
+              >
+                <option value="">Indifférent</option>
+                {scopeDef.options.map((o) => (
+                  <option key={o.id} value={o.id}>
+                    {o.label}
+                  </option>
+                ))}
+              </select>
+              <span className={styles.statusSelectArrow} aria-hidden />
+            </div>
+          ) : match ? (
+            <OrientMatchBadge
+              status={match.status}
+              wantedLabel={match.wantedLabel}
+            />
+          ) : (
+            <span className={`${styles.chip} ${styles.chipMuted}`}>
+              Indifférent
+            </span>
+          )}
+        </div>
+      ) : null}
+      {impactVisible ? (
+        <div className={styles.statusItem}>
+          <span className={styles.statusLabel}>Impact</span>
+          <span className={`${styles.chip} ${styles[`chipImpact_${impact}`]}`}>
+            <span className={styles.chipMark} aria-hidden>
+              {impact === 'positive' ? '+' : impact === 'negative' ? '−' : '·'}
+            </span>
+            {sectionImpactLabel(impact)}
+          </span>
+        </div>
+      ) : null}
+    </div>
+  )
+}
+
+function OrientImpactNote({
+  orient,
+  impact,
+}: {
+  orient: DirMatchStatus | null
+  impact: SectionImpactSign
+}) {
+  // Commentaire lié à l’orientation : dès qu’un choix est fait pour la rubrique.
+  // (Sans orientation, la pastille Impact suffit — pas de phrase redondante.)
+  if (orient === null) return null
+  const tone = noteTone(orient, impact)
+  return (
+    <p className={`${styles.statusNote} ${styles[`note_${tone}`]}`}>
+      {orientationImpactNote(orient, impact)}
+    </p>
+  )
 }
 
 function buildSections(isRetired: boolean): SectionDef[] {
@@ -305,6 +443,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'salaire',
       title: 'Salaire',
+      axes: SECTION_AXES.salaire,
       hasContent: () => true,
       render: (col) => {
         const stances = stancesFor(col.stances, SECTION_AXES.salaire)
@@ -323,6 +462,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'duree',
       title: 'Temps de travail',
+      axes: SECTION_AXES.duree,
       hasContent: () => true,
       render: (col) => (
         <>
@@ -334,6 +474,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'retraite',
       title: 'Retraite',
+      axes: SECTION_AXES.retraite,
       hasContent: () => true,
       render: (col) => (
         <>
@@ -346,6 +487,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'sante',
       title: 'Santé / Sécu',
+      axes: SECTION_AXES.sante,
       hasContent: (col) =>
         Boolean(col.care) ||
         stancesFor(col.stances, SECTION_AXES.sante).length > 0,
@@ -365,6 +507,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'fiscalite',
       title: 'Fiscalité',
+      axes: SECTION_AXES.fiscalite,
       hasContent: (col) =>
         Boolean(col.fiscal) ||
         stancesFor(col.stances, SECTION_AXES.fiscalite).length > 0,
@@ -416,6 +559,11 @@ function buildSections(isRetired: boolean): SectionDef[] {
     ),
     stanceSection('laicite', 'Laïcité', SECTION_AXES.laicite),
     stanceSection(
+      'discriminations',
+      'Discriminations & égalités',
+      SECTION_AXES.discriminations,
+    ),
+    stanceSection(
       'institutions',
       'Institutions / Ve République',
       SECTION_AXES.institutions,
@@ -445,6 +593,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'ecologie',
       title: 'Écologie & climat',
+      axes: SECTION_AXES.ecologie,
       hasContent: (col) =>
         stancesFor(col.stances, SECTION_AXES.ecologie).length > 0 ||
         Boolean(col.worldForKids),
@@ -457,6 +606,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'monde',
       title: 'Monde des enfants / petits-enfants',
+      axes: [],
       hasContent: (col) =>
         Boolean(col.worldForKids) ||
         stancesFor(col.stances, SECTION_AXES.geopolitique).length > 0,
@@ -474,6 +624,7 @@ function buildSections(isRetired: boolean): SectionDef[] {
     {
       id: 'autres',
       title: 'Autres',
+      axes: [],
       hasContent: (col) => col.stances.some((s) => !usedAxes.has(s.axis)),
       render: (col) => {
         const leftover = col.stances.filter((s) => !usedAxes.has(s.axis))
@@ -484,82 +635,23 @@ function buildSections(isRetired: boolean): SectionDef[] {
   ]
 }
 
-function VotesFrame({
-  impacts,
-  gridStyle,
-}: {
-  impacts: PartyImpact[]
-  gridStyle: CSSProperties
-}) {
-  const scrutins = listScrutins()
-  if (scrutins.length === 0) return null
-
+function VotesTeaser({ onOpenVotes }: { onOpenVotes?: () => void }) {
+  const n = scrutinCount()
+  if (n === 0) return null
   return (
-    <details className={styles.votesFrame}>
-      <summary className={styles.votesFrameSummary}>
-        <span className={styles.votesFrameTitle}>Votes</span>
-        <span className={styles.votesFrameMeta}>
-          {scrutins.length} scrutins passés · ligne de groupe
-        </span>
-      </summary>
-      <div className={styles.votesFrameBody}>
-        <p className={styles.votesFrameNote}>{votesDisclaimer()}</p>
-        {scrutins.map((scrutin) => (
-          <div key={scrutin.id} className={styles.voteBlock}>
-            <header className={styles.voteBlockHead}>
-              <h4 className={styles.voteBlockTitle}>{scrutin.title}</h4>
-              <span className={styles.voteDate}>{scrutin.date.slice(0, 4)}</span>
-              <a
-                href={scrutin.url}
-                target="_blank"
-                rel="noreferrer"
-                className={styles.sourceLink}
-              >
-                source
-              </a>
-              {scrutin.rationale ? (
-                <p className={styles.voteRationale}>{scrutin.rationale}</p>
-              ) : null}
-            </header>
-            <div className={styles.voteStripRow} style={gridStyle}>
-              {impacts.map((col) => {
-                if (col.isBaseline) {
-                  return (
-                    <div
-                      key={`${scrutin.id}-${col.partyId}`}
-                      className={`${styles.voteStripCell} ${styles.baseline}`}
-                    >
-                      <span className={styles.voteBaseline}>—</span>
-                    </div>
-                  )
-                }
-                const vote = col.votes.find((v) => v.scrutinId === scrutin.id)
-                return (
-                  <div
-                    key={`${scrutin.id}-${col.partyId}`}
-                    className={styles.voteStripCell}
-                    style={{ '--party': col.color } as CSSProperties}
-                  >
-                    {vote ? (
-                      <div className={styles.votePartyCell}>
-                        <VoteBlock vote={vote} />
-                        {vote.helpsYou === true ? (
-                          <span className={styles.voteAlignYes}>aligné</span>
-                        ) : vote.helpsYou === false ? (
-                          <span className={styles.voteAlignNo}>opposé</span>
-                        ) : null}
-                      </div>
-                    ) : (
-                      <EmptyCell />
-                    )}
-                  </div>
-                )
-              })}
-            </div>
-          </div>
-        ))}
+    <div className={styles.votesTeaser}>
+      <div>
+        <p className={styles.votesFrameTitle}>Votes à l’Assemblée</p>
+        <p className={styles.votesFrameNote}>
+          {n} scrutins organisés par pôles · {votesDisclaimer().slice(0, 120)}…
+        </p>
       </div>
-    </details>
+      {onOpenVotes ? (
+        <button type="button" className={styles.votesCta} onClick={onOpenVotes}>
+          Voir tous les votes
+        </button>
+      ) : null}
+    </div>
   )
 }
 
@@ -590,6 +682,9 @@ export function ImpactColumns({
   onToggleShowAll,
   isRetired = false,
   priorities = [],
+  profile,
+  onProfileChange,
+  onOpenVotes,
 }: Props) {
   const sections = orderSections(
     buildSections(isRetired).filter((section) =>
@@ -605,15 +700,30 @@ export function ImpactColumns({
 
   const syncStickyScroll = useCallback((e: UIEvent<HTMLDivElement>) => {
     const row = stickyRowRef.current
-    if (row) {
-      row.style.transform = `translateX(${-e.currentTarget.scrollLeft}px)`
-    }
+    if (!row) return
+    const sl = e.currentTarget.scrollLeft
+    row.style.transform = `translateX(${-sl}px)`
+    // Annule le translate sur « Aujourd’hui » pour la garder visible.
+    const pin = row.querySelector<HTMLElement>('[data-pin-col]')
+    if (pin) pin.style.transform = `translateX(${sl}px)`
   }, [])
 
   useEffect(() => {
-    if (stickyRowRef.current) stickyRowRef.current.style.transform = ''
+    const row = stickyRowRef.current
+    if (row) {
+      row.style.transform = ''
+      const pin = row.querySelector<HTMLElement>('[data-pin-col]')
+      if (pin) pin.style.transform = ''
+    }
     if (scrollerRef.current) scrollerRef.current.scrollLeft = 0
   }, [impacts.length, showAllParties])
+
+  function setDirection(scope: DirectionScope, id: DirectionId | '') {
+    const next = { ...(profile.directions ?? {}) }
+    if (!id) delete next[scope]
+    else next[scope] = id
+    onProfileChange({ ...profile, directions: next })
+  }
 
   return (
     <section className={styles.wrap}>
@@ -622,8 +732,9 @@ export function ImpactColumns({
           <p className={styles.kicker}>Comparaison</p>
           <h2>Ce que chaque parti prévoit pour vous</h2>
           <p className={styles.sub}>
-            Rubriques ordonnées selon vos priorités. Vert / rouge = présence
-            d’une proposition ou non.
+            Titre de rubrique dans <strong>Aujourd’hui</strong> (colonne fixe).
+            Pastilles = orientation vs impact. Vert / rouge sur les propositions
+            = présence ou absence.
           </p>
         </div>
         <button
@@ -656,9 +767,10 @@ export function ImpactColumns({
           {impacts.map((col) => (
             <div
               key={`head-${col.partyId}`}
-              className={`${styles.cellHead} ${col.isBaseline ? styles.baseline : ''} ${col.comingSoon ? styles.soon : ''}`}
+              className={`${styles.cellHead} ${col.isBaseline ? styles.baseline : ''} ${col.isBaseline ? styles.pinCol : ''} ${col.comingSoon ? styles.soon : ''}`}
               role="columnheader"
               style={{ '--party': col.color } as CSSProperties}
+              {...(col.isBaseline ? { 'data-pin-col': '' } : {})}
             >
               <PartyHead col={col} />
             </div>
@@ -680,27 +792,143 @@ export function ImpactColumns({
           {sections.map((section, sectionIndex) => {
             const isLast = sectionIndex === sections.length - 1
             const isFirst = sectionIndex === 0
+            const dirDef =
+              directionDefForSection(section.id) ??
+              directionDefForAxes(section.axes)
+            const showImpactRow =
+              section.axes.length > 0 ||
+              ['salaire', 'duree', 'retraite', 'sante', 'fiscalite'].includes(
+                section.id,
+              )
+
+            const colMeta = impacts.map((col) => {
+              const match =
+                !col.isBaseline && section.axes.length > 0
+                  ? orientationMatchForAxes(
+                      col.stances,
+                      section.axes,
+                      profile.directions,
+                    )
+                  : null
+              const impact = sectionImpactSign(col, section.id, section.axes, {
+                isRetired,
+                residence: profile.residence,
+              })
+              return { col, match, impact }
+            })
+
+            const slotClass = (col: PartyImpact) =>
+              `${styles.slot} ${col.isBaseline ? styles.baseline : ''} ${col.isBaseline ? styles.pinCol : ''} ${col.comingSoon ? styles.soon : ''}`
+
             return (
-              <Fragment key={section.id}>
-                {impacts.map((col) => (
-                  <div
-                    key={`${section.id}-${col.partyId}`}
-                    className={`${styles.cell} ${isFirst ? styles.cellFirst : ''} ${isLast ? styles.cellLast : ''} ${col.isBaseline ? styles.baseline : ''} ${col.comingSoon ? styles.soon : ''}`}
-                    role="cell"
-                    style={{ '--party': col.color } as CSSProperties}
-                  >
-                    <h4 className={styles.sectionTitle}>{section.title}</h4>
-                    <div className={styles.sectionBody}>
-                      {section.render(col)}
+              <div
+                key={section.id}
+                className={`${styles.sectionBand} ${isFirst ? styles.sectionBandFirst : ''} ${isLast ? styles.sectionBandLast : ''}`}
+                role="rowgroup"
+                aria-label={section.title}
+              >
+                <div
+                  className={`${styles.sectionRow} ${styles.sectionRowTitle}`}
+                  style={gridStyle}
+                >
+                  {colMeta.map(({ col }) => (
+                    <div
+                      key={`${section.id}-${col.partyId}-title`}
+                      className={slotClass(col)}
+                      style={{ '--party': col.color } as CSSProperties}
+                    >
+                      {col.isBaseline ? (
+                        <h4 className={styles.sectionTitle}>{section.title}</h4>
+                      ) : (
+                        <p className={styles.sectionTitleEcho} aria-hidden>
+                          {section.title}
+                        </p>
+                      )}
                     </div>
-                  </div>
-                ))}
-              </Fragment>
+                  ))}
+                </div>
+
+                <div
+                  className={`${styles.sectionRow} ${styles.sectionRowStatus}`}
+                  style={gridStyle}
+                >
+                  {colMeta.map(({ col, match, impact }) => (
+                    <div
+                      key={`${section.id}-${col.partyId}-status`}
+                      className={slotClass(col)}
+                      style={{ '--party': col.color } as CSSProperties}
+                    >
+                      <StatusStrip
+                        isBaseline={Boolean(col.isBaseline)}
+                        dirDef={dirDef}
+                        value={
+                          dirDef
+                            ? ((profile.directions ?? {})[dirDef.scope] ?? '')
+                            : ''
+                        }
+                        match={match}
+                        showImpact={showImpactRow}
+                        impact={impact}
+                        onChange={setDirection}
+                      />
+                    </div>
+                  ))}
+                </div>
+
+                <div
+                  className={`${styles.sectionRow} ${styles.sectionRowNote}`}
+                  style={gridStyle}
+                >
+                  {colMeta.map(({ col, match, impact }) => {
+                    const dirChosen = Boolean(
+                      dirDef && (profile.directions ?? {})[dirDef.scope],
+                    )
+                    // Dès qu’une orientation est choisie pour la rubrique, afficher
+                    // le commentaire sur chaque parti (match / oppose / lien flou).
+                    const orient = col.isBaseline
+                      ? null
+                      : dirChosen
+                        ? (match?.status ?? 'none')
+                        : null
+                    return (
+                      <div
+                        key={`${section.id}-${col.partyId}-note`}
+                        className={slotClass(col)}
+                        style={{ '--party': col.color } as CSSProperties}
+                      >
+                        {!col.isBaseline && showImpactRow ? (
+                          <OrientImpactNote orient={orient} impact={impact} />
+                        ) : null}
+                      </div>
+                    )
+                  })}
+                </div>
+
+                <div
+                  className={`${styles.sectionRow} ${styles.sectionRowBody}`}
+                  style={gridStyle}
+                  role="row"
+                >
+                  {colMeta.map(({ col }) => (
+                    <div
+                      key={`${section.id}-${col.partyId}-body`}
+                      className={slotClass(col)}
+                      role="cell"
+                      aria-label={`${section.title} — ${col.partyName}`}
+                      style={{ '--party': col.color } as CSSProperties}
+                    >
+                      <div className={styles.sectionBody}>
+                        {section.render(col)}
+                      </div>
+                    </div>
+                  ))}
+                </div>
+              </div>
             )
           })}
         </div>
 
-        <VotesFrame impacts={impacts} gridStyle={gridStyle} />
+        <VotesTeaser onOpenVotes={onOpenVotes} />
       </div>
     </section>
   )
