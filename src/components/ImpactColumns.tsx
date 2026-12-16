@@ -703,9 +703,14 @@ export function ImpactColumns({
     if (!row) return
     const sl = e.currentTarget.scrollLeft
     row.style.transform = `translateX(${-sl}px)`
-    // Annule le translate sur « Aujourd’hui » pour la garder visible.
     const pin = row.querySelector<HTMLElement>('[data-pin-col]')
-    if (pin) pin.style.transform = `translateX(${sl}px)`
+    if (!pin) return
+    // Desktop : annule le translate pour garder « Aujourd’hui » visible.
+    // Mobile : la colonne défile avec les autres (pas de pin).
+    const pinMobile =
+      typeof window !== 'undefined' &&
+      window.matchMedia('(max-width: 960px)').matches
+    pin.style.transform = pinMobile ? '' : `translateX(${sl}px)`
   }, [])
 
   useEffect(() => {
@@ -732,9 +737,9 @@ export function ImpactColumns({
           <p className={styles.kicker}>Comparaison</p>
           <h2>Ce que chaque parti prévoit pour vous</h2>
           <p className={styles.sub}>
-            Titre de rubrique dans <strong>Aujourd’hui</strong> (colonne fixe).
-            Pastilles = orientation vs impact. Vert / rouge sur les propositions
-            = présence ou absence.
+            Titre de rubrique dans <strong>Aujourd’hui</strong>. Pastilles =
+            orientation vs impact. Vert / rouge sur les propositions = présence
+            ou absence.
           </p>
         </div>
         <button

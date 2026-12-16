@@ -893,14 +893,37 @@
 }
 
 @media (max-width: 960px) {
+  /* Aujourd’hui plus étroite ; partis assez larges pour voir la suivante */
   .partyStickyRow,
   .sectionRow,
   .voteStripRow {
-    grid-template-columns: repeat(var(--cols), minmax(250px, 82vw));
+    grid-template-columns: minmax(148px, 44vw)
+      repeat(calc(var(--cols) - 1), minmax(200px, 68vw));
+    width: max-content;
+    min-width: 0;
+  }
+
+  .grid,
+  .sectionBand {
+    min-width: 0;
+    width: max-content;
+  }
+
+  /* Sur mobile : Aujourd’hui défile avec le reste (plus de colonne figée) */
+  .slot.pinCol,
+  .voteStripCell.pinCol {
+    position: static;
+    left: auto;
+    z-index: auto;
+    box-shadow: none;
+  }
+
+  .cellHead.pinCol {
+    box-shadow: 0 4px 10px -6px rgba(28, 36, 44, 0.22);
   }
 
   .sectionTitle {
-    font-size: 1.15rem;
+    font-size: 1.05rem;
   }
 
   .header {
@@ -918,16 +941,21 @@
   .partyStickyRow,
   .sectionRow,
   .voteStripRow {
-    grid-template-columns: repeat(var(--cols), minmax(230px, 88vw));
+    grid-template-columns: minmax(132px, 40vw)
+      repeat(calc(var(--cols) - 1), minmax(188px, 72vw));
   }
 
   .slot,
   .cellHead {
-    padding-left: 0.6rem;
-    padding-right: 0.6rem;
+    padding-left: 0.55rem;
+    padding-right: 0.55rem;
   }
 
   .statusStrip:not(.statusStripBaseline) {
     grid-template-columns: 1fr;
+  }
+
+  .statusStripBaseline .statusSelect {
+    font-size: 0.72rem;
   }
 }

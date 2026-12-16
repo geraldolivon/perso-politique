@@ -44,12 +44,12 @@ function breakdownTitle(
 function BreakdownLine({ b }: { b: ScoreBreakdown }) {
   return (
     <p className={styles.breakdown} aria-label="Décomposition des points bruts">
-      <span>métr. {fmtPart(b.metrics)}</span>
-      <span>fisc. {fmtPart(b.fiscal)}</span>
-      <span>p.vous {fmtPart(b.stances)}</span>
+      <span>métriques {fmtPart(b.metrics)}</span>
+      <span>fiscal {fmtPart(b.fiscal)}</span>
+      <span>pour vous {fmtPart(b.stances)}</span>
       <span>votes {fmtPart(b.votes)}</span>
-      <span>2e tour {fmtPart(b.viabilite ?? 0)}</span>
-      <span>exéc. {fmtPart(b.faisabilite)}</span>
+      <span>2ᵉ tour {fmtPart(b.viabilite ?? 0)}</span>
+      <span>faisabilité {fmtPart(b.faisabilite)}</span>
     </p>
   )
 }
@@ -94,11 +94,23 @@ function RankCard({
           >
             <span
               className={`${styles.barFill} ${styles[`bar_${band}`]}`}
-              style={{ width: `${Math.max(6, rel)}%` }}
+              style={{ width: `${Math.max(4, Math.min(100, rel))}%` }}
             />
           </div>
           <span className={styles.rawScore}>{raw} pts</span>
         </div>
+      </div>
+
+      {/* Jauge pleine largeur (mobile / tablette) — évite le débordement dans le bloc score */}
+      <div
+        className={`${styles.barTrack} ${styles.barFull}`}
+        aria-hidden
+        title={`Indice relatif ${rel}/100 dans le peloton`}
+      >
+        <span
+          className={`${styles.barFill} ${styles[`bar_${band}`]}`}
+          style={{ width: `${Math.max(4, Math.min(100, rel))}%` }}
+        />
       </div>
 
       {formatRound2(party) ? (
