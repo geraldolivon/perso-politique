@@ -1,0 +1,753 @@
+{
+  "partyId": "nouvelle_energie",
+  "updatedAt": "2026-12-16",
+  "measures": [
+    {
+      "id": "age-63",
+      "themes": [
+        "retraite"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif",
+          "sans_activite",
+          "etudiant"
+        ]
+      },
+      "effect": {
+        "type": "set_retirement_age",
+        "ageYears": 63,
+        "note": "Âge minimal 63 ans avec décote de 7 % par année manquante ; taux plein automatique à 65 ans."
+      },
+      "headline": "Départ dès 63 ans (décote 7 %/an)",
+      "source": {
+        "label": "election.fr — Attal vs Retailleau",
+        "url": "https://election.fr/presidentielle-2027/positions/comparer/gabriel-attal-et-bruno-retailleau/"
+      }
+    },
+    {
+      "id": "secu-economies",
+      "themes": [
+        "sante",
+        "financement"
+      ],
+      "effect": {
+        "type": "set_care_coverage",
+        "coverageShare": 0.62
+      },
+      "headline": "Économies sur la dépense sociale",
+      "detail": "Objectif ~40 Md€ d'économies / 5 ans : pression probable sur prestations et reste à charge.",
+      "source": {
+        "label": "Les Échos — Retraites : propositions des candidats",
+        "url": "https://www.lesechos.fr/elections/programmes-dechiffres/retraites-ce-que-proposent-les-candidats-a-la-presidentielle-2263390"
+      }
+    },
+    {
+      "id": "heures-nego",
+      "themes": [
+        "duree"
+      ],
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ]
+      },
+      "effect": {
+        "type": "weekly_hours_by_negotiation",
+        "note": "Sortie du cadre unique des 35 h : durée laissée à la négociation collective (souvent plus d’heures possibles)."
+      },
+      "headline": "Sortie des 35 h — négociation",
+      "source": {
+        "label": "Isoloir 2027 — Temps de travail",
+        "url": "https://isoloir2027.fr/positions/temps-travail"
+      }
+    }
+  ],
+  "stances": [
+    {
+      "id": "index-sal",
+      "axis": "indexation_salaires",
+      "axisLabel": "Indexation des salaires",
+      "position": "Nouvelle Énergie refusent toute indexation automatique des salaires sur les prix et privilégient la négociation, avec la priorité donnée à l’équilibre des comptes publics.",
+      "forYou": "Votre salaire ne suivrait les prix que si votre employeur ou votre branche le négocie.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "Sans mécanisme d’indexation, la protection contre l’inflation repose sur les négociations de branche et d’entreprise, ainsi que sur la revalorisation légale du Smic, seul salaire indexé. Les travaux de l’Insee montrent que les salaires moyens rattrapent l’inflation avec retard, ce qui pénalise surtout les salariés proches du Smic ou peu couverts par la négociation. L’avantage invoqué est la maîtrise du coût du travail et le risque limité de boucle prix-salaires.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "jeunes",
+          "familles"
+        ]
+      },
+      "orientationTags": [
+        "baisser",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "index-pen",
+      "axis": "indexation_pensions",
+      "axisLabel": "Indexation des pensions",
+      "position": "Maintien d’une logique d’équilibre des régimes, avec une place accrue donnée à la capitalisation à côté de la répartition.",
+      "forYou": "Votre niveau de vie à la retraite dépendrait davantage de votre épargne et moins d’une indexation publique garantie.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "retraites",
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "La capitalisation peut compléter les pensions si les marchés et les frais sont maîtrisés ; elle transfère le risque financier vers l’assuré (COR, rapports OCDE). Les bas salaires et carrières hachées en profitent moins sans abondement public.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "allonger"
+      ]
+    },
+    {
+      "id": "ecart",
+      "axis": "ecart_salaires",
+      "axisLabel": "Écart de rémunération",
+      "position": "Aucun plafonnement de l’écart de rémunération au sein des entreprises n’est envisagé, notamment pas le ratio de 1 à 20.",
+      "tone": "neutre",
+      "highlight": true,
+      "appliesIf": {
+        "activities": [
+          "actif"
+        ],
+        "genders": [
+          "femme",
+          "autre",
+          "nsp"
+        ]
+      },
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": false,
+      "analysis": "La rémunération des dirigeants reste fixée par les conseils d’administration et, pour les sociétés cotées, soumise au vote consultatif des actionnaires. Les partisans de cette liberté invoquent l’attractivité des talents et la concurrence internationale, alors que les critiques, appuyés sur des travaux de l’OCDE et de l’Institut des politiques publiques, soulignent l’acceptabilité sociale des écarts extrêmes. Un plafond légal se heurterait par ailleurs à des risques de contournement par des filiales ou des revenus du capital.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite",
+          "jeunes",
+          "familles"
+        ]
+      },
+      "orientationTags": [
+        "equilibre"
+      ]
+    },
+    {
+      "id": "duree",
+      "axis": "duree_travail",
+      "axisLabel": "Réduction du temps de travail",
+      "position": "Assouplir le temps de travail par la négociation et valoriser les heures supplémentaires, dans une logique de liberté d’organisation.",
+      "forYou": "Votre durée de travail pourrait dépasser 35 heures si votre branche ou votre entreprise le négocie.",
+      "tone": "defavorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "penibilite",
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "Libérer les heures peut augmenter le revenu des salariés qui en font, avec des effets d’aubaine documentés sur les dispositifs passés (DARES). L’impact emploi global reste limité si la demande stagne.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    },
+    {
+      "id": "fiscalite",
+      "axis": "fiscalite",
+      "axisLabel": "Fiscalité",
+      "position": "Nouvelle Énergie promet une baisse massive de la dépense publique et des cotisations pour relever le salaire net, plutôt qu’une hausse d’impôts ciblée.",
+      "forYou": "Votre net peut monter si les cotisations baissent vraiment — au prix d’arbitrages sur les services publics.",
+      "tone": "mixte",
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": false,
+      "analysis": "Baisser les cotisations augmente le net immédiat si l’employeur ne réduit pas le brut ; le financement affiché repose sur des coupes de dépense très élevées (centaines de milliards annoncés), dont la crédibilité dépend du calendrier parlementaire et des réactions des marchés (Cour des comptes, OFCE). Sans réalisation des économies, le déficit se creuse.",
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "financement",
+      "axis": "financement",
+      "axisLabel": "Financement",
+      "position": "Le financement est présenté via des économies budgétaires documentées et une réduction du poids de l’État, pas via de nouveaux impôts de production.",
+      "analysis": "Un programme d’économies de cette ampleur bute sur la rigidité des dépenses sociales et des collectivités. Les bilans d’austérité passés montrent des effets sur l’investissement public et les filets sociaux avant les « gaspillages » symboliques (Cour des comptes).",
+      "forYou": "Le financement passe surtout par un départ plus tardif et par une part privée de la retraite.",
+      "tone": "defavorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "bas_revenus",
+        "penibilite",
+        "jeunes"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "austerite",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "penibilite",
+      "axis": "penibilite",
+      "axisLabel": "Pénibilité",
+      "position": "Nouvelle Énergie proposent un âge minimal de 63 ans avec un taux plein à 65 ans, évolutif, et un départ à 63 ans pour les carrières longues complètes.",
+      "forYou": "Partir avant 65 ans coûterait cher en décote, même dans un métier pénible.",
+      "tone": "defavorable",
+      "highlight": true,
+      "exposes": [
+        "penibilite"
+      ],
+      "appliesIf": {
+        "penibiliteAtLeast": "moderee"
+      },
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": true,
+      "analysis": "Le programme ne prévoit pas de compensation spécifique de l’usure professionnelle au-delà des carrières longues. Les enquêtes de la Drees et de l’Insee montrent que l’espérance de vie en bonne santé est plus faible chez les ouvriers que chez les cadres, de sorte que le recul de l’âge pèse davantage sur les métiers physiques. La décote prévue, de 7 % par année manquante, renchérit fortement un départ avant le taux plein.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "allonger"
+      ]
+    },
+    {
+      "id": "services",
+      "axis": "services_publics",
+      "axisLabel": "Services publics",
+      "position": "État protecteur sur le régalien, mais allégé ailleurs : moins de bureaucratie, plus de décision locale et de responsabilité individuelle.",
+      "forYou": "Si vous avez de faibles revenus et peu d’épargne, vous seriez plus exposé à une contraction des services publics.",
+      "tone": "defavorable",
+      "highlight": true,
+      "exposes": [
+        "bas_revenus"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": true,
+      "analysis": "La « débureaucratisation » réduit les délais si elle touche les procédures réelles ; coupée aux moyens humains, elle dégrade l’accès aux droits (rapports Défenseur des droits, Cour des comptes sur les services déconcentrés).",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "selection",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "sante",
+      "axis": "sante",
+      "axisLabel": "Santé / Sécu",
+      "position": "Nouvelle Énergie prévoient des économies sur la protection sociale et écartent un remboursement intégral par l’Assurance maladie.",
+      "forYou": "La part de vos dépenses de santé à votre charge pourrait augmenter.",
+      "tone": "defavorable",
+      "exposes": [
+        "bas_revenus",
+        "retraites"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": true,
+      "analysis": "Les complémentaires santé prennent déjà en charge environ 12 % de la dépense de soins selon la Drees, et un recul de la Sécurité sociale accroîtrait leur rôle ainsi que les primes. Cette évolution déplace le risque financier vers les ménages et peut conduire au renoncement aux soins des plus modestes. Les partisans d’une maîtrise de la dépense mettent en avant la nécessité de contenir le déficit de l’Assurance maladie.",
+      "benefitHints": {
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "plus_prive",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "mobilite",
+      "axis": "mobilite",
+      "axisLabel": "Éducation & culture",
+      "position": "École d’excellence, fin de la carte scolaire, place accrue aux enseignants contractuels et à l’évaluation.",
+      "forYou": "Sans capacité d’épargne, l’ascension sociale serait plus difficile si les protections publiques diminuent.",
+      "tone": "defavorable",
+      "exposes": [
+        "bas_revenus",
+        "jeunes"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "exists": false,
+      "analysis": "Supprimer la carte scolaire peut accroître la ségrégation scolaire (travaux DEPP / sociologie de l’éducation) tout en élargissant le choix pour les familles informées. Les contractuels flexiblisent le recrutement au prix de la stabilité pédagogique.",
+      "benefitHints": {
+        "helps": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "selection"
+      ]
+    },
+    {
+      "id": "ecologie",
+      "axis": "ecologie",
+      "axisLabel": "Climat & écologie",
+      "position": "Priorité à l’adaptation et à la simplification des normes plutôt qu’à une écologie jugée punitive ; innovation et responsabilité locale.",
+      "tone": "defavorable",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "familles",
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "Réduire les normes accélère certains projets mais peut retarder la baisse des émissions (Haut conseil pour le climat). L’adaptation seule ne remplace pas l’atténuation si la trajectoire carbone reste élevée.",
+      "benefitHints": {
+        "helps": [
+          "proprietaires",
+          "bas_revenus"
+        ],
+        "hurts": [
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "assouplir",
+        "pragmatisme"
+      ]
+    },
+    {
+      "id": "heritage",
+      "axis": "heritage",
+      "axisLabel": "Transmission / héritage",
+      "position": "Un « choc de transmission » exonérerait les dons jusqu’à 150 000 euros avant 30 ans et 100 000 euros avant 40 ans, et une baisse des droits de succession est promise.",
+      "forYou": "Cette mesure est surtout favorable si vous souhaitez transmettre tôt à vos enfants ou petits-enfants.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "heritiers",
+        "familles",
+        "proprietaires"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "Les patrimoines sont très concentrés et l’héritage représente une part croissante du patrimoine des ménages selon l’Insee et le Conseil d’analyse économique. Alléger les droits favorise la transmission précoce et le maintien du capital dans les familles, mais accroît l’écart de départ entre ceux qui reçoivent et ceux qui ne reçoivent pas. La mesure réduit les recettes de l’État, dont l’ampleur dépend du seuil et du nombre de ménages concernés.",
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "familles",
+          "jeunes"
+        ]
+      },
+      "orientationTags": [
+        "baisser"
+      ]
+    },
+    {
+      "id": "securite",
+      "axis": "securite",
+      "axisLabel": "Sécurité des citoyens",
+      "position": "La sécurité est pensée d’abord comme l’autorité de l’État, avec fermeté pénale, soutien aux forces de l’ordre et lien établi entre immigration et sécurité.",
+      "analysis": "La criminologie, notamment les travaux du CESDIP, indique que la certitude et la rapidité de la sanction dissuadent davantage que la sévérité des peines. L’efficacité dépend donc des moyens de la police et de la justice autant que du niveau des peines. Les facteurs sociaux, comme l’échec scolaire, la ségrégation urbaine ou les violences intrafamiliales, interviennent aussi dans la délinquance, ce que les politiques de prévention visent à traiter.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "fermete"
+      ],
+      "forYou": "Effet « pour vous » non chiffré : la doctrine lie autorité, peines et immigration–sécurité ; ce n’est pas un surplus de sécurité démontré pour un profil donné."
+    },
+    {
+      "id": "geo",
+      "axis": "geopolitique",
+      "axisLabel": "Géopolitique & paix",
+      "position": "Nouvelle Énergie défendent la souveraineté nationale et le réalisme stratégique, avec une moindre intégration européenne sur le climat.",
+      "tone": "mixte",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "familles"
+      ],
+      "appliesIf": {
+        "hasDescendants": true
+      },
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "analysis": "Une posture de souveraineté peut renforcer la liberté d’action de la France, notamment sur la dissuasion nucléaire et la diplomatie. Elle peut en revanche limiter le poids collectif de l’Union européenne face à d’autres puissances, qui repose sur des positions communes. Le dosage dépend des dossiers, entre défense, commerce, énergie et climat.",
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      }
+    },
+    {
+      "id": "immigration",
+      "axis": "immigration",
+      "axisLabel": "Immigration",
+      "position": "Contrôle renforcé des flux, avec l’idée d’un référendum sur l’immigration et une capacité revendiquée de dérogation à certains cadres européens des droits.",
+      "analysis": "Un référendum peut clarifier un mandat politique, mais les conventions internationales et le droit de l’UE encadrent encore largement l’asile et les reconduites. Une « dérogation » à la CEDH serait un choc juridique et diplomatique aux effets incertains.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "controle"
+      ]
+    },
+    {
+      "id": "laicite",
+      "axis": "laicite",
+      "axisLabel": "Laïcité",
+      "position": "Nouvelle Énergie associent la laïcité à l’autorité de l’État, avec une fermeté particulière dans le cadre scolaire.",
+      "analysis": "Le cadre légal actuel combine la loi de 1905, la loi de 2004 sur les signes religieux à l’école et la loi de 2021 confortant le respect des principes de la République. Une extension des règles de neutralité suppose de respecter la liberté de conscience protégée par la Constitution et la Convention européenne des droits de l’homme. Le débat porte sur la frontière entre la neutralité de l’État et la régulation des pratiques privées.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "laicite_ferme"
+      ]
+    },
+    {
+      "id": "institutions",
+      "axis": "institutions",
+      "axisLabel": "Institutions / Ve République",
+      "position": "Réforme institutionnelle revendiquée, dont l’idée d’un retour au septennat et d’un État recentré sur le régalien et le bloc communal.",
+      "analysis": "Allonger le mandat présidentiel change le rythme démocratique sans résoudre seul l’efficacité administrative. Une refonte territoriale (provinces) suppose une révision constitutionnelle et des résistances locales fortes.",
+      "tone": "neutre",
+      "exists": false,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "souverainete"
+      ]
+    },
+    {
+      "id": "europe",
+      "axis": "europe",
+      "axisLabel": "Europe",
+      "position": "Nouvelle Énergie défendent une Europe des nations avec moins de normes, sans fédéralisme.",
+      "analysis": "Une plus grande marge nationale permet d’adapter certaines règles, mais la majorité des normes du marché unique relève du droit européen, dont la dérogation suppose une négociation ou une renégociation des traités. L’accès au marché unique, qui concentre une large part du commerce extérieur français, suppose de respecter ses règles. La contribution nette de la France au budget européen reste un autre point d’arbitrage.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "souverainete",
+        "equilibre"
+      ]
+    },
+    {
+      "id": "logement",
+      "axis": "logement",
+      "axisLabel": "Logement",
+      "position": "Libérer la construction en simplifiant les normes et en renforçant le rôle des maires sur l’urbanisme local.",
+      "analysis": "La production de logements bute surtout sur le foncier, les recours et la capacité du BTP (SDES). La simplification aide si elle s’accompagne d’un pipeline de projets ; sinon l’affichage reste sans offre nette.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "proprietaires",
+          "heritiers"
+        ],
+        "hurts": [
+          "bas_revenus"
+        ]
+      },
+      "orientationTags": [
+        "construction",
+        "accession",
+        "assouplir"
+      ]
+    },
+    {
+      "id": "defense",
+      "axis": "defense",
+      "axisLabel": "Défense",
+      "position": "Nouvelle Énergie veulent un effort de défense accru, la préservation de la souveraineté et le maintien dans l’OTAN.",
+      "analysis": "La loi de programmation militaire 2024-2030 prévoit 413 milliards d’euros, et l’objectif de dépense de l’OTAN a été relevé en 2025. Financer cet effort suppose des arbitrages avec les autres dépenses ou des recettes nouvelles, d’autant que le programme prévoit par ailleurs de réduire la dépense publique. Il reste aussi à préciser la part des équipements produits nationalement ou en coopération européenne.",
+      "tone": "favorable",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "tous"
+        ]
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ]
+    },
+    {
+      "id": "outre_mer",
+      "axis": "outre_mer",
+      "axisLabel": "Outre-mer",
+      "position": "Nouvelle Énergie mettent en avant l’ordre républicain et le développement économique des territoires ultramarins.",
+      "analysis": "Les territoires d’outre-mer cumulent un taux de pauvreté élevé, un chômage supérieur à la moyenne et un coût de la vie plus haut selon l’Insee. Le renforcement de la sécurité traite une partie des attentes, mais l’investissement social, éducatif et en équipements est un autre levier important. Les mesures concrètes pour ces territoires sont peu détaillées dans les sources relevées.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "ultramarins"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "equilibre",
+        "recentrage"
+      ],
+      "forYou": "Les sources relevées ne permettent pas d’identifier d’effet précis pour un profil ultramarin."
+    },
+    {
+      "id": "justice_penale",
+      "axis": "justice_penale",
+      "axisLabel": "Justice pénale",
+      "position": "Fermeté pénale avec un objectif affiché de places de prison supplémentaires et d’exécution effective des peines.",
+      "analysis": "Ajouter des places réduit la surpopulation à terme, mais le coût et les délais de construction sont élevés ; sans greffes et sans alternatives, la chaîne pénale reste saturée (CEPEJ, DAP).",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "fermete_militaire"
+      ],
+      "forYou": "Impact personnalisé non calculé : sans connaître vos liens concrets avec la justice (victime, mis en cause, proche détenu, litige…), un « positif / négatif pour vous » serait arbitraire. L’orientation politique reste comparable ; l’effet matériel, non."
+    },
+    {
+      "id": "discriminations",
+      "axis": "discriminations",
+      "axisLabel": "Discriminations & égalités",
+      "position": "Nouvelle Énergie défendent l’égalité républicaine et l’assimilation, avec une méfiance envers les approches communautaires ou intersectionnelles.",
+      "analysis": "L’universalisme garantit l’égalité formelle des citoyens devant la loi, mais la mesure des discriminations est limitée en France par l’interdiction des statistiques ethniques. Les enquêtes du Défenseur des droits, de l’Insee et les études de testing documentent pourtant des écarts à l’embauche, au logement et dans les contrôles d’identité. Les politiques ciblées sont ainsi moins développées dans cette approche, au profit de règles générales.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "femmes",
+        "discrimine_apparence",
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "orientationTags": [
+        "statu_quo_egalite",
+        "equilibre"
+      ],
+      "benefitHints": {
+        "hurts": [
+          "discrimine_apparence"
+        ]
+      }
+    },
+    {
+      "id": "coherence_budgetaire",
+      "axis": "coherence_budgetaire",
+      "axisLabel": "Cohérence budgétaire",
+      "position": "Cohérence affichée autour de coupes de dépenses pour baisser les prélèvements et le déficit, sans « magot » fiscal nouveau.",
+      "analysis": "La cohérence tient si les économies sont votées et tenues année après année. Sinon le programme combine baisse de recettes et maintien implicite des dépenses — le scénario le plus fréquent des plans non exécutés.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "austerite"
+      ]
+    },
+    {
+      "id": "emploi_macro",
+      "axis": "emploi_macro",
+      "axisLabel": "Emploi (macro)",
+      "position": "Nouvelle Énergie veulent soutenir l’emploi par l’offre de travail et la compétitivité des entreprises.",
+      "analysis": "Cette approche vise à relever le taux d’emploi, notamment des seniors, plus faible en France que dans la moyenne de l’OCDE. Elle repose sur l’hypothèse que l’offre de travail crée sa propre demande, ce que l’OFCE nuance en période de faible activité. La baisse de la dépense publique peut aussi réduire la demande intérieure à court terme.",
+      "tone": "mixte",
+      "exists": true,
+      "highlight": true,
+      "exposes": [
+        "tous"
+      ],
+      "source": {
+        "label": "Nouvelle Énergie / L’Express — programme Lisnard 2027",
+        "url": "https://www.lexpress.fr/politique/elections/david-lisnard-son-parcours-son-programme-pour-la-presidentielle-2027-et-les-sondages-4OTXILCNJBCRXFUMDUIEMRLKF4/"
+      },
+      "benefitHints": {
+        "helps": [
+          "heritiers",
+          "proprietaires"
+        ],
+        "hurts": [
+          "bas_revenus",
+          "penibilite"
+        ]
+      },
+      "orientationTags": [
+        "flexibilite"
+      ]
+    }
+  ]
+}

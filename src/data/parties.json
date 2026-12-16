@@ -16,11 +16,11 @@
   },
   {
     "id": "lfi",
-    "name": "La France insoumise",
+    "name": "LFI / Écologistes",
     "shortName": "LFI",
     "color": "#c8102e",
     "enabledInV1": true,
-    "candidateHint": "Jean-Luc Mélenchon"
+    "candidateHint": "Jean-Luc Mélenchon (coalition Écologistes)"
   },
   {
     "id": "ps",
@@ -32,11 +32,11 @@
   },
   {
     "id": "ecologistes",
-    "name": "Les Écologistes",
+    "name": "Les Écologistes (ralliés LFI)",
     "shortName": "Écolo",
     "color": "#2db84d",
-    "enabledInV1": true,
-    "candidateHint": "Marine Tondelier"
+    "enabledInV1": false,
+    "candidateHint": "Campagne Mélenchon — plus de candidature autonome"
   },
   {
     "id": "ensemble",
@@ -61,6 +61,14 @@
     "color": "#0066cc",
     "enabledInV1": true,
     "candidateHint": "Bruno Retailleau"
+  },
+  {
+    "id": "nouvelle_energie",
+    "name": "Nouvelle Énergie",
+    "shortName": "N. Énergie",
+    "color": "#0a6ebd",
+    "enabledInV1": true,
+    "candidateHint": "David Lisnard"
   },
   {
     "id": "rn",

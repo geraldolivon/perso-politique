@@ -331,6 +331,44 @@
         "delai": "moyen",
         "note": "Préférence nationale emploi : contraintes UE / entreprises."
       }
+    },
+    "nouvelle_energie": {
+      "logement": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Offre + assouplissement normes ; construction privée. (ligne Nouvelle Énergie / Lisnard)."
+      },
+      "coherence_budgetaire": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Économies très ambitieuses annoncées : faisabilité parlementaire et sociale incertaine."
+      },
+      "defense": {
+        "cout": "eleve",
+        "faisabilite": "haute",
+        "delai": "moyen",
+        "note": "Priorité capacités et OTAN. (ligne Nouvelle Énergie / Lisnard)."
+      },
+      "institutions": {
+        "cout": "faible",
+        "faisabilite": "haute",
+        "delai": "court",
+        "note": "Maintien Ve, éventuel durcissement exécutif. (ligne Nouvelle Énergie / Lisnard)."
+      },
+      "immigration": {
+        "cout": "moyen",
+        "faisabilite": "moyenne",
+        "delai": "court",
+        "note": "Référendum / cadres CEDH-UE : obstacles juridiques élevés."
+      },
+      "emploi_macro": {
+        "cout": "faible",
+        "faisabilite": "moyenne",
+        "delai": "moyen",
+        "note": "Emploi via coût du travail et activité. (ligne Nouvelle Énergie / Lisnard)."
+      }
     }
   }
 }

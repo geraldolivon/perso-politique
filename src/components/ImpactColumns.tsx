@@ -743,15 +743,17 @@ export function ImpactColumns({
           aria-pressed={showAllParties}
         >
           {showAllParties
-            ? 'Réduire aux 5 partis'
-            : 'Afficher tous (8 partis)'}
+            ? 'Réduire aux partis principaux'
+            : 'Afficher tous les partis'}
         </button>
       </header>
 
       {showAllParties && (
         <p className={styles.banner}>
-          Ordre de l’hémicycle (gauche → droite) : PCF, LFI, PS, Écologistes,
-          Ensemble, Horizons, LR, RN.
+          Ordre de l’hémicycle (gauche → droite) : PCF, LFI / Écologistes, PS,
+          Ensemble, Horizons, LR, Nouvelle Énergie, RN. Les Écologistes ont
+          rallié la candidature Mélenchon (déc. 2026) : plus de colonne
+          autonome.
         </p>
       )}
 

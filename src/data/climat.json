@@ -7,10 +7,10 @@
   "parties": {
     "lfi": {
       "ambition": "ambitieuse",
-      "warming2050C": 1.7,
-      "warming2100C": 2.0,
+      "warming2050C": 1.65,
+      "warming2100C": 1.95,
       "conflictRisk": "moyen",
-      "climateLabel": "Planification écologique rapide, sobriété, sortie fossiles accélérée",
+      "climateLabel": "Planification écologique (coalition LFI / Écologistes), sobriété et sortie fossiles",
       "geopoliticsLabel": "Non-alignement / multilatéralisme critique, priorité climat et paix sociale",
       "summary": "Monde où la contrainte carbone est forte et précoce : moins de chocs climatiques extrêmes qu’en trajectoire lente, mais tensions possibles sur l’énergie et l’industrie pendant la transition."
     },
@@ -76,6 +76,15 @@
       "climateLabel": "Adaptation + innovation, révision de normes, austérité budgétaire",
       "geopoliticsLabel": "Atlantisme / Europe de défense, réalisme budgétaire",
       "summary": "Monde d’adaptation sous contrainte budgétaire : risques climatiques plus marqués ; stabilité géopolitique recherchée via alliances classiques plutôt que leadership climat."
+    },
+    "nouvelle_energie": {
+      "ambition": "lente",
+      "warming2050C": 2.2,
+      "warming2100C": 2.7,
+      "conflictRisk": "eleve",
+      "climateLabel": "Adaptation, simplification des normes, innovation locale",
+      "geopoliticsLabel": "Souveraineté, réalisme européen, priorité régalienne",
+      "summary": "Monde d’adaptation sous contrainte normative allégée : risques climatiques plus marqués si l’atténuation ralentit ; réponses centrées sur l’État régalien et le local."
     }
   }
 }

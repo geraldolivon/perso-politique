@@ -8,8 +8,8 @@ import ensemble from '../data/programmes/ensemble.json'
 import lr from '../data/programmes/lr.json'
 import rn from '../data/programmes/rn.json'
 import pcf from '../data/programmes/pcf.json'
-import ecologistes from '../data/programmes/ecologistes.json'
 import horizons from '../data/programmes/horizons.json'
+import nouvelleEnergie from '../data/programmes/nouvelle_energie.json'
 import { DocPage } from './DocPage'
 import styles from './CartesBenefices.module.css'
 
@@ -17,10 +17,10 @@ const PROGRAMMES = [
   lfi,
   pcf,
   ps,
-  ecologistes,
   ensemble,
   horizons,
   lr,
+  nouvelleEnergie,
   rn,
 ] as PartyProgramme[]
 

@@ -162,7 +162,8 @@ export function Methodo({ showPageLinks = true }: Props) {
       <div className={styles.block}>
         <h3>Partis et thèmes couverts</h3>
         <p>
-          PCF, LFI, PS / Place publique, Écologistes, Ensemble, Horizons, LR,
+          PCF, LFI / Écologistes (coalition présidentielle déc. 2026), PS /
+          Place publique, Ensemble, Horizons, LR, Nouvelle Énergie (Lisnard),
           RN, plus la colonne « Aujourd’hui ». Thèmes : salaires, retraites,
           fiscalité, santé, logement, écologie, sécurité, immigration, laïcité,
           discriminations, institutions, Europe, défense, outre-mer, justice,

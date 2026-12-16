@@ -28,6 +28,7 @@ import rn from '../data/programmes/rn.json'
 import pcf from '../data/programmes/pcf.json'
 import ecologistes from '../data/programmes/ecologistes.json'
 import horizons from '../data/programmes/horizons.json'
+import nouvelleEnergie from '../data/programmes/nouvelle_energie.json'
 import { birthYearFromAge, formatAge, formatEuros } from './format'
 import { hasDescendants, worldForKids } from './climat'
 import { computeFiscalImpact } from './fiscal'
@@ -50,7 +51,14 @@ import {
 } from './priorities'
 import defaultProfileData from '../data/defaultProfile.json'
 
-const CORE_PARTY_IDS = new Set(['lfi', 'ps', 'ensemble', 'lr', 'rn'])
+const CORE_PARTY_IDS = new Set([
+  'lfi',
+  'ps',
+  'ensemble',
+  'lr',
+  'nouvelle_energie',
+  'rn',
+])
 
 const baseline = baselineData as Baseline
 const parties = partiesData as Party[]
@@ -63,6 +71,7 @@ const programmes: PartyProgramme[] = [
   pcf as PartyProgramme,
   ecologistes as PartyProgramme,
   horizons as PartyProgramme,
+  nouvelleEnergie as PartyProgramme,
 ]
 
 const EDUCATION_ORDER: EducationLevel[] = [
@@ -1096,6 +1105,11 @@ function emptyComingSoon(party: Party): PartyImpact {
 }
 
 export function getParties(): Party[] {
+  return parties.filter((p) => p.id !== 'baseline' && p.enabledInV1)
+}
+
+/** Tous les partis encodés (y compris désactivés), hors baseline. */
+export function getAllParties(): Party[] {
   return parties.filter((p) => p.id !== 'baseline')
 }
 
@@ -1109,7 +1123,6 @@ export function computeImpacts(profile: Profile, showAllParties: boolean): Party
 
   for (const party of getParties()) {
     if (!showAllParties && !CORE_PARTY_IDS.has(party.id)) continue
-    if (!party.enabledInV1 && !showAllParties) continue
     const programme = programmes.find((p) => p.partyId === party.id)
     result.push(programmeToImpact(party, programme, profile, showAllParties, baselineImpact))
   }

@@ -23,10 +23,10 @@
       "proxyCandidate": "Marine Le Pen / Jordan Bardella"
     },
     "lfi": {
-      "probSecondRound": 0.52,
+      "probSecondRound": 0.58,
       "label": "Plausible",
-      "hint": "Souvent 2e ou dans le duo de tête côté gauche dans les hypothèses récentes.",
-      "proxyCandidate": "Jean-Luc Mélenchon"
+      "hint": "Dynamique renforcée après le ralliement des Écologistes (déc. 2026) ; souvent dans le duo de tête côté gauche.",
+      "proxyCandidate": "Jean-Luc Mélenchon (LFI / Écologistes)"
     },
     "horizons": {
       "probSecondRound": 0.32,
@@ -43,7 +43,7 @@
     "lr": {
       "probSecondRound": 0.1,
       "label": "Faible",
-      "hint": "Retailleau bas dans plusieurs hypothèses ; d’autres candidatures LR (ex. Lisnard) ne sont pas dans ce comparatif.",
+      "hint": "Retailleau bas dans plusieurs hypothèses.",
       "proxyCandidate": "Bruno Retailleau"
     },
     "ensemble": {
@@ -53,9 +53,9 @@
       "proxyCandidate": "Gabriel Attal"
     },
     "ecologistes": {
-      "probSecondRound": 0.04,
-      "label": "Très faible",
-      "hint": "Intentions 1er tour généralement très bas.",
+      "probSecondRound": 0.01,
+      "label": "Nulle (ralliement)",
+      "hint": "Plus de candidature autonome : campagne derrière Mélenchon après vote militant (déc. 2026).",
       "proxyCandidate": "Marine Tondelier"
     },
     "pcf": {
@@ -63,6 +63,12 @@
       "label": "Très faible",
       "hint": "Intentions 1er tour généralement très bas.",
       "proxyCandidate": "Fabien Roussel"
+    },
+    "nouvelle_energie": {
+      "probSecondRound": 0.14,
+      "label": "Faible",
+      "hint": "Lisnard apparaît dans certaines hypothèses de droite ; encore loin du duo de tête dans la plupart des enquêtes.",
+      "proxyCandidate": "David Lisnard"
     }
   }
 }
