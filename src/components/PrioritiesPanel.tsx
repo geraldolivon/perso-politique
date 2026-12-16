@@ -1,4 +1,4 @@
-import { useState, type DragEvent } from 'react'
+import { useEffect, useState, type DragEvent } from 'react'
 import type { PriorityId, Profile } from '../types'
 import {
   normalizePriorities,
@@ -17,8 +17,22 @@ interface Props {
   onChange: (next: Profile) => void
 }
 
+/** HTML5 DnD est peu fiable au doigt : on le réserve au pointeur fin. */
+function useFinePointerDrag(): boolean {
+  const [ok, setOk] = useState(false)
+  useEffect(() => {
+    const mq = window.matchMedia('(hover: hover) and (pointer: fine)')
+    const sync = () => setOk(mq.matches)
+    sync()
+    mq.addEventListener('change', sync)
+    return () => mq.removeEventListener('change', sync)
+  }, [])
+  return ok
+}
+
 export function PrioritiesPanel({ profile, onChange }: Props) {
   const priorities = normalizePriorities(profile.priorities)
+  const canDrag = useFinePointerDrag()
   const [dragId, setDragId] = useState<PriorityId | null>(null)
   const [overId, setOverId] = useState<PriorityId | null>(null)
 
@@ -47,18 +61,24 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
   }
 
   function onPriorityDragStart(e: DragEvent, id: PriorityId) {
+    if (!canDrag) {
+      e.preventDefault()
+      return
+    }
     setDragId(id)
     e.dataTransfer.effectAllowed = 'move'
     e.dataTransfer.setData('text/plain', id)
   }
 
   function onPriorityDragOver(e: DragEvent, id: PriorityId) {
+    if (!canDrag) return
     e.preventDefault()
     e.dataTransfer.dropEffect = 'move'
     if (overId !== id) setOverId(id)
   }
 
   function onPriorityDrop(e: DragEvent, id: PriorityId) {
+    if (!canDrag) return
     e.preventDefault()
     const fromId = (e.dataTransfer.getData('text/plain') || dragId) as PriorityId
     if (fromId) reorder(fromId, id)
@@ -78,10 +98,20 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
   return (
     <div className={styles.wrap}>
       <p className={styles.intro}>
-        Ordre ≈ préoccupations nationales (Eurobaromètre). Glissez ou ↑↓ —
-        rang 1 pèse le plus sur l’indice. Orientations optionnelles,{' '}
-        <strong>hors score</strong> — aussi visibles dans chaque rubrique.
-        Laissez « Indifférent » si pas d’avis.
+        Ordre ≈ préoccupations nationales (Eurobaromètre).{' '}
+        {canDrag ? (
+          <>
+            Glissez la poignée ⋮⋮ ou utilisez ↑↓ — rang 1 pèse le plus sur
+            l’indice.
+          </>
+        ) : (
+          <>
+            Sur mobile, réordonnez avec les boutons ↑↓ — rang 1 pèse le plus sur
+            l’indice.
+          </>
+        )}{' '}
+        Orientations optionnelles, <strong>hors score</strong>. Laissez
+        « Indifférent » si pas d’avis.
       </p>
       <p className={styles.meta}>
         {orientedCount} thèmes avec orientation · {priorities.length} priorités
@@ -99,9 +129,7 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
           return (
             <li
               key={id}
-              className={`${styles.priorityItem} ${scopeDef ? styles.priorityItemWithDir : ''} ${dragging ? styles.priorityDragging : ''} ${dropTarget ? styles.priorityDropTarget : ''}`}
-              draggable
-              onDragStart={(e) => onPriorityDragStart(e, id)}
+              className={`${styles.priorityItem} ${scopeDef ? styles.priorityItemWithDir : ''} ${dragging ? styles.priorityDragging : ''} ${dropTarget ? styles.priorityDropTarget : ''} ${canDrag ? styles.priorityItemDesktop : ''}`}
               onDragOver={(e) => onPriorityDragOver(e, id)}
               onDrop={(e) => onPriorityDrop(e, id)}
               onDragEnd={onPriorityDragEnd}
@@ -109,13 +137,19 @@ export function PrioritiesPanel({ profile, onChange }: Props) {
                 if (overId === id) setOverId(null)
               }}
             >
-              <span
-                className={styles.priorityHandle}
-                aria-hidden
-                title="Glisser pour réordonner"
-              >
-                ⋮⋮
-              </span>
+              {canDrag ? (
+                <span
+                  className={styles.priorityHandle}
+                  draggable
+                  onDragStart={(e) => onPriorityDragStart(e, id)}
+                  aria-hidden
+                  title="Glisser pour réordonner"
+                >
+                  ⋮⋮
+                </span>
+              ) : (
+                <span className={styles.priorityHandleSpacer} aria-hidden />
+              )}
               <span className={styles.priorityRank}>{i + 1}</span>
               <div className={styles.priorityText}>
                 <span className={styles.priorityLabel} title={def?.hint}>

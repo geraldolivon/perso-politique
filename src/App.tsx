@@ -199,6 +199,7 @@ export default function App() {
               onChange={setProfile}
               onCopyLink={copyLink}
               linkCopied={copied}
+              onOpenPriorities={() => setOpenModal('priorities')}
             />
           </aside>
         ) : null}

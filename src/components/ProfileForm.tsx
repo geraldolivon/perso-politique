@@ -18,6 +18,7 @@ interface Props {
   onChange: (next: Profile) => void
   onCopyLink?: () => void
   linkCopied?: boolean
+  onOpenPriorities?: () => void
 }
 
 const genders: { value: Gender; label: string }[] = [
@@ -92,6 +93,7 @@ export function ProfileForm({
   onChange,
   onCopyLink,
   linkCopied = false,
+  onOpenPriorities,
 }: Props) {
   const professions = listProfessions()
   const resolvedPenibilite = resolvePenibilite(profile)
@@ -423,6 +425,18 @@ export function ProfileForm({
           votre capacité à transmettre à vos enfants ou petits-enfants.
         </p>
       </section>
+
+      {onOpenPriorities ? (
+        <div className={styles.footerActions}>
+          <button
+            type="button"
+            className={styles.prioritiesBtn}
+            onClick={onOpenPriorities}
+          >
+            Priorités & orientations
+          </button>
+        </div>
+      ) : null}
     </form>
   )
 }
