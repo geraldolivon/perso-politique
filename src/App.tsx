@@ -13,6 +13,7 @@ import { ProfileForm } from './components/ProfileForm'
 import { ImpactColumns } from './components/ImpactColumns'
 import { Ranking } from './components/Ranking'
 import { Methodo } from './components/Methodo'
+import { BlankVote } from './components/BlankVote'
 import { FeasibilityAnnex } from './components/FeasibilityAnnex'
 import { PrioritiesPanel } from './components/PrioritiesPanel'
 import { VotesPanel } from './components/VotesPanel'
@@ -22,7 +23,13 @@ import { CartesBenefices } from './pages/CartesBenefices'
 import type { Profile } from './types'
 import './App.css'
 
-type OpenModal = 'priorities' | 'methodo' | 'feasibility' | 'votes' | null
+type OpenModal =
+  | 'priorities'
+  | 'methodo'
+  | 'feasibility'
+  | 'votes'
+  | 'blankVote'
+  | null
 
 function initialState(): { profile: Profile; showAll: boolean } {
   if (typeof window === 'undefined') {
@@ -163,6 +170,13 @@ export default function App() {
           <button
             type="button"
             className="shareBtn"
+            onClick={() => setOpenModal('blankVote')}
+          >
+            Voter blanc ?
+          </button>
+          <button
+            type="button"
+            className="shareBtn"
             onClick={() => setOpenModal('methodo')}
           >
             Méthode & limites
@@ -249,6 +263,15 @@ export default function App() {
         size="lg"
       >
         <Methodo />
+      </Modal>
+
+      <Modal
+        open={openModal === 'blankVote'}
+        title="Voter blanc ?"
+        onClose={closeModal}
+        size="lg"
+      >
+        <BlankVote />
       </Modal>
 
       <Modal
